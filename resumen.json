@@ -1,18 +1,18 @@
 {
  "version": 1,
- "actualizado": "2026-11-28T07:41:00+01:00",
+ "actualizado": "2026-11-29T07:41:13+01:00",
  "sesgo": {
   "direccion": "bajista",
   "confianza": "media",
-  "texto": "Cripto rebota pero sigue en tendencia bajista: BTC cerró el 27-nov en 61.482 $ (+1,6 %), tras tocar unos 57.300 $ el miércoles, y acumula una caída cercana al 19 % en 20 sesiones. Las bolsas han vivido su mejor semana desde abril de 2025 (S&P 500 +5,6 %), pero los ETF de bitcoin siguen con salidas y la Fed tiene una subida descontada para el 9-dic."
+  "texto": "El rebote de mitad de semana no aguantó: BTC volvió a perder los 60.000 $ el sábado y cotiza en torno a 59.200 $ este domingo, con ETH cerca de 1.645 $ (−4 % el sábado). Los ETF de bitcoin suman ocho sesiones de salidas y un noviembre récord, y la Fed tiene una subida descontada para el 9-dic. La bolsa va por libre y al alza, lo que deja a cripto más débil en términos relativos."
  },
- "lo_unico": "Fin de semana con poca liquidez y una semana decisiva por delante: cierre mensual el lunes 30-nov, ISM y JOLTS el martes y el empleo de noviembre el viernes 4-dic (se esperan +90.000). Es la antesala de la Fed (9-dic, subida de 25 pb descontada casi al 100 %) y del IPC (10-dic).",
+ "lo_unico": "BTC está a unos cientos de dólares del mínimo de cierre de junio (58.525 $), el soporte que todo el mercado vigila. Hoy, domingo de poca liquidez y elecciones generales en España; mañana, cierre mensual de un noviembre con salidas récord en los ETF, y el viernes 4-dic, el empleo (se esperan +90.000) antes de la Fed del 9-dic.",
  "macro": {
-  "texto": "La Fed de Warsh tiene el tipo en 3,75–4,00 % y, según CME FedWatch, el mercado da por hecha una subida de 25 pb el 9-dic; para enero de 2027 asigna en torno a un 64 % a que el rango llegue al menos a 4,25–4,50 %. La subyacente del PCE de octubre subió al 3,3 % interanual, y el empleo de octubre (+165.000) y el IPC (+0,4 % m/m) salieron por encima. El consenso para el empleo de noviembre es +90.000 con paro estable en el 4,1 %. El BCE (depósito 2,50 %) apunta también a endurecer: las actas de octubre dan una subida en diciembre como escenario base. Liquidez de la Fed plana y repos inversos prácticamente a cero.",
+  "texto": "Sin datos nuevos desde el viernes. La Fed de Warsh tiene el tipo en 3,75–4,00 % y, según CME FedWatch a 27-nov, el mercado da por hecha una subida de 25 pb el 9-dic, con más endurecimiento descontado para 2027. La subyacente del PCE de octubre está en el 3,3 % interanual y el empleo y el IPC de octubre salieron por encima de lo previsto. Esta semana: ISM y JOLTS el martes 1-dic (con comparecencia de Bowman ese día) y el empleo de noviembre el viernes 4-dic (consenso +90.000, paro 4,1 %). El BCE (depósito 2,50 %) apunta a subir el 17-dic. Liquidez de la Fed plana y repos inversos a cero.",
   "fed": {
    "tipo": "3,75–4,00 %",
    "ultimo": "Mantiene (28-oct, 10-2)",
-   "proximo": "9-dic: subida de 25 pb descontada (~100 % en FedWatch)"
+   "proximo": "9-dic: subida de 25 pb descontada (~100 % en FedWatch a 27-nov)"
   },
   "bce": {
    "tipo": "Depósito 2,50 %",
@@ -21,44 +21,72 @@
   }
  },
  "sentimiento": {
-  "tono": -0.65,
-  "etiqueta": "Negativo",
-  "texto": "Cripto sigue en miedo extremo (índice de miedo y codicia en 11–12, ocho sesiones seguidas entre 11 y 13). Los ETF de bitcoin al contado suman ocho sesiones de salidas (−389 M$ el 27-nov) y noviembre ya marca récord con unos −5.780 M$. En bolsa el tono ha mejorado mucho: rebote amplio de la tecnología y el VIX bajando a 23,8.",
-  "lectura_contraria": "Encaja con tu idea: titulares muy bajistas (salidas récord, death cross, miedo extremo semanas) tras una caída larga suelen aparecer cerca de zonas de suelo, y el rebote de esta semana vino en parte de cierres de cortos. Aun así es un aviso, no una señal: la liquidez no mejora, la Fed sube tipos y el miedo extremo puede prolongarse."
+  "tono": -0.75,
+  "etiqueta": "Muy negativo",
+  "texto": "Miedo extremo por 16.º día seguido: el índice de CoinMarketCap marcó 10 el sábado (12 el día anterior) y Alternative.me se mueve entre 10 y 12. Los ETF de bitcoin perdieron 389 M$ el viernes (327 M$ solo de IBIT, de BlackRock) y noviembre acumula unos −5.780 M$, récord desde su lanzamiento; los de ether llevan nueve sesiones de salidas. El sábado se liquidaron unos 478 M$, sobre todo largos. El hundimiento del token WLFI y la pérdida momentánea de paridad de USD1 (llegó a 0,94 $) añadieron ruido.",
+  "lectura_contraria": "Encaja con tu idea: salidas récord, miedo extremo dos semanas y la proporción de oferta en beneficio frente a pérdidas en mínimos desde 2015 (CryptoQuant) son el tipo de titular que abunda cerca de los suelos. Es un aviso, no una señal: sin mejora de liquidez y con la Fed subiendo, el miedo extremo puede durar y el soporte de 58.500 $ puede ceder antes de que llegue el giro."
  },
  "escenarios": {
   "alcista": {
-   "texto": "El rebote de las bolsas arrastra a cripto, las salidas de los ETF se frenan y el empleo del 4-dic sale flojo, lo que suavizaría el tono de la Fed.",
-   "confirmacion": "Cierre diario de BTC por encima de 64.000 $ (techo de la zona de resistencia de 62.000–64.000 $) y primeras entradas netas en los ETF.",
-   "invalidacion": "Vuelta por debajo de 58.500 $ (mínimo de cierre del 30 de junio)."
+   "texto": "El soporte de 58.500 $ aguanta, las salidas de los ETF se frenan tras el cierre mensual y un empleo flojo el 4-dic suaviza el tono de la Fed; cripto se engancha al rebote de la bolsa.",
+   "confirmacion": "Recuperar y cerrar el día por encima de 60.300 $ (máximo de las últimas 24 h) y, después, por encima de 64.000 $, con primeras entradas netas en los ETF.",
+   "invalidacion": "Cierre diario por debajo de 58.500 $."
   },
   "bajista": {
-   "texto": "El rebote se agota en la resistencia, siguen las salidas de los ETF y un empleo fuerte refuerza una Fed más dura para 2027, con rendimientos y dólar al alza.",
+   "texto": "Se pierde el mínimo de cierre de junio, siguen las salidas de los ETF y un empleo fuerte refuerza una Fed más dura para 2027, con rendimientos y dólar al alza.",
    "confirmacion": "Cierre diario por debajo de 58.500 $ y pérdida del mínimo de la semana (≈57.300 $); siguiente referencia, el precio realizado (≈53.250 $).",
-   "invalidacion": "Cierre semanal por encima de 64.000 $ con el índice de miedo saliendo de la zona extrema."
+   "invalidacion": "Cierre diario por encima de 62.000 $ con el índice de miedo saliendo de la zona extrema."
   }
  },
- "abogado_diablo": "El sesgo es bajista, pero el posicionamiento está muy limpio: funding casi neutro, interés abierto bajando y el miedo en mínimos varias semanas. La subida de la Fed está descontada al 100 % desde hace dos semanas, así que el dato ya no sorprende; si Warsh suena a «última subida», el mercado podría girar con fuerza, y la bolsa acaba de firmar su mejor semana en año y medio.",
+ "abogado_diablo": "El sesgo es bajista, pero casi todo lo malo es conocido y está en precio: subida de la Fed descontada al 100 %, salidas récord ya publicadas, funding casi neutro (ETH 0,0011 %), interés abierto bajando y miedo extremo dos semanas. Los soportes muy vigilados en fin de semana suelen romperse en falso; una mecha bajo 58.500 $ que se recupere rápido sería un barrido de stops, no una ruptura, y la bolsa acaba de firmar su mejor semana en año y medio.",
  "proximas_24h": [
-  "Fin de semana: liquidez baja en cripto y movimientos exagerados; ojo a mechas en ambos sentidos.",
-  "Domingo 29-nov: elecciones generales en España (impacto en el Ibex y el euro el lunes).",
-  "Lunes 30-nov: cierre mensual de un noviembre con salidas récord en los ETF.",
-  "Martes 1-dic: ISM manufacturero (se espera 55,2 frente a 55,5) y JOLTS.",
-  "Qué cambiaría el sesgo: cierre diario de BTC por encima de 64.000 $ o entradas netas en los ETF."
+  "Domingo 29-nov: liquidez mínima en cripto; ojo a mechas alrededor de 58.500–60.000 $.",
+  "Elecciones generales en España hoy: el resultado (esta noche) puede mover el Ibex, la deuda española y el euro en la apertura del lunes.",
+  "Lunes 30-nov: cierre mensual y última sesión de ETF de noviembre (récord de salidas en juego).",
+  "Martes 1-dic: ISM manufacturero (se espera 55,2 frente a 55,5), JOLTS y comparecencia de Bowman (16:00 h de Madrid).",
+  "Qué cambiaría el sesgo: cierre diario de BTC por encima de 62.000 $ o entradas netas en los ETF; a peor, cierre por debajo de 58.500 $."
  ],
  "titulares": [
   {
-   "t": "Bitcoin sube un 1,63 % hasta 61.482 $ con el rebote de Wall Street",
-   "fuente": "The Rio Times",
-   "tono": 1,
-   "url": "https://www.riotimesonline.com/crypto-markets-bitcoin-majors-friday-november-27-2026/",
+   "t": "Bitcoin y ether caen mientras se acumulan las salidas de los ETF al contado",
+   "fuente": "Wisevoter",
+   "tono": -1,
+   "url": "https://wisevoter.com/world/2026/11/29/bitcoin-ether-slide-spot-etf-outflows",
+   "fecha": "2026-11-29"
+  },
+  {
+   "t": "Bitcoin, en 59.217 $ el domingo, sin lograr cerrar por encima de 60.000 $ y cerca del soporte de 58.700 $",
+   "fuente": "Coinotag",
+   "tono": -1,
+   "url": "https://en.coinotag.com/bitcoin-btc-slips-toward-58712-support-etf-outflows-persist",
+   "fecha": "2026-11-29"
+  },
+  {
+   "t": "BlackRock encabeza un éxodo récord de 5.780 M$ de los ETF de bitcoin en noviembre",
+   "fuente": "Bitcoin.com News",
+   "tono": -1,
+   "url": "https://news.bitcoin.com/bitcoin-etf/blackrock-leads-record-5-78b-bitcoin-etf-exodus-with-4-83b-exit/",
    "fecha": "2026-11-28"
   },
   {
-   "t": "Los ETF de bitcoin encadenan ocho sesiones de salidas; noviembre marca récord con 5.780 M$",
-   "fuente": "BigGo Finance (datos SoSoValue)",
+   "t": "Ether cae un 4,2 % hasta 1.659 $ y el índice de miedo y codicia baja a 10",
+   "fuente": "TokenPost",
    "tono": -1,
-   "url": "https://finance.biggo.com/news/627a634c-87f0-43bc-a27b-cf0e2b8dd6c4",
+   "url": "https://www.tokenpost.com/news/investing/64055",
+   "fecha": "2026-11-28"
+  },
+  {
+   "t": "El índice de miedo y codicia de CoinMarketCap marca 10: 16 días seguidos en miedo extremo",
+   "fuente": "KuCoin (Crypto Briefing)",
+   "tono": -1,
+   "url": "https://www.kucoin.com/news/flash/crypto-fear-index-hits-10-as-market-remains-in-extreme-fear-for-16-days",
+   "fecha": "2026-11-28"
+  },
+  {
+   "t": "BTC toca 58.792 $ en la apertura de Wall Street, a 267 $ del mínimo de cierre de junio; WLFI se desploma y USD1 roza 0,94 $",
+   "fuente": "The Crypto Desk",
+   "tono": -1,
+   "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-28-november",
    "fecha": "2026-11-28"
   },
   {
@@ -69,32 +97,11 @@
    "fecha": "2026-11-27"
   },
   {
-   "t": "FedWatch da un 100 % de probabilidad a una subida de tipos el 9 de diciembre",
-   "fuente": "The Motley Fool",
-   "tono": -1,
-   "url": "https://www.fool.com/investing/2026/11/27/latest-interest-rate-forecast-is-in-spells-trouble-historically-expensive-ai-bull-market/",
-   "fecha": "2026-11-27"
-  },
-  {
-   "t": "El consenso espera 90.000 empleos en noviembre y paro estable en el 4,1 %",
-   "fuente": "Newsquawk",
+   "t": "España celebra hoy elecciones generales anticipadas",
+   "fuente": "La Moncloa",
    "tono": 0,
-   "url": "https://www.newsquawk.com/headlines/week-in-focus-nov-30th-dec-4th-2026-highlights-include-us-nfp-ism-pmis-nvda-hearings-and-the-spanish-election",
-   "fecha": "2026-11-27"
-  },
-  {
-   "t": "El índice de miedo y codicia sube a 12, aún en miedo extremo",
-   "fuente": "Coinotag",
-   "tono": -1,
-   "url": "https://en.coinotag.com/fear-and-greed-index-rebounds-12-extreme-fear",
-   "fecha": "2026-11-27"
-  },
-  {
-   "t": "El rebote de cripto se apoya en cierres de cortos con poco volumen por la festividad",
-   "fuente": "Analytics Insight",
-   "tono": 0,
-   "url": "https://www.analyticsinsight.net/news/crypto-market-recovers-as-bitcoin-climbs-above-usd-61000-whats-driving-the-rally",
-   "fecha": "2026-11-27"
+   "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/interior/paginas/guia-dudas-elecciones-generales-29n.aspx",
+   "fecha": "2026-11-29"
   }
  ],
  "eventos": [
@@ -1221,31 +1228,43 @@
     ]
    ]
   },
-  "texto": "Series sin actualizar en esta revisión (FRED no accesible hoy); últimos datos de hasta el 18–25 de noviembre. Liquidez neta plana, con ligera mejora en noviembre por la bajada de la cuenta del Tesoro. Repos inversos agotados (≈0). El bono a 10 años cerró el 27-nov en torno al 4,94 % (desde el 5,15 % de mediados de mes) y el dólar sigue firme."
+  "texto": "Series sin actualizar hoy: la consulta a FRED no pudo hacerse en esta revisión, así que se conservan los últimos datos (hasta el 18–25 de noviembre). Liquidez neta plana, con ligera mejora en noviembre por la bajada de la cuenta del Tesoro. Repos inversos agotados (≈0). El bono a 10 años cerró el 27-nov en torno al 4,94 % (desde el 5,15 % de mediados de mes) y el dólar sigue firme."
  },
  "fuentes": [
   {
-   "t": "The Rio Times: cripto, 27-nov",
-   "url": "https://www.riotimesonline.com/crypto-markets-bitcoin-majors-friday-november-27-2026/"
+   "t": "Wisevoter: bitcoin, ether y ETF, 29-nov",
+   "url": "https://wisevoter.com/world/2026/11/29/bitcoin-ether-slide-spot-etf-outflows"
   },
   {
-   "t": "BigGo Finance: flujos de ETF de bitcoin",
-   "url": "https://finance.biggo.com/news/627a634c-87f0-43bc-a27b-cf0e2b8dd6c4"
+   "t": "Coinotag: BTC el domingo 29-nov",
+   "url": "https://en.coinotag.com/bitcoin-btc-slips-toward-58712-support-etf-outflows-persist"
   },
   {
-   "t": "Au79 Macro: cripto y liquidez, 27-nov",
-   "url": "https://martyau79.substack.com/p/27nov2026-crypto-and-macro-liquidity"
+   "t": "The Crypto Desk: sábado 28-nov",
+   "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-28-november"
   },
   {
-   "t": "N Globe News: cierre de Wall Street",
+   "t": "TokenPost: ether, liquidaciones y funding",
+   "url": "https://www.tokenpost.com/news/investing/64055"
+  },
+  {
+   "t": "Bitcoin.com News: flujos de ETF del 27-nov",
+   "url": "https://news.bitcoin.com/bitcoin-etf/blackrock-leads-record-5-78b-bitcoin-etf-exodus-with-4-83b-exit/"
+  },
+  {
+   "t": "KuCoin / CoinDesk: récord mensual de salidas",
+   "url": "https://www.kucoin.com/news/flash/bitcoin-etfs-see-record-5-39-billion-outflow-in-november-2026"
+  },
+  {
+   "t": "KuCoin / Crypto Briefing: índice de miedo y codicia",
+   "url": "https://www.kucoin.com/news/flash/crypto-fear-index-hits-10-as-market-remains-in-extreme-fear-for-16-days"
+  },
+  {
+   "t": "N Globe News: cierre de Wall Street, 27-nov",
    "url": "https://nglobenews.com/en/article/us-stocks-black-friday-close-best-week-2026-11-27"
   },
   {
-   "t": "StockTitan: sesión del 27-nov",
-   "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-27-2026"
-  },
-  {
-   "t": "The Motley Fool: CME FedWatch",
+   "t": "The Motley Fool: CME FedWatch, 27-nov",
    "url": "https://www.fool.com/investing/2026/11/27/latest-interest-rate-forecast-is-in-spells-trouble-historically-expensive-ai-bull-market/"
   },
   {
@@ -1253,8 +1272,8 @@
    "url": "https://www.newsquawk.com/headlines/week-in-focus-nov-30th-dec-4th-2026-highlights-include-us-nfp-ism-pmis-nvda-hearings-and-the-spanish-election"
   },
   {
-   "t": "Seeking Alpha: previa del empleo de noviembre",
-   "url": "https://seekingalpha.com/article/4972258-what-to-expect-from-november-2026s-job-report"
+   "t": "La Moncloa: elecciones generales del 29-N",
+   "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/interior/paginas/guia-dudas-elecciones-generales-29n.aspx"
   },
   {
    "t": "Fed: calendario FOMC",
