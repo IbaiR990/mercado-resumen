@@ -1,18 +1,18 @@
 {
  "version": 1,
- "actualizado": "2026-12-03T07:42:09+01:00",
+ "actualizado": "2026-12-04T07:41:18+01:00",
  "sesgo": {
   "direccion": "bajista",
   "confianza": "media",
-  "texto": "BTC ha perdido esta madrugada el soporte de 58.500 $ que había aguantado el fin de semana: cayó por debajo de 57.000 $ en la sesión asiática y llegó a acercarse a 56.000 $ (≈−5/−6 % en 24 h); ETH baja a la zona de 1.590 $. El detonante es macro: el bono a 10 años por encima del 5 %, el dólar en máximos desde principios de 2025 y una Fed que subirá el 9-dic. El freno de las salidas de los ETF (+190 M$ el 2-dic) no ha bastado."
+  "texto": "BTC se desplomó ayer hasta ≈50.800 $ (−14 % intradía, mínimo desde agosto de 2024) tras un aviso de la NSA sobre descubrimientos de IA que afectan a la criptografía; rebotó a 53.000–54.000 $ y esta madrugada vuelve a ≈51.600–52.000 $. A eso se suman el 10 años en el 5,07–5,10 %, el dólar en máximos desde abril de 2025 y unos futuros del Nasdaq que caen hasta un 2 % por un informe sobre el frenazo de ingresos de OpenAI. El empleo de hoy a las 14:30 decide el tono antes de la Fed del 9-dic."
  },
- "lo_unico": "BTC ha roto el soporte de 58.500 $ con el bono a 10 años en el 5,08 % y el dólar en máximos de casi dos años. El próximo soporte relevante es la zona de 55.000–55.500 $ (mínimo de dos años del 21-nov, ≈55.100 $). Mañana viernes 4-dic, a las 14:30 h de Madrid, el empleo de noviembre (consenso +90.000, paro 4,1 %): es el último dato grande antes de la Fed del 9-dic.",
+ "lo_unico": "Hoy a las 14:30 h de Madrid sale el empleo de noviembre (consenso +90.000, paro 4,1 %, salarios +0,3 % m/m), con BTC en ≈52.000 $ tras perder el mínimo de dos años del 21-nov (≈55.100 $). Los datos de ayer fueron fuertes (peticiones de paro en 181.000, mínimo desde 1969; ISM de servicios 55,8): un empleo sólido reforzaría al dólar y los rendimientos. Soporte inmediato: el mínimo de ayer en ≈50.800 $; la zona de 55.000 $ pasa a ser resistencia.",
  "macro": {
-  "texto": "Los datos de la semana no dan respiro a la Fed. El ISM manufacturero de noviembre salió en 55,4 (previsión 55,0; anterior 55,5), con los nuevos pedidos y el empleo al alza, aunque los precios pagados bajaron a 70,2 desde 75,2. Las ofertas de empleo JOLTS de octubre subieron a 7,74 millones, por encima de lo esperado (7,3–7,5). El ADP privado sumó 76.000 empleos en noviembre, en línea con lo previsto, y revisó octubre a la baja (67.000). El 10 años cerró el 2-dic en el 5,08 % y el dólar está en máximos desde principios de 2025. El petróleo repunta: Irán dice que cinco petroleros han chocado con minas en Ormuz desde el 1-dic y el Brent ronda los 96 $. Según CME FedWatch (27-nov, último dato verificado), la subida de 25 pb del 9-dic está descontada casi al 100 %; algunas fuentes citan ahora alrededor de un 10 % de probabilidad de 50 pb. La Fed está en periodo de silencio. En la eurozona, la inflación de noviembre bajó al 3,7 % (subyacente 2,4 %), por debajo de lo esperado, pero el BCE sigue apuntando a subir el 17-dic.",
+  "texto": "La economía de EE. UU. sigue dando argumentos a la Fed para subir. El 3-dic las peticiones iniciales de subsidio de paro bajaron a 181.000 (previsión 195.000), el nivel más bajo desde 1969, aunque la semana de Acción de Gracias mete ruido; las continuadas suben a 1,73 millones. El ISM de servicios de noviembre subió a 55,8 (previsión 54,5), con nuevos pedidos en 61,9 (máximo desde 2021), precios pagados bajando a 68,5 y empleo en contracción (48,9). El 10 años cerró en el 5,10 % y el 2 años en el 4,88 %; el dólar subió frente a todas las grandes divisas y el yen ronda 160,9 por dólar, con riesgo de intervención de Tokio. El petróleo bajó (Brent ≈92–93 $) por un aumento de inventarios en EE. UU., aunque Ormuz sigue tenso. Los mercados de predicción dan ≈94 % a una subida de 25 pb el 9-dic y ≈5 % a 50 pb; los 93 economistas de un sondeo de Reuters esperan 25 pb. Trump dice haber hablado con el presidente de la Fed, Warsh, y vuelve a criticar su preocupación por la inflación. En Europa, el BCE sigue apuntando a subir el 17-dic pese a la bajada de la inflación al 3,7 %.",
   "fed": {
    "tipo": "3,75–4,00 %",
    "ultimo": "Mantiene (28-oct, 10-2)",
-   "proximo": "9-dic: subida de 25 pb descontada (~99 % en FedWatch a 27-nov); riesgo minoritario de 50 pb"
+   "proximo": "9-dic: subida de 25 pb casi descontada (≈94 % en Polymarket/Kalshi a 3-dic; ≈5 % de 50 pb)"
   },
   "bce": {
    "tipo": "Depósito 2,50 %",
@@ -21,81 +21,88 @@
   }
  },
  "sentimiento": {
-  "tono": -0.7,
-  "etiqueta": "Negativo",
-  "texto": "Miedo extremo: el índice de miedo y codicia marcaba 12 el 2-dic (último dato verificado) y la caída de esta madrugada apunta a que siga en mínimos. Los ETF de bitcoin cortaron el 2-dic una racha de diez sesiones de salidas con +190 M$ (todo en IBIT), tras −314 M$ el 1-dic; noviembre cerró con unos −6.000 M$, récord mensual. En la caída de esta madrugada se liquidaron 65 M$ en largos de ETH en una hora solo en Binance, Bybit y OKX. Pesan además la noticia de que Trump Media ha pignorado parte de sus bitcoins en una financiación de emergencia y el ruido sobre la amenaza cuántica a la criptografía. Las medias de 50 y 200 días se acercan a un «cruce de la muerte».",
-  "lectura_contraria": "Encaja con tu idea: miedo extremo durante casi tres semanas, salidas récord, titulares de «cruce de la muerte» y de riesgos cuánticos son el tipo de ruido que abunda cerca de los mínimos, y el primer día de entradas en los ETF llegó justo antes de esta caída. Es un aviso, no una señal: la liquidez sigue en contra (10 años por encima del 5 %, dólar fuerte, Fed subiendo) y el mercado de opciones da probabilidades altas de visitar 55.000 $ en diciembre."
+  "tono": -0.85,
+  "etiqueta": "Muy negativo",
+  "texto": "Pánico: el índice de miedo y codicia cayó a 6 (desde 13), uno de los niveles más bajos de su historia. El 3-dic se liquidaron entre 1.000 y 1.900 M$ en largos de cripto según distintas fuentes (Wintermute, CoinGlass), Coinbase cayó un 9,9 % y Strategy un 15,5 %. Los ETF de bitcoin volvieron a salidas fuertes: −715,6 M$ (IBIT −420 M$, FBTC −204 M$), tras +190 M$ el día anterior; IBIT movió 3.700 M$ en su primera hora. El relato dominante es la «amenaza cuántica»; la CISA dijo que no hay una amenaza inmediata y generalizada, y CoinShares, Saylor o CZ insisten en que no se ha demostrado ningún ataque contra Bitcoin.",
+  "lectura_contraria": "Es de manual de tu idea: miedo extremo en 6, titulares apocalípticos (criptografía rota, «superinteligencia») y capitulación de apalancamiento suelen aparecer cerca de los mínimos, y JPMorgan ve el posicionamiento de los fondos de momentum en bajismo «extremo», con posible cierre de cortos. Es un aviso, no una señal: la liquidez y el crédito siguen en contra (10 años en el 5,1 %, dólar en máximos, Fed subiendo) y un empleo fuerte hoy podría alargar la caída antes de que el miedo se agote."
  },
  "escenarios": {
   "alcista": {
-   "texto": "La rotura de 58.500 $ resulta ser un barrido de stops: las entradas en los ETF continúan, el empleo del viernes sale flojo (por debajo de +60.000), bajan los rendimientos y el dólar, y BTC recupera el rango.",
-   "confirmacion": "Recuperar y cerrar el día por encima de 58.500 $ y después de 61.500 $ (máximo del 1–2 dic), con varias sesiones de entradas netas en los ETF.",
-   "invalidacion": "Cierre diario por debajo de 55.000 $ (mínimo de dos años)."
+   "texto": "La caída de ayer fue una capitulación por un relato (riesgo cuántico) que no cambia nada a corto plazo: el empleo sale flojo, bajan rendimientos y dólar, los cortos cierran posiciones y BTC recupera parte de lo perdido.",
+   "confirmacion": "Cierre diario por encima de 55.000–55.500 $ (antiguo mínimo de dos años) con vuelta a entradas netas en los ETF y el 10 años por debajo del 5 %.",
+   "invalidacion": "Cierre diario por debajo de 50.800 $ (mínimo del 3-dic)."
   },
   "bajista": {
-   "texto": "La rotura se confirma: un empleo fuerte o un repunte del petróleo por Ormuz empujan al 10 años y al dólar más arriba, vuelven las salidas de los ETF y BTC busca el mínimo del 21-nov.",
-   "confirmacion": "Rechazo en 58.500 $ (antiguo soporte, ahora resistencia) y pérdida de 55.000–55.500 $; por debajo, el precio realizado (≈53.250 $).",
-   "invalidacion": "Cierre diario por encima de 61.500 $."
+   "texto": "El empleo sale fuerte y refuerza la subida de la Fed (incluso el riesgo de 50 pb o de otra subida en enero); la venta tecnológica por OpenAI se extiende a Wall Street y siguen las salidas de los ETF, con BTC perdiendo la zona de 50.000 $.",
+   "confirmacion": "Rechazo en 53.500–55.000 $ y cierre diario por debajo de 50.800 $; bajo 50.000 $, poco soporte técnico evidente.",
+   "invalidacion": "Cierre diario por encima de 55.500 $."
   }
  },
- "abogado_diablo": "El sesgo es bajista, pero la Fed ya está descontada casi al 100 %, el RSI diario llevaba días en sobreventa, el sesgo de las opciones está en niveles del colapso de FTX y los ETF acaban de volver a entradas. La caída de esta madrugada ha sido en horario asiático, con poco volumen y una cascada de liquidaciones de largos, lo que muchas veces limpia el posicionamiento. Un empleo flojo el viernes y una bajada de rendimientos podrían provocar un rebote rápido hacia 60.000 $; y la bolsa (Dow, siete sesiones al alza) no está en modo pánico.",
+ "abogado_diablo": "El sesgo es bajista, pero el miedo y codicia en 6, más de 1.000 M$ de largos liquidados, el sesgo de las opciones en niveles de crisis y un relato que expertos y agencias califican de riesgo a largo plazo son condiciones típicas de suelo. Galaxy dice que los movimientos de monedas antiguas fueron migraciones de seguridad, no ventas. JPMorgan apunta a un posible cierre de cortos en bitcoin y oro, y ve señales de que las salidas de ETF se estabilizan. Un empleo flojo hoy, con la subida de la Fed ya descontada, podría provocar un rebote violento hacia 55.000–58.000 $.",
  "proximas_24h": [
-  "Jueves 3-dic: ver si BTC recupera 57.000–58.500 $ en la apertura europea o si sigue hacia 55.000–55.500 $.",
-  "Dato de flujos de ETF del 3-dic (se conoce esta noche/mañana por la mañana): ¿continúan las entradas del 2-dic?",
-  "Jensen Huang (Nvidia) ante el Comité Bancario del Senado sobre controles de exportación de chips: riesgo para el Nasdaq, que ayer cayó un 0,45 %.",
-  "Petróleo y Ormuz: más incidentes con petroleros = más inflación y rendimientos al alza.",
-  "Viernes 4-dic, 14:30 h de Madrid: empleo de noviembre (consenso +90.000; paro 4,1 %; salarios +0,3 % m/m).",
-  "Qué cambiaría el sesgo: cierre diario por encima de 58.500 $ con entradas en ETF y el 10 años de vuelta bajo el 5 %; a peor, cierre por debajo de 55.000 $."
+  "Hoy viernes 4-dic, 14:30 h de Madrid: empleo de noviembre (consenso +90.000, rango de previsiones aprox. +60.000/+125.000; paro 4,1 %; salarios +0,3 % m/m y 3,0 % a/a). Por encima de +150.000 = más presión de la Fed; por debajo de +50.000 = alivio.",
+  "Apertura de Wall Street: ¿se confirma la caída de los futuros del Nasdaq (hasta −2 %) por el informe de ingresos estancados de OpenAI?",
+  "Flujos de ETF del 4-dic y si BTC defiende el mínimo de ayer (≈50.800 $).",
+  "Yen en 160,9 por dólar: riesgo de intervención de Japón, que suele mover el dólar y el apetito por riesgo.",
+  "Trump en el Foro de Defensa Reagan y novedades de Irán/Ormuz (petróleo).",
+  "Qué cambiaría el sesgo: cierre diario por encima de 55.500 $ con el 10 años bajo el 5 %; a peor, cierre por debajo de 50.800 $."
  ],
  "titulares": [
   {
-   "t": "Bitcoin cae por debajo de 57.000 $ al volver las apuestas por subidas de tipos",
-   "fuente": "TokenPost",
+   "t": "Bitcoin cae a un mínimo de dos años tras el aviso de la NSA sobre el cifrado poscuántico",
+   "fuente": "CBS News",
    "tono": -1,
-   "url": "https://www.tokenpost.com/news/investing/67561",
+   "url": "https://www.cbsnews.com/news/bitcoin-cryptography-ai-nsa-warning/",
    "fecha": "2026-12-03"
   },
   {
-   "t": "Liquidaciones de largos en ether de 65 M$ en una hora; ETH baja a 1.591 $",
-   "fuente": "TokenPost",
+   "t": "Bitcoin se hundió por un aviso que no decía qué sistemas están en riesgo",
+   "fuente": "CoinDesk",
    "tono": -1,
-   "url": "https://www.tokenpost.com/news/investing/67566",
+   "url": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
    "fecha": "2026-12-03"
   },
   {
-   "t": "Los ETF de bitcoin vuelven a entradas (+190 M$) y cortan diez sesiones de salidas",
+   "t": "Los ETF de bitcoin vuelven a salidas: −715,6 M$ en un día",
    "fuente": "TokenPost",
+   "tono": -1,
+   "url": "https://www.tokenpost.com/news/investing/68168",
+   "fecha": "2026-12-03"
+  },
+  {
+   "t": "Las peticiones de subsidio de paro caen a 181.000, mínimo desde 1969, a una semana de la Fed",
+   "fuente": "Startup Fortune",
+   "tono": -1,
+   "url": "https://startupfortune.com/us-jobless-claims-fall-to-181000-a-57-year-low-a-week-before-the-feds-december-9-meeting/",
+   "fecha": "2026-12-03"
+  },
+  {
+   "t": "Las bolsas caen por el informe sobre OpenAI; bitcoin sigue bajando",
+   "fuente": "Bloomberg / swissinfo",
+   "tono": -1,
+   "url": "https://www.swissinfo.ch/eng/stocks-slump-on-ai-revenue-concerns,-bitcoin-falls:-markets-wrap/92485213",
+   "fecha": "2026-12-04"
+  },
+  {
+   "t": "JPMorgan ve posible cierre de cortos en bitcoin; los líderes cripto responden a los temores cuánticos",
+   "fuente": "The Block",
    "tono": 1,
-   "url": "https://www.tokenpost.com/news/investing/67558",
-   "fecha": "2026-12-02"
+   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-04-jpmorgan-bitcoin-short-covering-crypto-leaders-address-post-quantum-fears-more-news-449758",
+   "fecha": "2026-12-04"
   },
   {
-   "t": "El sector privado de EE. UU. crea 76.000 empleos en noviembre, según ADP",
-   "fuente": "ADP / PR Newswire",
-   "tono": 0,
-   "url": "https://www.prnewswire.com/news-releases/adp-national-employment-report-private-sector-employment-increased-by-76-000-jobs-in-november-302955374.html",
-   "fecha": "2026-12-02"
-  },
-  {
-   "t": "Wall Street mixto: el Dow suma siete sesiones al alza y el Nasdaq cae por las ventas en chips",
+   "t": "Wall Street cierra mixto: el Dow corta siete sesiones al alza y suben ciberseguridad y chips",
    "fuente": "N Globe News",
    "tono": 0,
-   "url": "https://nglobenews.com/en/article/us-stocks-close-dec2-dow-nasdaq-split-2026-12-02",
-   "fecha": "2026-12-02"
+   "url": "https://nglobenews.com/es/article/us-stocks-close-dec3-mixed-dow-streak-ends-2026-12-03",
+   "fecha": "2026-12-03"
   },
   {
-   "t": "Irán dice que otros dos petroleros chocaron con minas en Ormuz; el Brent, en 96,20 $",
-   "fuente": "PiQ Markets",
-   "tono": -1,
-   "url": "https://piqmarkets.com/story/iran-says-two-more-tankers-struck-hormuz-mines-brent-at-96-20",
-   "fecha": "2026-12-02"
-  },
-  {
-   "t": "La inflación de la eurozona baja al 3,7 %, pero la subida del BCE en diciembre sigue siendo probable",
-   "fuente": "RTÉ / Reuters",
+   "t": "Previa del empleo de noviembre: consenso de +92.000 y paro en el 4,1 %",
+   "fuente": "Newsquawk",
    "tono": 0,
-   "url": "https://www.rte.ie/news/business/2026/1201/1601278-euro-zone-flash-inflation-november-reading/",
-   "fecha": "2026-12-01"
+   "url": "https://www.newsquawk.com/headlines/preview-us-november-2026-jobs-data-is-due-on-4th-december-at-1330gmt0830est",
+   "fecha": "2026-12-03"
   }
  ],
  "eventos": [
@@ -377,7 +384,7 @@
    "tipo": "NFP",
    "nombre": "Empleo EE. UU. (noviembre)",
    "t": "2026-12-04T13:30:00Z",
-   "esperado": "+90.000 (rango +60.000/+95.000) · paro 4,1 %",
+   "esperado": "+90.000 (FactSet; Newsquawk +92.000) · paro 4,1 % · salarios +0,3 % m/m",
    "anterior": "+165.000 · paro 4,1 %"
   },
   {
@@ -385,7 +392,7 @@
    "tipo": "FOMC",
    "nombre": "Fed (FOMC) + proyecciones",
    "t": "2026-12-09T19:00:00Z",
-   "esperado": "Sube 25 pb → 4,00–4,25 % (~99 % en FedWatch a 27-nov)",
+   "esperado": "Sube 25 pb → 4,00–4,25 % (≈94 % en mercados de predicción a 3-dic; 93/93 economistas en sondeo Reuters; ≈5 % de 50 pb)",
    "anterior": "Mantiene 3,75–4,00 %"
   },
   {
@@ -1223,52 +1230,60 @@
     ]
    ]
   },
-  "texto": "Series sin actualizar hoy: la consulta a FRED no estuvo disponible en esta revisión, así que se conservan los últimos datos (hasta el 18–25 de noviembre). Liquidez neta plana, con ligera mejora en noviembre por la bajada de la cuenta del Tesoro, y repos inversos agotados (≈0). Lo que ha cambiado es el precio del dinero: el bono a 10 años ha vuelto por encima del 5 % (5,08 % al cierre del 2-dic) y el dólar está en máximos desde principios de 2025, un entorno que endurece las condiciones financieras."
+  "texto": "Series sin actualizar hoy: la consulta a FRED no estuvo disponible en esta ejecución, así que se conservan los últimos datos (hasta el 18–25 de noviembre). Liquidez neta plana, con ligera mejora en noviembre por la bajada de la cuenta del Tesoro, y repos inversos agotados (≈0). El precio del dinero sigue endureciéndose: el 10 años cerró el 3-dic en el 5,10 % (≈5,07 % esta madrugada) y el dólar está en máximos desde abril de 2025."
  },
  "fuentes": [
   {
-   "t": "TokenPost: BTC por debajo de 57.000 $",
-   "url": "https://www.tokenpost.com/news/investing/67561"
+   "t": "CBS News: bitcoin y el aviso de la NSA",
+   "url": "https://www.cbsnews.com/news/bitcoin-cryptography-ai-nsa-warning/"
   },
   {
-   "t": "TokenPost: liquidaciones de ETH",
-   "url": "https://www.tokenpost.com/news/investing/67566"
+   "t": "CoinDesk: el aviso criptográfico y la caída de BTC",
+   "url": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk"
   },
   {
-   "t": "TokenPost: flujos de ETF del 2-dic",
-   "url": "https://www.tokenpost.com/news/investing/67558"
+   "t": "TokenPost: flujos de ETF del 3-dic",
+   "url": "https://www.tokenpost.com/news/investing/68168"
   },
   {
-   "t": "Admirals: BTC el 2-dic, flujos y niveles",
-   "url": "https://admiralmarkets.com/analytics/traders-blog/bitcoin-price-today-2-december-2026-etf-outflows"
+   "t": "The Block: JPMorgan y respuestas al riesgo cuántico",
+   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-04-jpmorgan-bitcoin-short-covering-crypto-leaders-address-post-quantum-fears-more-news-449758"
   },
   {
-   "t": "Global Eye 24: BTC y temores criptográficos",
-   "url": "https://globaleye24.com/news/bitcoin-falls-to-57-000-as-cryptography-fears-hit-crypto-4172"
+   "t": "KuCoin: informe diario cripto del 4-dic (miedo y codicia)",
+   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-4-2026"
   },
   {
-   "t": "OKX Orbit: BTC el 2-dic",
-   "url": "https://www.okx.com/en-us/orbit/insight/94370441809536"
+   "t": "investingLive: resumen de la sesión americana del 3-dic",
+   "url": "https://www.louisvelazquez.com/investinglive-americas-fx-news-wrap-3-dec-bitcoin-breaks-november-low-as-u-s-stocks-rebound/"
   },
   {
-   "t": "N Globe News: cierre de Wall Street del 2-dic",
-   "url": "https://nglobenews.com/en/article/us-stocks-close-dec2-dow-nasdaq-split-2026-12-02"
+   "t": "investingLive: sesión asiática del 4-dic",
+   "url": "https://investinglive.com/news/investinglive-asia-pacific-session-wrap-dip-buyers-lose-their-grip-ahead-of-us-non-farm-payrolls/"
   },
   {
-   "t": "1Trader: ISM manufacturero y JOLTS",
-   "url": "https://1trader.com/en/us-ism-2026-12-01/"
+   "t": "Bloomberg / swissinfo: mercados y OpenAI, 4-dic",
+   "url": "https://www.swissinfo.ch/eng/stocks-slump-on-ai-revenue-concerns,-bitcoin-falls:-markets-wrap/92485213"
   },
   {
-   "t": "ADP: informe de empleo de noviembre",
-   "url": "https://www.prnewswire.com/news-releases/adp-national-employment-report-private-sector-employment-increased-by-76-000-jobs-in-november-302955374.html"
+   "t": "N Globe News: cierre de Wall Street del 3-dic",
+   "url": "https://nglobenews.com/es/article/us-stocks-close-dec3-mixed-dow-streak-ends-2026-12-03"
   },
   {
-   "t": "Admirals: previa del empleo del 4-dic",
-   "url": "https://admiralmarkets.com/analytics/traders-blog/nonfarm-payrolls-december-4-2026-preview"
+   "t": "Startup Fortune: peticiones de paro",
+   "url": "https://startupfortune.com/us-jobless-claims-fall-to-181000-a-57-year-low-a-week-before-the-feds-december-9-meeting/"
   },
   {
-   "t": "Investing.com: FedWatch, 27-nov",
-   "url": "https://www.investing.com/analysis/feds-december-rate-hike-is-priced-in-but-january-remains-uncertain-200692473"
+   "t": "Newsquawk: previa del empleo de noviembre",
+   "url": "https://www.newsquawk.com/headlines/preview-us-november-2026-jobs-data-is-due-on-4th-december-at-1330gmt0830est"
+  },
+  {
+   "t": "Unusual Whales: previa del empleo y probabilidades de la Fed",
+   "url": "https://unusualwhales.com/news/november-jobs-report-preview-fed-hike-odds-2026-12-03"
+  },
+  {
+   "t": "Day Open Briefing: dólar, petróleo y sondeo Reuters",
+   "url": "https://thelibraryestate.com/forex-day-open-briefing-dollar-holds-above-105-ahead-of-us-payrolls-test-dec-4-2026/"
   },
   {
    "t": "Continuum Economics: previa del IPC de noviembre",
@@ -1277,14 +1292,6 @@
   {
    "t": "RTÉ: inflación de la eurozona",
    "url": "https://www.rte.ie/news/business/2026/1201/1601278-euro-zone-flash-inflation-november-reading/"
-  },
-  {
-   "t": "PiQ Markets: Ormuz y Brent",
-   "url": "https://piqmarkets.com/story/iran-says-two-more-tankers-struck-hormuz-mines-brent-at-96-20"
-  },
-  {
-   "t": "Senado de EE. UU.: audiencia sobre controles de exportación",
-   "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
   },
   {
    "t": "Fed: calendario FOMC",
