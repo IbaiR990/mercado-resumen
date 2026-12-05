@@ -1,18 +1,18 @@
 {
  "version": 1,
- "actualizado": "2026-12-04T23:18:46+01:00",
+ "actualizado": "2026-12-05T07:41:44+01:00",
  "sesgo": {
   "direccion": "bajista",
   "confianza": "media",
-  "texto": "El empleo salió flojo (−6.000) y bajó rendimientos y dólar, pero no sirvió de alivio: la venta de tecnología por Nvidia (retraso de su informe trimestral) y OpenAI (ingresos un 20 % por debajo de su objetivo) arrastró a Wall Street y BTC perdió los 50.000 $ por primera vez desde febrero de 2024, hasta ≈48.000 $. Que un dato que debería ayudar no frene la caída es mala señal; el único apoyo nuevo es que el mercado ya ve menos subidas de la Fed en 2027."
+  "texto": "La caída se aceleró en la noche del viernes: BTC tocó ≈42.000 $ (mínimo desde febrero de 2024) y ahora cotiza en torno a 44.500 $, un 15–17 % menos en 24 h y por debajo de su precio realizado (≈52.500 $), algo que no pasaba desde 2023. Ni el empleo negativo ni la bajada del bono han servido de freno: mandan el pánico por el riesgo cuántico, las liquidaciones forzosas y la venta de tecnología (Nvidia, OpenAI). El sesgo sigue bajista, aunque la capitulación ya es extrema y eso aumenta el riesgo de rebotes violentos."
  },
- "lo_unico": "BTC ha perdido los 50.000 $ (≈48.000–50.000 $ esta noche) pese a un empleo flojo que bajó el 10 años hacia el 5,0 %: manda el miedo a la IA y al riesgo cuántico, no la macro. Entra el fin de semana con poca liquidez y miedo extremo (índice de CMC en 4). Los 50.000 $ pasan a ser resistencia; la semana que viene llegan la Fed (miércoles 9, subida de 25 pb descontada) y el IPC (jueves 10).",
+ "lo_unico": "BTC se desplomó hasta ≈42.000 $ el viernes por la noche (23:05 UTC en Binance) con ≈3.600 M$ liquidados en 24 h, casi todo en largos, y rebota a ≈44.500 $ esta mañana. Es fin de semana, con poca liquidez y miedo extremo (Alternative.me en 9; CMC llegó a 4): espera movimientos bruscos en ambos sentidos. Los 48.000–50.000 $ pasan a ser resistencia. La semana que viene llegan la Fed (miércoles 9, subida de 25 pb descontada al ≈97 %) y el IPC (jueves 10).",
  "macro": {
-  "texto": "El empleo de noviembre sorprendió a la baja: −6.000 puestos (consenso +90.000), con revisiones de −78.000 en septiembre y octubre (octubre queda en +144.000) y el sector privado en solo +6.000. El paro bajó al 4,0 %, pero porque la población activa cayó en 178.000 personas, y los salarios subieron un 0,2 % (3,0 % anual), menos de lo previsto. Es la cuarta lectura negativa desde la pandemia y contrasta con las peticiones de paro en mínimos desde 1969 y el ISM de servicios fuerte de ayer. El 10 años bajó unos 9 pb hacia el 5,0 % y el 2 años al ≈4,79 %; el dólar cedió (EUR/USD 1,083, USD/JPY 160,7) aunque encadena su sexta semana al alza. La Fed sigue con la subida de 25 pb del 9-dic totalmente descontada, pero el mercado pasa de esperar casi cuatro subidas en total a una más al menos dos en 2027. Trump dijo que Warsh le había anticipado buenos datos de empleo. Brent ≈91 $. En Europa, el BCE sigue apuntando a subir el 17-dic.",
+  "texto": "El empleo de noviembre sorprendió a la baja: −6.000 puestos (consenso ≈+90.000), con revisiones de −78.000 en septiembre y octubre; el paro bajó al 4,0 % por la caída de la población activa y los salarios subieron un 3,0 % anual, el menor avance en casi seis años. El 10 años bajó hacia el 5,0 % y el dólar cedió, pero Wall Street cerró en rojo por la tecnología: S&P 500 −1,5 %, Nasdaq −2,4 %, Dow −0,8 %. Nvidia cayó ≈8 % y otro 3,5 % fuera de hora tras admitir «debilidades materiales» en su control interno y retrasar su informe trimestral (prevé presentarlo dentro de la prórroga de cinco días); OpenAI, según la prensa, factura un 20 % por debajo de su objetivo. Pese al empleo, FedWatch da un 96,6 % a una subida de 25 pb el 9-dic (3,4 % a 50 pb); lo que se recorta son las subidas de 2027. El oro recuperó los 3.700 $. En Europa, el BCE sigue apuntando a subir el 17-dic.",
   "fed": {
    "tipo": "3,75–4,00 %",
    "ultimo": "Mantiene (28-oct, 10-2)",
-   "proximo": "9-dic: subida de 25 pb totalmente descontada tras el empleo; menos subidas esperadas en 2027"
+   "proximo": "9-dic: subida de 25 pb al 96,6 % (FedWatch), 50 pb al 3,4 %; menos subidas esperadas en 2027"
   },
   "bce": {
    "tipo": "Depósito 2,50 %",
@@ -21,33 +21,62 @@
   }
  },
  "sentimiento": {
-  "tono": -0.9,
+  "tono": -1.0,
   "etiqueta": "Muy negativo",
-  "texto": "Capitulación: el índice de miedo y codicia de CoinMarketCap cayó a 4 y la volatilidad implícita de Deribit (DVOL) a 95,6. Glassnode calcula 4.000 M$ de pérdidas realizadas el 3-dic, récord por encima de junio de 2022, y los ETF de bitcoin perdieron 715,6 M$ ese día con más de 10.000 M$ de volumen. El jueves se liquidaron ≈1.450 M$ en largos de BTC y más de 2.700 M$ en todo el mercado cripto (CoinGlass vía Bloomberg). A Wall Street se suma el pesimismo sobre la IA: Nvidia −7,8 %, Oracle −9,4 %. Flujos de ETF del 4-dic: desconocidos aún.",
-  "lectura_contraria": "Es exactamente el escenario de tu idea: miedo en 4, pérdidas realizadas récord, titulares de «criptografía rota» y de burbuja de la IA, y un precio redondo (50.000 $) perdido en viernes. Así suelen verse los mínimos. Pero es un aviso, no una señal: la liquidez y el crédito siguen en contra (10 años en el 5 %, dólar fuerte, Fed subiendo el miércoles) y ni siquiera un empleo negativo ha frenado la venta, así que la capitulación puede no haber terminado."
+  "texto": "Pánico y capitulación. Índice de miedo y codicia de Alternative.me en 9 (6 el día anterior) y el de CoinMarketCap tocó 4, mínimo histórico. Liquidaciones de ≈3.600 M$ en 24 h (≈3.150 M$ en largos), más de 2.000 M$ en una sola hora (CoinGlass vía Bloomberg y Binance). Glassnode calcula 4.000 M$ de pérdidas realizadas el 3-dic, récord. ETF de bitcoin: −715,6 M$ el 3-dic y ≈−7 M$ el 4-dic (datos incompletos). Standard Chartered recorta su objetivo de fin de año de 100.000 a 60.000 $, Metaplanet abandona su meta de 100.000 BTC, Trump Media aporta garantías a un préstamo respaldado en BTC y circulan rumores no confirmados sobre avances de la IA en criptografía (OpenAI los niega).",
+  "lectura_contraria": "Esto encaja de lleno con tu idea: titulares apocalípticos (criptografía «rota», llamadas de margen, objetivos recortados), miedo en mínimos históricos, liquidaciones récord y el inversor medio en pérdidas por primera vez desde 2023. Así suelen verse las zonas de mínimo. Pero es un aviso, no una señal: la liquidez y el crédito siguen en contra (10 años en torno al 5 %, dólar fuerte, Fed subiendo el miércoles) y el relato cuántico no se resuelve con un dato macro, así que la venta forzada puede tener otra pata."
  },
  "escenarios": {
   "alcista": {
-   "texto": "El empleo negativo empieza a pesar más que el relato cuántico: bajan rendimientos y dólar, la Fed sube el 9-dic pero suena menos dura para 2027, se agotan los vendedores tras la pérdida récord y BTC recupera los 50.000 $.",
-   "confirmacion": "Cierre diario por encima de 50.800 $ (mínimo del 3-dic) y luego de 55.000 $, con vuelta a entradas en los ETF y el 10 años por debajo del 5 %.",
-   "invalidacion": "Nuevo mínimo por debajo de ≈47.500 $ en el fin de semana."
+   "texto": "El lavado de apalancamiento ya está hecho: los vendedores forzosos se agotan en el fin de semana, se desmienten o rebajan los rumores cuánticos, Nvidia presenta su informe sin sorpresas y la Fed sube el 9-dic con mensaje más suave para 2027. BTC recupera la zona de 48.000–50.000 $.",
+   "confirmacion": "Cierre diario por encima de 48.000 $ y después de 50.000 $, con vuelta a entradas en los ETF y el 10 años por debajo del 5 %.",
+   "invalidacion": "Pérdida del mínimo de ≈42.000 $."
   },
   "bajista": {
-   "texto": "El fin de semana con poca liquidez alarga la caída; la venta de tecnología sigue el lunes (Nvidia, OpenAI) y la Fed sube con mensaje duro, con BTC buscando niveles de 45.000 $ o menos sin soporte técnico claro.",
-   "confirmacion": "Rechazo en 50.000–50.800 $ y cierre diario por debajo de 48.000 $, con más salidas de ETF.",
-   "invalidacion": "Cierre diario por encima de 52.500 $."
+   "texto": "La poca liquidez del fin de semana y nuevas ventas forzosas (préstamos con garantía en BTC, empresas tesoreras) llevan a BTC por debajo del mínimo; el lunes sigue la venta de tecnología y la Fed sube con mensaje duro.",
+   "confirmacion": "Cierre diario por debajo de 42.000 $, con más salidas de ETF el lunes.",
+   "invalidacion": "Cierre diario por encima de 50.000 $."
   }
  },
- "abogado_diablo": "El sesgo es bajista, pero la macro acaba de girar a favor: el empleo cae, las revisiones son negativas, los salarios se moderan y el bono baja, justo cuando la Fed ya tiene descontada su subida. Con el miedo en 4, pérdidas realizadas récord y DVOL en 95, casi todo el que quería vender por pánico ya lo ha hecho. JPMorgan veía el posicionamiento en extremo bajista y posible cierre de cortos. Si Nvidia aclara el retraso y la Fed del miércoles abre la puerta a pausar en 2027, el rebote podría ser rápido hacia 52.000–55.000 $.",
+ "abogado_diablo": "El sesgo es bajista, pero casi todo lo que podía salir mal ya ha salido: liquidaciones de largos récord, pérdidas realizadas récord, miedo en 4–9, precio un 15 % por debajo del coste medio de los tenedores y objetivos recortados por los grandes bancos. La macro, además, gira a favor: el empleo cae, los salarios se moderan y el bono baja, con la subida de la Fed ya descontada. Los expertos citados (TD Cowen, StoneX) dicen que no hay una amenaza cuántica inmediata para Bitcoin. Si el fin de semana aguanta sobre 42.000 $, un rebote rápido hacia 48.000–50.000 $ por cierre de cortos es perfectamente posible.",
  "proximas_24h": [
-  "Fin de semana (5–6 dic): liquidez baja en cripto; vigilar si BTC defiende ≈48.000 $ o recupera los 50.000 $.",
-  "Flujos de los ETF de bitcoin del viernes 4-dic (se publican esta noche o el lunes).",
-  "Nvidia: explicación del retraso de su informe trimestral (10-Q) y reacción del lunes en tecnología.",
-  "Lunes y martes: previa de la Fed del miércoles 9-dic (subida de 25 pb descontada) y del IPC del jueves 10-dic.",
-  "Yen en ≈160,7 por dólar: riesgo de intervención de Japón.",
-  "Qué cambiaría el sesgo: cierre diario por encima de 52.500 $ con el 10 años bajo el 5 %; a peor, cierre por debajo de 48.000 $."
+  "Fin de semana (5–6 dic): liquidez baja; vigilar si BTC defiende el mínimo de ≈42.000 $ o recupera 48.000 $.",
+  "Ventas forzosas: préstamo de Trump Media con garantía en BTC, Metaplanet y otras empresas tesoreras.",
+  "Rumores sobre IA y criptografía (OpenAI los niega) y respuesta de los desarrolladores de Bitcoin.",
+  "Flujos completos de los ETF de bitcoin del viernes 4-dic (lunes).",
+  "Lunes: reacción de Nvidia y la tecnología; Huang declara el 10-dic ante el Comité de Inteligencia de la Cámara.",
+  "Semana: Fed el miércoles 9 (subida de 25 pb descontada) e IPC el jueves 10.",
+  "Qué cambiaría el sesgo: cierre diario por encima de 50.000 $ con el 10 años bajo el 5 %; a peor, cierre por debajo de 42.000 $."
  ],
  "titulares": [
+  {
+   "t": "Bitcoin se hunde hasta 42.000 $ y se profundiza la venta en cripto",
+   "fuente": "Crypto Briefing",
+   "tono": -1,
+   "url": "https://cryptobriefing.com/bitcoin-plunges-42000-crypto-selloff/",
+   "fecha": "2026-12-05"
+  },
+  {
+   "t": "Bitcoin cae a 42.000 $, mínimo desde febrero de 2024, y pierde un 16 % en el día",
+   "fuente": "Cryptonews",
+   "tono": -1,
+   "url": "https://cryptonews.net/news/bitcoin/33853593/",
+   "fecha": "2026-12-05"
+  },
+  {
+   "t": "Nvidia retrasa su informe trimestral y admite fallos de control interno",
+   "fuente": "The Daily Star",
+   "tono": -1,
+   "url": "https://www.thedailystar.net/news/world/news/nvidia-delays-10-q-admits-management-failings-scrutiny-over-huang-mounts-4353126",
+   "fecha": "2026-12-05"
+  },
+  {
+   "t": "Las bolsas caen por OpenAI y Nvidia: Nasdaq −2,4 %, S&P 500 −1,5 %",
+   "fuente": "Yahoo Finance",
+   "tono": -1,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-plummet-openai-nvidia-drag-210308008.html",
+   "fecha": "2026-12-04"
+  },
   {
    "t": "EE. UU. destruye 6.000 empleos en noviembre; el paro baja al 4,0 %",
    "fuente": "CNBC",
@@ -56,52 +85,24 @@
    "fecha": "2026-12-04"
   },
   {
-   "t": "Las nóminas caen en 6.000 y septiembre y octubre se revisan a la baja en 78.000",
-   "fuente": "First Trust",
-   "tono": -1,
-   "url": "https://www.ftportfolios.com/Commentary/EconomicResearch/2026/12/4/nonfarm-payrolls-declined-6,000-in-november",
+   "t": "La subida de la Fed sigue descontada al 96,6 % pese al mal dato de empleo",
+   "fuente": "TradingKey",
+   "tono": 0,
+   "url": "https://www.tradingkey.com/analysis/commodities/metal/262335505-us-december-fomc-preview-weak-payrolls-fed-hike-expectations-gold-tradingkey",
    "fecha": "2026-12-04"
   },
   {
-   "t": "El rendimiento del bono a 10 años baja tras el inesperado descenso del empleo",
-   "fuente": "CNBC",
+   "t": "Rebota bitcoin por encima de 45.000 USDT y modera su caída diaria",
+   "fuente": "TokenPost",
    "tono": 1,
-   "url": "https://www.cnbc.com/amp/2026/12/04/treasury-yields-bonds-fed.html",
-   "fecha": "2026-12-04"
-  },
-  {
-   "t": "Bitcoin cae por debajo de 50.000 $ por primera vez desde 2024",
-   "fuente": "CoinDesk",
-   "tono": -1,
-   "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
-   "fecha": "2026-12-04"
-  },
-  {
-   "t": "Las bolsas caen por la tecnología y el mal dato de empleo; Nvidia −7,8 %",
-   "fuente": "FinancialJuice",
-   "tono": -1,
-   "url": "https://features.financialjuice.com/2026/12/04/stocks-slide-as-technology-concerns-and-weak-us-payrolls-data-weigh-on-sentiment-us-market-wrap/",
-   "fecha": "2026-12-04"
+   "url": "https://www.tokenpost.com/news/investing/69089",
+   "fecha": "2026-12-05"
   },
   {
    "t": "Los ETF de bitcoin pierden 716 M$ en el «mayor día de capitulación» de la historia",
    "fuente": "The Block",
    "tono": -1,
    "url": "https://theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147",
-   "fecha": "2026-12-04"
-  },
-  {
-   "t": "El dólar retrocede tras la sorpresa del empleo y alivia la presión sobre el yen",
-   "fuente": "TipRanks",
-   "tono": 0,
-   "url": "https://www.tipranks.com/news/dollar-retreats-after-surprise-u-s-job-losses-lift-the-euro-and-pound-while-easing-yen-pressure",
-   "fecha": "2026-12-04"
-  },
-  {
-   "t": "Nvidia cae un 7,7 % por el retraso de su informe trimestral",
-   "fuente": "Longbridge",
-   "tono": -1,
-   "url": "https://longbridge.com/en/news/307784192",
    "fecha": "2026-12-04"
   }
  ],
@@ -388,14 +389,14 @@
    "anterior": "+165.000 → revisado a +144.000 · paro 4,1 %",
    "real": "−6.000 · paro 4,0 % · salarios +0,2 % m/m (3,0 % a/a)",
    "efecto": "dovish",
-   "resumen": "Destrucción de empleo por sorpresa y revisiones a la baja de −78.000 en sep-oct, aunque el paro bajó al 4,0 % por la caída de la población activa. El 10 años bajó ≈9 pb hacia el 5,0 % y el dólar cedió (EUR/USD 1,083), pero las bolsas cayeron (S&P −1,5 %, Nasdaq 100 −2,6 %) por Nvidia y OpenAI, y BTC perdió los 50.000 $ (≈48.000–50.000 $). La subida de la Fed del 9-dic sigue descontada; se recortan las de 2027."
+   "resumen": "Destrucción de empleo por sorpresa y revisiones de −78.000 en sep-oct, aunque el paro bajó al 4,0 % por la caída de la población activa. El 10 años bajó hacia el 5,0 % y el dólar cedió, pero las bolsas cerraron en rojo (S&P −1,5 %, Nasdaq −2,4 %) por Nvidia y OpenAI y BTC se hundió por la noche hasta ≈42.000 $. La subida de la Fed del 9-dic sigue descontada (96,6 %); se recortan las de 2027."
   },
   {
    "id": "FOMC-2026-12-09",
    "tipo": "FOMC",
    "nombre": "Fed (FOMC) + proyecciones",
    "t": "2026-12-09T19:00:00Z",
-   "esperado": "Sube 25 pb → 4,00–4,25 % (sigue descontada del todo tras el empleo; el mercado recorta las subidas de 2027)",
+   "esperado": "Sube 25 pb → 4,00–4,25 % (96,6 % en FedWatch; 3,4 % a 50 pb); el mercado recorta las subidas de 2027",
    "anterior": "Mantiene 3,75–4,00 %"
   },
   {
@@ -1221,44 +1222,56 @@
     ]
    ]
   },
-  "texto": "Datos de FRED actualizados (hasta el 2–4 de diciembre). La liquidez neta empeoró en la última semana: el balance de la Fed sigue plano (≈6,74 billones $) y la cuenta del Tesoro subió unos 61.000 M$ hasta ≈963.000 M$, lo que retira dinero del sistema; los repos inversos siguen agotados (<1.000 M$). M2 sigue creciendo (+5,9 % anual en octubre). El precio del dinero aprieta: el 10 años cerró el 3-dic en el 5,08 % y hoy bajó hacia el 5,0 % tras el empleo; el dólar amplio está en máximos de varios meses."
+  "texto": "Series de FRED sin actualizar en esta revisión (la consulta no pudo hacerse); los datos llegan al 2–4 de diciembre. La liquidez neta empeoró en la última semana: balance de la Fed plano (≈6,74 billones $), cuenta del Tesoro +61.000 M$ hasta ≈963.000 M$ (retira dinero del sistema) y repos inversos agotados (<1.000 M$). M2 sigue creciendo (+5,9 % anual en octubre). El 10 años cerró el 3-dic en el 5,08 % y bajó hacia el 5,0 % tras el empleo; el dólar amplio sigue en máximos de varios meses."
  },
  "fuentes": [
   {
+   "t": "Crypto Briefing: bitcoin cae a 42.000 $",
+   "url": "https://cryptobriefing.com/bitcoin-plunges-42000-crypto-selloff/"
+  },
+  {
+   "t": "Cryptonews: mínimo de 42.000 $ y Trump Media",
+   "url": "https://cryptonews.net/news/bitcoin/33853593/"
+  },
+  {
+   "t": "KuCoin: liquidaciones y rumores sobre criptografía",
+   "url": "https://www.kucoin.com/news/flash/bitcoin-falls-below-42-000-amid-p-bqp-rumors-and-market-panic"
+  },
+  {
+   "t": "Binance Square: resumen cripto del 5-dic",
+   "url": "https://www.binance.com/en/square/post/395426512062512"
+  },
+  {
+   "t": "TokenPost: rebote sobre 45.000 USDT",
+   "url": "https://www.tokenpost.com/news/investing/69089"
+  },
+  {
+   "t": "MarketAlleys: precios a las 05:44 UTC del 5-dic",
+   "url": "https://www.marketalleys.com/post/marketalleys-daily-brief-2026-12-05"
+  },
+  {
+   "t": "CoinDesk: directo del 4-dic",
+   "url": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff"
+  },
+  {
+   "t": "Cryptonews: niveles técnicos y flujos de ETF",
+   "url": "https://cryptonews.net/news/bitcoin/33848719/"
+  },
+  {
+   "t": "Yahoo Finance: cierre de Wall Street del 4-dic",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-plummet-openai-nvidia-drag-210308008.html"
+  },
+  {
+   "t": "The Daily Star: Nvidia retrasa su 10-Q",
+   "url": "https://www.thedailystar.net/news/world/news/nvidia-delays-10-q-admits-management-failings-scrutiny-over-huang-mounts-4353126"
+  },
+  {
+   "t": "TradingKey: FedWatch tras el empleo",
+   "url": "https://www.tradingkey.com/analysis/commodities/metal/262335505-us-december-fomc-preview-weak-payrolls-fed-hike-expectations-gold-tradingkey"
+  },
+  {
    "t": "CNBC: informe de empleo de noviembre",
    "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
-  },
-  {
-   "t": "First Trust: detalle del empleo de noviembre",
-   "url": "https://www.ftportfolios.com/Commentary/EconomicResearch/2026/12/4/nonfarm-payrolls-declined-6,000-in-november"
-  },
-  {
-   "t": "TokenPost: bitcoin tras el empleo",
-   "url": "https://www.tokenpost.com/news/investing/68583"
-  },
-  {
-   "t": "CoinDesk: bitcoin por debajo de 50.000 $",
-   "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years"
-  },
-  {
-   "t": "Yahoo Finance: bitcoin bajo 50.000 $ y liquidaciones",
-   "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-crashes-below-50k-first-213205600.html"
-  },
-  {
-   "t": "Yahoo Finance: bolsa del 4-dic",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
-  },
-  {
-   "t": "FinancialJuice: cierre de Wall Street del 4-dic",
-   "url": "https://features.financialjuice.com/2026/12/04/stocks-slide-as-technology-concerns-and-weak-us-payrolls-data-weigh-on-sentiment-us-market-wrap/"
-  },
-  {
-   "t": "Longbridge: Nvidia y rendimientos del 4-dic",
-   "url": "https://longbridge.com/en/news/307784192"
-  },
-  {
-   "t": "TipRanks: el dólar tras el empleo",
-   "url": "https://www.tipranks.com/news/dollar-retreats-after-surprise-u-s-job-losses-lift-the-euro-and-pound-while-easing-yen-pressure"
   },
   {
    "t": "The Block: flujos de ETF y pérdidas realizadas",
@@ -1275,10 +1288,6 @@
   {
    "t": "BLS: calendario del IPC",
    "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
-  },
-  {
-   "t": "BLS: calendario del informe de empleo",
-   "url": "https://www.bls.gov/schedule/news_release/empsit.htm"
   },
   {
    "t": "BCE: calendario de reuniones",
