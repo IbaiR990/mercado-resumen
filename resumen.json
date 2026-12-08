@@ -1,18 +1,18 @@
 {
  "version": 1,
- "actualizado": "2026-12-07T07:46:23+01:00",
+ "actualizado": "2026-12-08T07:42:08+01:00",
  "sesgo": {
   "direccion": "bajista",
   "confianza": "baja",
-  "texto": "Tras la peor semana desde junio de 2022 (≈−23 %) y un mínimo de ≈40.800 $ el sábado, BTC rebota a ≈47.500 $ porque OpenAI y Anthropic rebajaron el pánico criptográfico. El rebote aún no cambia la tendencia: el precio sigue por debajo de 48.000–50.000 $ y del precio realizado, la liquidez sigue en contra y esta semana llegan la Fed (miércoles) y el IPC (jueves). Sesgo bajista, pero con confianza baja: la sobreventa extrema hace probables nuevos tirones al alza."
+  "texto": "BTC aguanta el rebote en torno a 47.500 $ y los ETF vuelven a entradas (+214 M$ el lunes), pero el precio sigue por debajo de la resistencia de 48.700–50.000 $, suma nueve semanas seguidas de caídas (empata la racha de 2022) y Wall Street volvió a caer ayer arrastrada por Nvidia y Tesla. La liquidez sigue en contra: 10 años en torno al 5 % y la Fed subiendo mañana. Sesgo bajista con confianza baja: el miedo extremo y la sobreventa dejan espacio a tirones al alza."
  },
- "lo_unico": "BTC cotiza en ≈47.500 $ (+8 % en 24 h, CoinGecko a las 05:45 UTC) tras tocar ≈40.800 $ el sábado en Binance. El giro llegó con el comunicado conjunto de OpenAI y Anthropic: los fallos criptográficos hallados «no son una amenaza inmediata». Binance movió el domingo ≈248.600 BTC a carteras nuevas como precaución cuántica: es un movimiento interno, no una venta. La zona de 48.000–50.000 $ es la prueba de hoy; el miércoles la Fed sube 25 pb (descontado) y el jueves sale el IPC.",
+ "lo_unico": "Hoy empieza la reunión de la Fed (decisión mañana a las 20:00 en Madrid). BTC cotiza en ≈47.540 $ (06:05 UTC), con un rango de 46.550–47.700 $ desde la medianoche UTC: consolida el rebote del 16 % desde el mínimo del sábado. Los ETF de bitcoin cortaron tres días de salidas con +214 M$ el lunes (FBTC +340 M$; IBIT −120 M$, Farside). En bolsa, el S&P cayó un 1,0 % y el Nasdaq un 1,5 % por Nvidia (−5,7 %) y Tesla (−10,4 %). La subida de 25 pb está descontada (≈95 % en FedWatch): lo que moverá el mercado es el gráfico de puntos de 2027 y el tono de Warsh.",
  "macro": {
-  "texto": "Semana grande. La Fed decide el miércoles 9 (20:00 hora de Madrid, rueda de prensa de Warsh a las 20:30): la subida de 25 pb hasta 4,00–4,25 % está descontada casi al 100 %; lo que moverá el mercado es el gráfico de puntos de 2027 (AllianceBernstein espera unas dos subidas; más de dos sería una sorpresa dura). El jueves 10 llega el IPC de noviembre: Barclays prevé −0,1 % mensual por la gasolina y subyacente +0,2 % (tras tres meses en +0,3 %). Esta mañana los futuros del Nasdaq ceden ≈0,6 % y los del S&P ≈0,3 % tras el −2,4 % del Nasdaq el viernes; Taiwán llegó a caer más de un 4 %. El 10 años sube hacia el 5,03 %, el yen roza 161 por dólar y el Brent sube ≈1,4 % hasta ≈93 $ tras el ataque a petroleros cerca de Fujairah que reivindica la Guardia Revolucionaria iraní; el oro cede a ≈3.770 $. También esta semana: Broadcom y Adobe (miércoles), Costco (jueves), el informe trimestral pendiente de Nvidia y la comparecencia a puerta cerrada de Huang (día 10). La financiación temporal del Gobierno de EE. UU. vence el viernes 11. En Europa, los economistas de Reuters dan por hecha la subida del BCE al 2,75 % el 17-dic.",
+  "texto": "Lunes de aversión al riesgo en la tecnología: S&P 500 −1,02 % (7.222,54), Nasdaq −1,49 % (23.826,04) y Dow −0,67 %; Nvidia cayó un 5,7 % (−16,5 % en cuatro sesiones) tras retrasar su informe trimestral (10-Q) por «debilidades materiales» de control interno y la investigación sobre Huang, y Tesla se hundió un 10,4 % al romper las negociaciones de fusión con SpaceX. El VIX subió a 23,3. El 10 años cerró en el 5,01 % y el índice dólar bajó un 0,3 % hasta 104,65; el yen sigue en ≈160,5 por dólar. El petróleo cedió casi un 2 % (Brent ≈89,9 $) después de que Irán dijera que una salida diplomática a su programa nuclear sigue siendo posible; el oro, plano en ≈3.780 $. Esta madrugada Asia sube algo (Nikkei +0,2 %, Kospi +0,9 %, Hang Seng +0,5 %) y los futuros de EE. UU. rebotan ligeramente. La Fed se reúne hoy y mañana: la subida a 4,00–4,25 % está descontada (FedWatch: 94,6 % para 25 pb y 5,4 % para 50 pb, según datos del 4-dic); los futuros ya solo descuentan dos subidas en 2027 (antes del empleo eran tres) y un 65 % de opciones de otra subida en enero. Warsh no da orientación futura, y Logan (Dallas) pide al menos dos subidas más, mientras Waller aboga por 50 pb si no se señala enero. El jueves llega el IPC de noviembre: la mediana del sondeo del WSJ es −0,1 % mensual (3,7 % anual) y subyacente +0,2 % (2,9 % anual). También: Broadcom y Adobe el miércoles, Nvidia promete presentar el 10-Q el día 9, Huang comparece a puerta cerrada el jueves y la financiación del Gobierno de EE. UU. vence el viernes 11. El BCE decide el 17-dic, con una subida al 2,75 % como consenso.",
   "fed": {
    "tipo": "3,75–4,00 %",
    "ultimo": "Mantiene (28-oct, 10-2)",
-   "proximo": "9-dic: subida de 25 pb a 4,00–4,25 % descontada casi al 100 % (FedWatch); la clave es el gráfico de puntos de 2027"
+   "proximo": "9-dic: subida de 25 pb a 4,00–4,25 % descontada (≈95 % en FedWatch; 5 % para 50 pb); clave, el gráfico de puntos de 2027 (el mercado espera dos subidas)"
   },
   "bce": {
    "tipo": "Depósito 2,50 %",
@@ -21,82 +21,89 @@
   }
  },
  "sentimiento": {
-  "tono": -0.6,
+  "tono": -0.5,
   "etiqueta": "Negativo",
-  "texto": "El miedo sigue extremo, aunque afloja. El índice de miedo y codicia estaba en 8 el fin de semana. El viernes 4 los ETF de bitcoin perdieron 535,7 M$ (528,4 M$ de IBIT) y 1.800 M$ en cinco sesiones; los de ether, 70 M$ (Farside). Las liquidaciones bajaron de más de 3.600 M$ el viernes a ≈680 M$ el domingo. El RSI de 14 días está muy por debajo de 20. El relato pasa de «emergencia criptográfica» a «reto de migración a largo plazo»: Binance, River y mineros de 2009–2010 mueven monedas a direcciones nuevas, y Binance y OKX comprometen al menos 10 M$ cada uno para investigación poscuántica.",
-  "lectura_contraria": "Tu idea se ve casi de libro: titulares apocalípticos, miedo en 4–9, liquidaciones récord y la peor semana desde 2022 marcaron el mínimo del sábado, y el primer desmentido bastó para un rebote del 16 %. Pero es un aviso, no una señal: la liquidez y el crédito no han cambiado (10 años en torno al 5 %, dólar fuerte, Fed subiendo el miércoles) y el miedo de hoy puede ser solo una pausa. Vigila la Fed y el IPC: son la volatilidad que operas."
+  "texto": "El miedo sigue extremo: el índice de miedo y codicia marca 7 (6 el día anterior). Lo positivo: primera entrada en los ETF de bitcoin en cuatro sesiones (+214 M$ el lunes) tras una semana de −1.800 M$, la segunda peor de la historia; Coinbase subió un 7,9 % y el Bitcoin Security Consortium (BlackRock, Fidelity, Coinbase, Strategy, entre otros) respalda financiar y probar firmas poscuánticas, con borradores previstos para finales de enero. Lo negativo: nueve semanas seguidas de caídas, la semana pasada hubo 9.240 M$ en liquidaciones, Strategy usó su última ampliación para recomprar preferentes y no para comprar BTC, y Smarter Web vendió 805 BTC para devolver un préstamo. El RSI diario sigue en sobreventa (≈25).",
+  "lectura_contraria": "El patrón que sigues se sigue viendo: el mínimo del sábado llegó con titulares apocalípticos y el miedo en 4–8, y desde entonces el relato se ha suavizado (consorcio poscuántico, vuelta de las entradas en ETF) sin que el precio caiga. Pero es un aviso, no una señal: la liquidez y el crédito no han girado (10 años en el 5 %, Fed subiendo, cuenta del Tesoro alta) y el miedo puede durar semanas, como en 2022. La Fed de mañana y el IPC del jueves son la volatilidad que operas; un gráfico de puntos más suave sería el primer apoyo de liquidez."
  },
  "escenarios": {
   "alcista": {
-   "texto": "El rebote por cierre de cortos sigue: el relato cuántico se calma, los ETF dejan de sangrar, la Fed sube con un gráfico de puntos más suave para 2027 y el IPC sale bajo. BTC recupera 50.000 $ y apunta a la zona de 52.000–53.000 $ (precio realizado).",
-   "confirmacion": "Cierre diario por encima de 50.000 $, vuelta a entradas en los ETF y 10 años por debajo del 5 %.",
+   "texto": "Las entradas en los ETF continúan, la Fed sube con un gráfico de puntos de 2027 suave (dos subidas o menos) y el IPC sale bajo. El dólar y el 10 años bajan y BTC rompe 48.700–50.000 $ hacia la zona de 52.000–53.000 $ (precio realizado).",
+   "confirmacion": "Cierre diario por encima de 50.000 $, varios días de entradas en ETF y 10 años por debajo del 5 %.",
    "invalidacion": "Pérdida de 44.000 $ y, sobre todo, del mínimo de ≈40.800 $."
   },
   "bajista": {
-   "texto": "El rebote fracasa en 48.000–50.000 $: siguen las salidas de los ETF, la tecnología vuelve a caer (Nvidia, Broadcom) y la Fed sube con mensaje duro para 2027. BTC vuelve a buscar el mínimo de ≈40.800 $.",
-   "confirmacion": "Rechazo en 48.000–50.000 $ y cierre diario por debajo de 44.000 $, con más salidas de ETF.",
+   "texto": "El rebote se agota bajo 48.700–50.000 $: la tecnología sigue cayendo (Nvidia, Broadcom), Warsh y el gráfico de puntos suenan duros (más de dos subidas en 2027) o el IPC sorprende al alza. BTC vuelve a 44.000 $ y al mínimo de ≈40.800 $.",
+   "confirmacion": "Rechazo en 48.700–50.000 $, cierre diario por debajo de 45.000–44.000 $ y vuelta a las salidas en ETF.",
    "invalidacion": "Cierre diario por encima de 50.000 $."
   }
  },
- "abogado_diablo": "El sesgo es bajista, pero la causa inmediata del desplome (el miedo a que la IA rompiera la criptografía de Bitcoin) se ha desinflado en 48 horas: los propios laboratorios dicen que no es una amenaza inmediata y las grandes custodias responden migrando carteras, no vendiendo. Con el apalancamiento barrido, el miedo en mínimos históricos y el RSI por debajo de 20, el posicionamiento está muy limpio. Si la Fed sube lo esperado y el IPC confirma la bajada de la gasolina, el «evento» de la semana puede servir de excusa para un rebote hasta 50.000–53.000 $.",
+ "abogado_diablo": "El sesgo es bajista, pero el mercado ha dejado de caer con malas noticias: ayer el Nasdaq perdió un 1,5 % y Nvidia un 5,7 %, y aun así BTC subió y los ETF tuvieron entradas. Con el apalancamiento barrido (9.240 M$ liquidados la semana pasada), el miedo en 6–7, el RSI en sobreventa y la causa del pánico (la criptografía) en vías de solución coordinada, el posicionamiento está muy limpio. El empleo negativo ya ha recortado las subidas de 2027 de tres a dos; si el gráfico de puntos lo confirma y el IPC sale en −0,1 %, el dólar puede ceder y BTC subir a 50.000–53.000 $.",
  "proximas_24h": [
-  "Hoy: si BTC consolida sobre 48.000 $ o se rechaza en la zona de 48.000–50.000 $.",
-  "Apertura de Wall Street: futuros del Nasdaq en ≈−0,6 %; reacción de Nvidia y de los chips tras la caída de Taiwán.",
-  "Flujos de los ETF de bitcoin del lunes (se publican por la tarde y el martes).",
-  "Petróleo: ataque a petroleros cerca de Fujairah; un Brent más alto complica la bajada de la inflación.",
-  "Migración de carteras (Binance, River) y nuevos mensajes sobre criptografía.",
-  "Miércoles 9: Fed (20:00 en Madrid) y Broadcom; jueves 10: IPC (14:30 en Madrid) y Costco.",
+  "Hoy: primer día de la Fed (sin anuncio). Si BTC se mantiene sobre 46.000 $ o rompe 48.700 $.",
+  "Flujos de los ETF de bitcoin del martes: ¿segundo día de entradas o vuelven las salidas?",
+  "Wall Street: si Nvidia y los chips frenan la caída; Nvidia debe presentar el 10-Q antes del día 9.",
+  "Petróleo y dólar: Brent ≈89,5 $ y yen en ≈160,5; un dólar más débil ayudaría a BTC.",
+  "Mañana miércoles: Fed y gráfico de puntos (20:00 en Madrid), rueda de prensa de Warsh (20:30), Broadcom y Adobe al cierre.",
+  "Jueves 10: IPC de noviembre (14:30 en Madrid; consenso −0,1 % m/m, subyacente +0,2 %).",
   "Qué cambiaría el sesgo: cierre diario por encima de 50.000 $ con el 10 años bajo el 5 %; a peor, cierre por debajo de 44.000 $."
  ],
  "titulares": [
   {
-   "t": "Bitcoin sube un 2 % tras su peor semana desde la caída de Three Arrows",
-   "fuente": "CoinDesk",
-   "tono": 1,
-   "url": "https://coindesk.com/markets/2026/12/07/bitcoin-jumps-2-after-steepest-weekly-slide-since-three-arrows-collapse",
-   "fecha": "2026-12-07"
-  },
-  {
-   "t": "Binance mueve 248.600 BTC a carteras nuevas como precaución cuántica",
+   "t": "La subida de la Fed está descontada; las proyecciones de 2027 son la verdadera prueba",
    "fuente": "CoinDesk",
    "tono": 0,
-   "url": "https://www.coindesk.com/markets/2026/12/07/binance-moves-248-600-bitcoin-worth-usd11-billion-to-new-wallets-after-ai-warnings",
-   "fecha": "2026-12-07"
+   "url": "https://www.coindesk.com/markets/2026/12/08/fed-s-december-rate-hike-is-priced-in-projections-for-2027-are-the-real-test",
+   "fecha": "2026-12-08"
   },
   {
-   "t": "Bitcoin rebota por encima de 46.000 $ al calmar los laboratorios de IA el pánico criptográfico",
-   "fuente": "CNBC",
+   "t": "Vuelven las entradas a los ETF de bitcoin: +214 M$ liderados por FBTC",
+   "fuente": "CoinTurk / Farside",
    "tono": 1,
-   "url": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
-   "fecha": "2026-12-07"
+   "url": "https://en.coin-turk.com/bitcoin-etf-inflows-return-with-214-million-led-by-fidelity-fbtc/",
+   "fecha": "2026-12-08"
   },
   {
-   "t": "El rebote de bitcoin sigue siendo frágil mientras se evalúan los riesgos de la IA",
-   "fuente": "Bloomberg",
-   "tono": 0,
-   "url": "https://www.bloomberg.com/news/articles/2026-12-07/bitcoin-s-rebound-remains-fragile-as-traders-assess-ai-risks",
-   "fecha": "2026-12-07"
-  },
-  {
-   "t": "OpenAI y Anthropic: las vulnerabilidades criptográficas halladas «no son una amenaza inmediata»",
-   "fuente": "TechCrunch",
-   "tono": 1,
-   "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-   "fecha": "2026-12-05"
-  },
-  {
-   "t": "Las bolsas asiáticas recortan pérdidas y el petróleo sube tras el ataque en Fujairah",
-   "fuente": "FXBrokerTrust",
+   "t": "Bitcoin iguala la racha de nueve semanas de caídas de 2022 mientras vuelven las entradas en ETF",
+   "fuente": "TokenPost",
    "tono": -1,
-   "url": "https://www.fxbrokertrust.com/insights/asian-stocks-pare-ai-selloff-losses-oil-rises-on-fujairah-attack",
+   "url": "https://tokenpost.com/news/investing/70954",
+   "fecha": "2026-12-08"
+  },
+  {
+   "t": "Un consorcio de seguridad de Bitcoin respalda las propuestas de firmas poscuánticas",
+   "fuente": "Ad-hoc-news",
+   "tono": 1,
+   "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/bitcoin-price-security-consortium-backs-post-quantum-signature-proposals/70656485",
+   "fecha": "2026-12-08"
+  },
+  {
+   "t": "Las bolsas caen con Tesla y Nvidia; el rendimiento de EE. UU. y el dólar ceden antes de la Fed",
+   "fuente": "Reuters (vía Euronext)",
+   "tono": -1,
+   "url": "https://live.euronext.com/en/financial-news/stocks-fall-tesla-nvidia-us-yields-and-dollar-ease-ahead-fed",
    "fecha": "2026-12-07"
   },
   {
-   "t": "La Fed cierra 2026 en una «supersemana»: subida casi segura, gráfico de puntos de 2027 e IPC",
-   "fuente": "Longbridge",
-   "tono": 0,
-   "url": "https://longbridge.com/en/news/307871627",
+   "t": "Nvidia retrasa su 10-Q y admite debilidades materiales en sus controles financieros",
+   "fuente": "StockAnalysis",
+   "tono": -1,
+   "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses",
    "fecha": "2026-12-07"
+  },
+  {
+   "t": "La subida está descontada, la claridad no: el silencio de Warsh es el riesgo de fin de año",
+   "fuente": "Yahoo Finance",
+   "tono": 0,
+   "url": "https://finance.yahoo.com/economy/policy/articles/hike-priced-clarity-isnt-why-152129419.html",
+   "fecha": "2026-12-07"
+  },
+  {
+   "t": "Las bolsas asiáticas, mixtas tras el castigo a Nvidia y otras tecnológicas en Wall Street",
+   "fuente": "AP",
+   "tono": 0,
+   "url": "https://www.news4jax.com/business/2026/12/08/asian-stocks-are-mixed-after-nvidia-and-other-ai-stocks-drag-wall-st-lower/",
+   "fecha": "2026-12-08"
   }
  ],
  "eventos": [
@@ -389,7 +396,7 @@
    "tipo": "FOMC",
    "nombre": "Fed (FOMC) + proyecciones",
    "t": "2026-12-09T19:00:00Z",
-   "esperado": "Sube 25 pb → 4,00–4,25 % (≈100 % en FedWatch); foco en el gráfico de puntos de 2027 (≈2 subidas esperadas)",
+   "esperado": "Sube 25 pb → 4,00–4,25 % (FedWatch: 94,6 %; 5,4 % para 50 pb). Foco en el gráfico de puntos de 2027: los futuros descuentan dos subidas (tres antes del empleo)",
    "anterior": "Mantiene 3,75–4,00 %"
   },
   {
@@ -398,7 +405,7 @@
    "nombre": "IPC EE. UU. (noviembre)",
    "t": "2026-12-10T13:30:00Z",
    "anterior": "+0,4 % m/m · subyacente +0,3 %",
-   "esperado": "−0,1 % m/m · subyacente +0,2 % (Barclays); Continuum: ≈0,0 % · subyacente +0,3 %"
+   "esperado": "−0,1 % m/m · 3,7 % a/a · subyacente +0,2 % m/m (2,9 % a/a) (mediana del sondeo del WSJ)"
   },
   {
    "id": "BCE-2026-12-17",
@@ -1215,52 +1222,60 @@
     ]
    ]
   },
-  "texto": "Series de FRED sin actualizar en esta revisión (la consulta no pudo hacerse desde aquí); los datos llegan al 2–4 de diciembre. La última foto es de liquidez neta en retroceso: balance de la Fed plano (≈6,74 billones $), cuenta del Tesoro subiendo hasta ≈963.000 M$ (retira dinero del sistema) y repos inversos agotados (<1.000 M$). M2 sigue creciendo (+5,9 % anual en octubre). El 10 años cerró el 3-dic en el 5,08 % y esta mañana ronda el 5,03 %; el dólar amplio sigue en máximos de varios meses."
+  "texto": "Series de FRED sin actualizar en esta revisión (la consulta a la API no pudo hacerse desde aquí); los datos llegan al 2–4 de diciembre, y el próximo balance semanal de la Fed sale el jueves 10. La última foto sigue siendo de liquidez neta en retroceso: balance de la Fed plano (≈6,74 billones $), cuenta del Tesoro alta (≈963.000 M$, retira dinero del sistema) y repos inversos agotados (<1.000 M$). M2 sigue creciendo (+5,9 % anual en octubre). Según Reuters, el 10 años cerró el lunes 7 en el 5,01 % y el índice dólar bajó a 104,65: un pequeño respiro, sin cambio de tendencia."
  },
  "fuentes": [
   {
-   "t": "MarketAlleys: precios a las 05:45 UTC del 7-dic",
-   "url": "https://www.marketalleys.com/post/marketalleys-daily-brief-2026-12-07"
+   "t": "Ad-hoc-news: precio de BTC a las 06:05 UTC y consorcio poscuántico",
+   "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/bitcoin-price-security-consortium-backs-post-quantum-signature-proposals/70656485"
   },
   {
-   "t": "CoinDesk: peor semana desde junio de 2022",
-   "url": "https://coindesk.com/markets/2026/12/07/bitcoin-jumps-2-after-steepest-weekly-slide-since-three-arrows-collapse"
+   "t": "CoinTurk: flujos de ETF del 7-dic (Farside)",
+   "url": "https://en.coin-turk.com/bitcoin-etf-inflows-return-with-214-million-led-by-fidelity-fbtc/"
   },
   {
-   "t": "CoinDesk: Binance migra 248.600 BTC",
-   "url": "https://www.coindesk.com/markets/2026/12/07/binance-moves-248-600-bitcoin-worth-usd11-billion-to-new-wallets-after-ai-warnings"
+   "t": "TokenPost: nueve semanas de caídas, liquidaciones y RSI",
+   "url": "https://tokenpost.com/news/investing/70954"
   },
   {
-   "t": "TechCrunch: comunicado de OpenAI y Anthropic",
-   "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+   "t": "KuCoin: informe diario, miedo y codicia, tesorerías de BTC",
+   "url": "https://kucoin.com/news/articles/crypto-daily-market-report-december-8-2026"
   },
   {
-   "t": "OpenAI: comunicado conjunto sobre criptografía",
-   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+   "t": "Reuters vía Euronext: cierre del 7-dic (bolsas, bonos, dólar, petróleo)",
+   "url": "https://live.euronext.com/en/financial-news/stocks-fall-tesla-nvidia-us-yields-and-dollar-ease-ahead-fed"
   },
   {
-   "t": "The Library: mínimo del sábado, ETF y miedo y codicia",
-   "url": "https://thelibraryestate.com/cryptocurrency-markets-global-crypto-morning-brief-bitcoin-rebounds-above-46000-on-sunday-as-liquidations-shrink-to-677-million-after-saturdays-40833-low-dec-6-2026/"
+   "t": "The Company Chronicle: cierre del 7-dic, VIX, Nvidia y Tesla",
+   "url": "https://thecompanychronicle.com/story/stocks-close-sp500-down-1-percent-tesla-10-percent-nvidia-5-8-percent-december-7-2026"
   },
   {
-   "t": "FXBrokerTrust: Asia, futuros, petróleo y Fujairah",
-   "url": "https://www.fxbrokertrust.com/insights/asian-stocks-pare-ai-selloff-losses-oil-rises-on-fujairah-attack"
+   "t": "AP: Asia el 8-dic",
+   "url": "https://www.news4jax.com/business/2026/12/08/asian-stocks-are-mixed-after-nvidia-and-other-ai-stocks-drag-wall-st-lower/"
   },
   {
-   "t": "Longbridge: agenda de la semana (Fed, IPC, resultados)",
-   "url": "https://longbridge.com/en/news/307871627"
+   "t": "CoinDesk: previa de la Fed",
+   "url": "https://www.coindesk.com/markets/2026/12/08/fed-s-december-rate-hike-is-priced-in-projections-for-2027-are-the-real-test"
   },
   {
-   "t": "FrenzyCap: probabilidades FedWatch del 9-dic",
-   "url": "https://www.frenzycap.com/fedwatch/2026-12-09"
+   "t": "Yahoo Finance: FedWatch y probabilidades de enero",
+   "url": "https://finance.yahoo.com/economy/policy/articles/hike-priced-clarity-isnt-why-152129419.html"
+  },
+  {
+   "t": "Admirals: previa de la Fed (horarios y gráfico de puntos)",
+   "url": "https://admiralmarkets.com/analytics/traders-blog/fed-rate-decision-december-2026-preview"
+  },
+  {
+   "t": "WiseVoter: consenso del IPC de noviembre (WSJ)",
+   "url": "https://wisevoter.com/world/us/2026/12/07/november-cpi-release-december-2026"
+  },
+  {
+   "t": "StockAnalysis: Nvidia retrasa el 10-Q",
+   "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses"
   },
   {
    "t": "TMGM/Reuters: sondeo sobre el BCE",
    "url": "https://www.tmgm.com/en/analysis/market-news/article/economists-agree-ecb-will-hike-rates-to-275-in-december-reuters-poll-shows-202611121202"
-  },
-  {
-   "t": "CNBC: informe de empleo de noviembre",
-   "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
   },
   {
    "t": "Fed: calendario FOMC",
