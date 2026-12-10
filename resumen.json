@@ -1,109 +1,109 @@
 {
  "version": 1,
- "actualizado": "2026-12-09T22:09:16+01:00",
+ "actualizado": "2026-12-10T07:50:17+01:00",
  "sesgo": {
   "direccion": "neutral",
   "confianza": "baja",
-  "texto": "La Fed ha sido más dura de lo esperado (dos subidas en 2027, y ocho de los 18 miembros ven tres), pero el mercado lo ha digerido: el 10 años bajó a ≈4,96 %, el S&P 500 recuperó toda la caída y BTC ronda los 50.000 $, con un máximo de 50.990 $ antes del anuncio. El sesgo pasa de bajista a neutral, con confianza baja: falta un cierre diario por encima de 50.000 $ y mañana el IPC puede cambiarlo todo."
+  "texto": "BTC cerró el miércoles por encima de 50.000 $, pero no ha aguantado: esta madrugada ha caído a ≈49.000 $ con los futuros del Nasdaq 100, que perdían un 1,6 % por nuevas dudas sobre la financiación de la IA. A favor quedan tres días seguidos de entradas en los ETF y el 10 años por debajo del 5 %. El sesgo sigue neutral, con confianza baja, hasta ver el IPC de las 14:30."
  },
- "lo_unico": "Mañana a las 14:30 (Madrid) sale el IPC de noviembre, y ahora pesa más: la Fed no se ha comprometido con enero, pero el mercado ya da un 77 % a otra subida (71 % el martes). Consenso: −0,1 % mensual y subyacente +0,2 %. Con BTC en torno a 50.000 $, un dato suave abre la puerta al precio realizado (≈51.570 $); una subyacente de +0,3 % o más pondría en duda el rebote.",
+ "lo_unico": "Hoy a las 14:30 (Madrid) sale el IPC de noviembre. Consenso: −0,1 % mensual (3,7 % anual) y subyacente +0,2 % (2,9 % anual). Mira la subyacente: la caída del dato general se debe sobre todo a la gasolina. Goldman y Citi esperan un +0,16 %; Bank of America, un 0,26 %, que se publicaría como +0,3 % y sería la sorpresa mala. BTC llega con 48.000 $ debajo y 51.000–51.570 $ encima.",
  "macro": {
-  "texto": "La Fed subió 25 pb, a 4,00–4,25 %, por unanimidad (12-0). La mediana de los tipos para finales de 2027 sube del 4,1 % al 4,6 %: dos subidas más, cuando en septiembre no marcaba ninguna; nueve miembros ven dos y ocho ven tres (Warsh no presenta previsiones). La inflación subyacente (PCE) prevista para 2027 pasa del 2,5 % al 2,7 %, y el crecimiento, del 2,4 % al 2,5 %. Warsh no dio señal sobre enero, insistió en que la prioridad es la inflación y dijo que no está muy pendiente de las bolsas. Reacción: el S&P 500 llegó a caer un 1,1 %, pero remontó en la última media hora y cerró plano (+0,01 %); el Nasdaq acabó con una ligera subida y el Dow, con una ligera bajada. El 10 años bajó unos 6 pb, a ≈4,96 %, y el 2 años unos 3 pb, a ≈4,80 %. El dólar subió un 0,4 % (DXY en 105,12) y luego borró la subida durante la rueda de prensa. Broadcom y Adobe presentaban tras el cierre (resultados aún desconocidos). Hoy también: ventas de viviendas usadas en EE. UU. en 3,49 millones, mínimo desde 2010, y subida del Banco de Canadá al 2,75 %. Mañana, IPC de noviembre; el viernes 11 vence la financiación del Gobierno de EE. UU., y el 17 decide el BCE (consenso: subida al 2,75 %).",
+  "texto": "La Fed subió ayer 25 pb, a 4,00–4,25 % (12-0), y prevé dos subidas más en 2027. Wall Street cerró plano (S&P 500 +0,01 %, en 7.258; Nasdaq, +0,16 %) y el 10 años bajó a ≈4,94–4,96 %. El ánimo cambió de noche: Nscale, respaldada por Nvidia, ha parado su centro de datos de 45.000 M$ en Virginia Occidental porque no tiene cerrada la financiación; espera retomarlo a principios de 2027. Hacia las 03:15 de Madrid, los futuros del S&P 500 perdían un 0,9 % y los del Nasdaq 100 un 1,6 %, y Nvidia caía cerca de un 1 % fuera de hora. Es un problema de crédito, no solo de tecnológicas. Asia aguantaba (MSCI Asia-Pacífico +0,5 %); el oro caía un 1,9 %, a ≈3.760 $, y el índice dólar rondaba 104,6. Hoy, IPC. Mañana viernes vence la financiación del Gobierno de EE. UU.; al cierre de esta edición no nos consta ninguna prórroga aprobada.",
   "fed": {
    "tipo": "4,00–4,25 %",
    "ultimo": "Sube 25 pb (9-dic, 12-0); prevé dos subidas más en 2027",
-   "proximo": "27-ene: 77 % de probabilidad de otra subida de 25 pb (FedWatch); Warsh no ha dado señal"
+   "proximo": "27-ene: 77 % de probabilidad de otra subida de 25 pb (FedWatch, cierre del 9-dic); Warsh no ha dado señal"
   },
   "bce": {
    "tipo": "Depósito 2,50 %",
    "ultimo": "Mantiene (29-oct)",
-   "proximo": "17-dic: subida de 25 pb al 2,75 %, consenso de los economistas (sondeo de Reuters); el presidente designado, Hernández de Cos, apoya un endurecimiento gradual"
+   "proximo": "17-dic: subida de 25 pb al 2,75 %; la esperan los 73 economistas del sondeo de Reuters (7–9 dic). 38 de ellos ven otra más el próximo trimestre, al 3,00 %"
   }
  },
  "sentimiento": {
-  "tono": -0.3,
-  "etiqueta": "Algo negativo",
-  "texto": "Del pánico a un alivio frágil. El índice de miedo y codicia estaba en 5 esta mañana (otra fuente lo daba en 14): miedo extremo en ambos casos. A favor: los ETF de bitcoin sumaron +418 M$ el martes (SoSoValue, dato revisado desde +282 M$), segundo día seguido de entradas, y BTC ha rebotado unos 10.000 $ desde el mínimo del fin de semana. En contra: parte del rebote viene del cierre forzado de posiciones cortas (≈318 M$ de los 471 M$ liquidados en 24 h), BTC sigue un 14 % por debajo de hace una semana y la Fed apunta a más subidas.",
-  "lectura_contraria": "Hoy ha encajado con tu patrón: miedo extremo, titulares malos y una Fed dura, y aun así el precio no ha caído. Que una mala noticia deje de hundir el mercado es típico de zonas de mínimos, pero es un aviso, no una señal: la liquidez y el crédito siguen en contra, la primera reacción a la Fed se revierte a menudo al día siguiente y mañana hay IPC."
+  "tono": -0.4,
+  "etiqueta": "Negativo",
+  "texto": "Miedo extremo: el índice de miedo y codicia sigue en 5, sin cambios pese al rebote. A favor: los ETF de bitcoin sumaron +177 M$ el miércoles y llevan 809 M$ en tres días, cerca del 45 % de lo que salió la semana anterior; los de ether cortaron 16 sesiones de salidas (+6 M$). En contra: BTC cae un 17,7 % en la semana y vuelve la preocupación por cómo se paga la inversión en IA.",
+  "lectura_contraria": "Sigue encajando con tu idea: miedo casi en mínimos históricos y titulares malos, mientras el dinero vuelve poco a poco a los ETF. Pero esta vez la mala noticia es de crédito (un gran proyecto parado por falta de financiación), justo lo que más pesa en tu lectura. Es un aviso, no una señal: el miedo extremo puede durar y el IPC de hoy manda."
  },
  "escenarios": {
   "alcista": {
-   "texto": "El IPC sale en −0,1 % o menos y la subyacente en +0,2 % o menos: baja la probabilidad de subida en enero, el 10 años sigue por debajo del 5 % y BTC supera 51.000–51.570 $ (máximo de hoy y precio realizado), con 53.000 $ como siguiente zona.",
-   "confirmacion": "Cierre diario por encima de 51.600 $, tercer día de entradas en ETF y 10 años por debajo del 5 %.",
-   "invalidacion": "Pérdida de 48.000 $ y, sobre todo, de 46.200 $ (mínimo de hoy)."
+   "texto": "La subyacente sale en +0,2 % o menos: baja la probabilidad de subida en enero, el 10 años sigue por debajo del 5 % y los futuros recuperan lo perdido. BTC vuelve a 50.000 $ y prueba 51.000–51.570 $ (máximo de ayer y precio realizado), con 53.000 $ después.",
+   "confirmacion": "Cierre diario por encima de 51.600 $, cuarto día de entradas en ETF y Nasdaq en positivo tras el dato.",
+   "invalidacion": "Pérdida de 47.400 $ (mínimo de las últimas 24 h) y, sobre todo, de 46.200 $."
   },
   "bajista": {
-   "texto": "La subyacente sale en +0,3 % o más: el mercado da casi por hecha la subida de enero y empieza a descontar tres en 2027, el 10 años vuelve a superar el 5 % y las bolsas pierden el rebote. BTC pierde 48.000 $ y vuelve a 46.200 $ y 44.000 $, con el mínimo de ≈40.800 $ debajo.",
-   "confirmacion": "Rechazo en 50.000–51.570 $, cierre diario por debajo de 48.000 $ y vuelta a las salidas en ETF.",
+   "texto": "La subyacente sale en +0,3 % o más, o la inquietud por la financiación de la IA arrastra a las bolsas aunque el dato sea bueno. El 10 años vuelve al 5 % y BTC pierde 48.000 $, con 46.200 $ y la zona de 44.000–45.000 $ debajo; el mínimo reciente está en ≈40.800 $.",
+   "confirmacion": "Cierre diario por debajo de 48.000 $ y vuelta a las salidas en ETF.",
    "invalidacion": "Cierre diario por encima de 51.600 $."
   }
  },
- "abogado_diablo": "El sesgo es neutral, pero el mejor argumento en contra es bajista: la Fed acaba de añadir dos subidas para 2027, casi la mitad del comité quiere tres y Warsh deja claro que no saldrá al rescate de las bolsas. El rebote de BTC se apoya en buena medida en cortos liquidados, se ha frenado justo antes del precio realizado (51.570 $) y llega tras una caída desde 58.800 $ en pocos días. La remontada de Wall Street se concentró en la última media hora; con un IPC alto, puede desaparecer igual de rápido.",
+ "abogado_diablo": "El sesgo es neutral, pero el mejor argumento en contra es bajista: BTC ha fallado en 51.000 $ y ha devuelto unos 2.000 $ en horas sin mala noticia propia, solo porque caía el Nasdaq. Si el crédito para la IA se cierra, un IPC suave daría un alivio corto, porque el problema no sería la inflación. Y el listón está bajo: con un −0,1 % ya descontado, cumplir el consenso puede no bastar.",
  "proximas_24h": [
-  "Mañana jueves, 14:30 en Madrid: IPC de noviembre (consenso −0,1 % m/m; subyacente +0,2 %).",
-  "Cierre diario de BTC (01:00 en Madrid): ¿por encima de 50.000 $?",
-  "BTC: 50.000 $ y 48.000 $ como apoyos; 51.000–51.570 $ como resistencia.",
-  "Flujos de ETF del miércoles: ¿tercer día de entradas?",
-  "Resultados de Broadcom y Adobe, y cómo abre Asia.",
-  "10 años: si se mantiene por debajo del 5 % tras el IPC.",
+  "14:30 en Madrid: IPC de noviembre (consenso −0,1 % m/m; subyacente +0,2 %). La primera reacción puede darse la vuelta.",
+  "BTC: 48.000 $ y 47.400 $ como apoyos; 50.000 $ y 51.000–51.570 $ como resistencias.",
+  "15:30: apertura de Wall Street. ¿Se contagia lo de Nscale a Nvidia y al resto de la IA?",
+  "10 años: si sigue por debajo del 5 % tras el dato.",
+  "22:30: balance semanal de la Fed. Cierre diario de BTC a la 01:00.",
+  "Viernes 11: límite de la financiación del Gobierno de EE. UU.",
   "Qué cambiaría el sesgo: a alcista, cierre diario por encima de 51.600 $ con IPC suave; a bajista, cierre por debajo de 48.000 $ o subyacente de +0,3 % o más."
  ],
  "titulares": [
   {
-   "t": "La Fed sube a 4,00–4,25 % por unanimidad y prevé dos subidas más en 2027; la rentabilidad de los bonos baja",
-   "fuente": "Kitco",
-   "tono": -1,
-   "url": "https://www.kitco.com/news/off-the-wire/2026-12-09/fed-unanimously-raises-rates-treasury-yields-pull-back",
-   "fecha": "2026-12-09"
-  },
-  {
-   "t": "Bitcoin cae bajo 50.000 $ tras la Fed y los recupera durante la rueda de prensa de Warsh",
+   "t": "Bitcoin vuelve a 49.000 $ antes del IPC, con los futuros del Nasdaq a la baja",
    "fuente": "CoinDesk",
+   "tono": -1,
+   "url": "https://www.coindesk.com/markets/2026/12/10/bitcoin-falls-back-to-usd49-000-ahead-of-u-s-cpi-inflation-report",
+   "fecha": "2026-12-10"
+  },
+  {
+   "t": "Nscale para un centro de datos de IA de 45.000 M$ por falta de financiación y caen los futuros",
+   "fuente": "GazeWire",
+   "tono": -1,
+   "url": "https://gazewire.com/economy/capital-markets/futures-tumble-as-nscale-halts-45-billion-ai-data-center-fed-signals-more-hikes",
+   "fecha": "2026-12-10"
+  },
+  {
+   "t": "Los futuros de Wall Street bajan y los bonos mantienen las ganancias; el oro cede un 1,9 %",
+   "fuente": "Bloomberg / swissinfo",
+   "tono": -1,
+   "url": "https://www.swissinfo.ch/eng/us-stock-futures-decline,-treasuries-extend-gains:-markets-wrap/92516573",
+   "fecha": "2026-12-10"
+  },
+  {
+   "t": "Los ETF de bitcoin suman 809 M$ en tres días de entradas",
+   "fuente": "Daily Star / SoSoValue",
+   "tono": 1,
+   "url": "https://dailystar.co.za/2026/12/10/bitcoin-price-dips-under-49000-before-us-cpi-release-amidst-over-809-million-in-etf-inflows/",
+   "fecha": "2026-12-10"
+  },
+  {
+   "t": "Los ETF de ether cortan 16 sesiones seguidas de salidas, con +6,1 M$",
+   "fuente": "COINOTAG",
+   "tono": 1,
+   "url": "https://en.coinotag.com/blackrock-etha-ethereum-etf-6-1m-inflow-ends-16-day-outflow-streak",
+   "fecha": "2026-12-10"
+  },
+  {
+   "t": "IPC: Goldman y Citi prevén una subyacente suave (+0,16 %); Bank of America, +0,26 %",
+   "fuente": "FinancialJuice",
    "tono": 0,
-   "url": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike",
+   "url": "https://features.financialjuice.com/2026/12/09/us-cpi-prep-december-10th/",
    "fecha": "2026-12-09"
   },
   {
-   "t": "El Dow baja y el S&P 500 y el Nasdaq suben por poco tras el aviso de más subidas en 2027",
-   "fuente": "Yahoo Finance",
-   "tono": 0,
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html",
+   "t": "Los 73 economistas consultados por Reuters esperan que el BCE suba al 2,75 % el día 17",
+   "fuente": "Reuters / Investing.com",
+   "tono": -1,
+   "url": "https://www.investing.com/news/economy-news/ecb-to-hike-rates-on-december-17-and-again-next-quarter-economists-say-reuters-poll-5076229",
    "fecha": "2026-12-09"
   },
   {
-   "t": "El mercado da un 77 % a otra subida de la Fed en enero, aunque Warsh no da señal",
+   "t": "La Fed sube a 4,00–4,25 % y el mercado da un 77 % a otra subida en enero",
    "fuente": "TheStreet Pro",
    "tono": -1,
    "url": "https://pro.thestreet.com/stock-market-today/2026-12-09",
    "fecha": "2026-12-09"
-  },
-  {
-   "t": "El rebote lleva a BTC cerca de 51.000 $; el precio realizado, 51.570 $, es el siguiente obstáculo",
-   "fuente": "Cointelegraph",
-   "tono": 1,
-   "url": "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision",
-   "fecha": "2026-12-09"
-  },
-  {
-   "t": "Los ETF de bitcoin captan 418 M$ el martes, su segundo día seguido de entradas",
-   "fuente": "crypto.news / SoSoValue",
-   "tono": 1,
-   "url": "https://crypto.news/fed-rate-hike-bitcoin-50000-december-2026",
-   "fecha": "2026-12-09"
-  },
-  {
-   "t": "Las liquidaciones en cripto superan los 471 M$, sobre todo de posiciones cortas",
-   "fuente": "Bitcoin.com News",
-   "tono": 0,
-   "url": "https://news.bitcoin.com/market-updates/bitcoin-price-slips-below-50k-after-fed-rate-hike-crypto-liquidations-471m/",
-   "fecha": "2026-12-09"
-  },
-  {
-   "t": "IPC de noviembre: consenso entre 0,0 % y −0,1 % mensual, subyacente +0,2 %",
-   "fuente": "Admirals",
-   "tono": 0,
-   "url": "https://admiralmarkets.com/education/articles/fundamental-analysys/us-cpi-preview-10-december-2026",
-   "fecha": "2026-12-08"
   }
  ],
  "eventos": [
@@ -400,7 +400,7 @@
    "anterior": "Mantiene 3,75–4,00 %",
    "real": "Sube 25 pb → 4,00–4,25 % (12-0) · mediana de 2027: 4,6 % (dos subidas más; antes 4,1 %)",
    "efecto": "hawkish",
-   "resumen": "Subida esperada, con previsiones algo más duras: ocho de 18 miembros ven tres subidas en 2027; Warsh no dio señal sobre enero (77 % en FedWatch). BTC cayó de casi 51.000 $ a ≈49.600 $ y recuperó los 50.000 $; el S&P 500 perdía un 1,1 % y cerró plano (+0,01 %); el 10 años bajó 6 pb a ≈4,96 %; el dólar subió un 0,4 % y lo borró."
+   "resumen": "Subida esperada, con previsiones algo más duras: ocho de 18 miembros ven tres subidas en 2027; Warsh no dio señal sobre enero (77 % en FedWatch). BTC cayó de casi 51.000 $ a ≈49.600 $ y recuperó los 50.000 $; el S&P 500 perdía un 1,1 % y cerró plano (+0,01 %); el 10 años bajó 6 pb a ≈4,96 %; el dólar subió un 0,4 % y lo borró. Al día siguiente, BTC cayó a ≈49.000 $ con los futuros del Nasdaq, más por Nscale que por la Fed."
   },
   {
    "id": "CPI-2026-12-10",
@@ -408,14 +408,14 @@
    "nombre": "IPC EE. UU. (noviembre)",
    "t": "2026-12-10T13:30:00Z",
    "anterior": "+0,4 % m/m · subyacente +0,3 % (octubre, sin tasa anual); septiembre: 3,7 % a/a, subyacente 2,6 % a/a",
-   "esperado": "−0,1 % m/m · 3,7 % a/a · subyacente +0,2 % m/m (2,9 % a/a) (Bloomberg y WSJ; U.S. Bank: 0,0 % m/m)"
+   "esperado": "−0,1 % m/m · 3,7 % a/a · subyacente +0,2 % m/m (2,9 % a/a). Subyacente por bancos: Goldman y Citi 0,16 %, Deutsche 0,22 %, Crédit Agricole 0,24 %, BofA 0,26 %"
   },
   {
    "id": "BCE-2026-12-17",
    "tipo": "BCE",
    "nombre": "BCE",
    "t": "2026-12-17T13:15:00Z",
-   "esperado": "Sube 25 pb → depósito 2,75 % (consenso del sondeo de Reuters)",
+   "esperado": "Sube 25 pb → depósito 2,75 % (73 de 73 economistas, sondeo de Reuters del 7–9 dic)",
    "anterior": "Mantiene depósito 2,50 %"
   },
   {
@@ -974,6 +974,14 @@
     [
      "2026-12-04",
      0.504
+    ],
+    [
+     "2026-12-07",
+     0.686
+    ],
+    [
+     "2026-12-08",
+     0.481
     ]
    ],
    "dgs10": [
@@ -1072,6 +1080,14 @@
     [
      "2026-12-03",
      5.08
+    ],
+    [
+     "2026-12-04",
+     5.01
+    ],
+    [
+     "2026-12-07",
+     5.01
     ]
    ],
    "usd": [
@@ -1227,20 +1243,52 @@
     ]
    ]
   },
-  "texto": "Series de FRED sin actualizar hoy: la API no fue accesible desde este entorno, así que se conservan los últimos datos (hasta el 2–4 de diciembre); el próximo balance semanal de la Fed sale el jueves 10. La foto sigue siendo de liquidez neta en retroceso: balance de la Fed plano (≈6,74 billones $), cuenta del Tesoro alta (≈963.000 M$, retira dinero del sistema) y repos inversos agotados (<1.000 M$). M2 sigue creciendo (+5,9 % anual en octubre). Según la prensa, tras la Fed el 10 años bajó a ≈4,96 % y el 2 años a ≈4,80 %: algo de respiro a largo plazo, pero con un tipo oficial más alto y más subidas previstas."
+  "texto": "La API de FRED no fue accesible hoy; desde su web se han actualizado el 10 años (hasta el 7-dic) y los repos inversos (hasta el 8-dic). El resto conserva el último dato; el balance semanal de la Fed sale esta noche. La liquidez neta sigue en retroceso: balance de la Fed plano (≈6,74 billones $), cuenta del Tesoro alta (≈963.000 M$, retira dinero del sistema) y repos inversos casi agotados (481 M$). M2 crece un 5,9 % anual (octubre). Según la prensa, el 10 años ronda hoy el 4,94 %, un alivio, pero Warsh dice que los diferenciales de las empresas con peor nota han subido «considerablemente»."
  },
  "fuentes": [
   {
+   "t": "CoinDesk: BTC antes del IPC",
+   "url": "https://www.coindesk.com/markets/2026/12/10/bitcoin-falls-back-to-usd49-000-ahead-of-u-s-cpi-inflation-report"
+  },
+  {
+   "t": "Bloomberg / swissinfo: mercados de la madrugada",
+   "url": "https://www.swissinfo.ch/eng/us-stock-futures-decline,-treasuries-extend-gains:-markets-wrap/92516573"
+  },
+  {
+   "t": "GazeWire: Nscale y futuros",
+   "url": "https://gazewire.com/economy/capital-markets/futures-tumble-as-nscale-halts-45-billion-ai-data-center-fed-signals-more-hikes"
+  },
+  {
+   "t": "Daily Star: precio de BTC y ETF",
+   "url": "https://dailystar.co.za/2026/12/10/bitcoin-price-dips-under-49000-before-us-cpi-release-amidst-over-809-million-in-etf-inflows/"
+  },
+  {
+   "t": "KuCoin: cierre diario y miedo y codicia",
+   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-10-2026"
+  },
+  {
+   "t": "COINOTAG: ETF de ether",
+   "url": "https://en.coinotag.com/blackrock-etha-ethereum-etf-6-1m-inflow-ends-16-day-outflow-streak"
+  },
+  {
+   "t": "FinancialJuice: previsiones del IPC por banco",
+   "url": "https://features.financialjuice.com/2026/12/09/us-cpi-prep-december-10th/"
+  },
+  {
+   "t": "Reuters / Investing.com: sondeo sobre el BCE",
+   "url": "https://www.investing.com/news/economy-news/ecb-to-hike-rates-on-december-17-and-again-next-quarter-economists-say-reuters-poll-5076229"
+  },
+  {
+   "t": "FXStreet: índice dólar y Warsh",
+   "url": "https://fxstreet.com/news/united-states-dollar-index-holds-ground-ahead-of-cpi-inflation-data-202612100208"
+  },
+  {
+   "t": "GOV.HOUSE: financiación del Gobierno de EE. UU.",
+   "url": "https://gov.house/government-shutdown/"
+  },
+  {
    "t": "Fed: proyecciones económicas y gráfico de puntos del 9-dic",
    "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
-  },
-  {
-   "t": "CoinDesk: BTC, dólar y bonos en directo",
-   "url": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
-  },
-  {
-   "t": "Kitco: decisión, votación, bonos y dólar",
-   "url": "https://www.kitco.com/news/off-the-wire/2026-12-09/fed-unanimously-raises-rates-treasury-yields-pull-back"
   },
   {
    "t": "TheStreet Pro: cierre de Wall Street, bonos y FedWatch",
@@ -1251,32 +1299,12 @@
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
   },
   {
-   "t": "Bitcoin.com News: rango de BTC y liquidaciones",
-   "url": "https://news.bitcoin.com/market-updates/bitcoin-price-slips-below-50k-after-fed-rate-hike-crypto-liquidations-471m/"
-  },
-  {
-   "t": "crypto.news: ETF del 8-dic y mínimo del día",
-   "url": "https://crypto.news/fed-rate-hike-bitcoin-50000-december-2026"
-  },
-  {
    "t": "Cointelegraph: precio realizado y resistencias",
    "url": "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision"
   },
   {
-   "t": "24/7 Wall St.: variación semanal y miedo y codicia",
-   "url": "https://247wallst.com/investing/2026/12/09/bitcoin-btc-usd-today-whats-driving-the-cryptocurrencys-price-and-what-investors-should-watch-next/"
-  },
-  {
-   "t": "COINOTAG: índice de miedo y codicia",
-   "url": "https://en.coinotag.com/bitcoin-btc-holds-near-47k-fed-rate-hike-fear-index"
-  },
-  {
    "t": "Admirals: previa del IPC de noviembre",
    "url": "https://admiralmarkets.com/education/articles/fundamental-analysys/us-cpi-preview-10-december-2026"
-  },
-  {
-   "t": "TMGM/Reuters: sondeo sobre el BCE",
-   "url": "https://www.tmgm.com/en/analysis/market-news/article/economists-agree-ecb-will-hike-rates-to-275-in-december-reuters-poll-shows-202611121202"
   },
   {
    "t": "Fed: calendario FOMC",
