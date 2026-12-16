@@ -1,18 +1,18 @@
 {
  "version": 1,
- "actualizado": "2026-12-15T07:40:17+01:00",
+ "actualizado": "2026-12-16T07:46:08+01:00",
  "sesgo": {
   "direccion": "bajista",
   "confianza": "media",
-  "texto": "BTC perdió de madrugada el suelo de 46.000 $ y cotiza en ≈44.500–45.000 $ (−4 a −6 % en 24 h), con el cierre diario del lunes ya por debajo de ese nivel (≈45.700 $ a las 00:00 UTC): se cumple la confirmación del escenario bajista de ayer. Los ETF suman su tercer día de salidas (−289 M$ el lunes), el dólar está en máximos de 21 meses y la Fed apunta a subir en enero (≈80 %). Sube la confianza a media; el miedo ya en 5 y el apalancamiento barrido impiden que sea alta."
+  "texto": "BTC no recupera los 45.000 $: marcó un mínimo de ≈43.660 $ el martes y cotiza en ≈44.300–44.800 $, con el cierre diario del martes (≈44.300 $) aún por encima de 44.000 $, así que no se ha confirmado del todo la extensión bajista. Los ETF suman cuatro días de salidas (−251 M$ el martes), la subyacente de precios de producción salió caliente (+0,4 %) y la subida de la Fed en enero ya ronda el 81–85 %. Se mantiene bajista con confianza media: el miedo en 6 y el apalancamiento barrido frenan las caídas."
  },
- "lo_unico": "BTC ha roto el rango 46.000–48.700 $ por abajo: ahora manda si recupera 45.000–46.000 $ (trampa bajista) o si busca el mínimo del 5-dic (≈40.800–41.300 $) y los 40.000 $. Hoy, a las 14:30, precios de producción de EE. UU. (esperado −0,2 % m/m; subyacente +0,3 %): un dato caliente reforzaría la subida de la Fed en enero y el dólar. Oracle batió previsiones y sube ≈4–6 % fuera de hora, pero su cartera de pedidos baja y su inversión (31.000 M$) se financia con deuda: la IA sigue siendo el foco de riesgo.",
+ "lo_unico": "Hoy a las 14:30 salen las ventas minoristas de EE. UU. (esperado 0,0 %, anterior +0,2 %; grupo de control +0,4 %, anterior +0,6 %) y después los PMI preliminares. Tras una subyacente de precios de producción del doble de lo esperado, un consumo fuerte asentaría la subida de la Fed en enero y el dólar (≈106, máximo de 21 meses); uno flojo reavivaría el miedo a la recesión. BTC está en tierra de nadie entre 44.000 $ (apoyo) y 45.200–45.800 $ (resistencia): un cierre diario fuera de ese rango marca la siguiente dirección. Ojo también a Irán: dice que ha empezado a intentar romper el bloqueo naval de EE. UU.",
  "macro": {
-  "texto": "Wall Street volvió a caer el lunes tras abrir en verde: S&P 500 −1,15 % (6.984,58, por debajo de 7.000), Nasdaq −1,18 % (23.308,75) y Dow −1,0 % (48.499,55), con nueve de 11 sectores en rojo y ventas en Meta (−4,1 %), Nvidia (−3,1 %, por el escrutinio de chips desviados a China) y la banca. El VIX subió a ≈24,7. Musalem (Fed de San Luis) dijo que hacen falta más subidas para llevar la inflación al 2 %. Tras el cierre, Oracle batió en ingresos (22.100 M$, +38 %) y beneficio (2,04 $ por acción frente a 1,89 $), con la nube de IA +146 %, y sube ≈4–6 % fuera de hora; pero su cartera de pedidos cayó ≈26.000 M$ (a 638.000 M$) y su inversión trimestral (≈31.000 M$) se financia en parte con deuda. Asia cae hoy: Kospi −4,3 % (bajo 4.950, con 2,04 billones de wones de ventas extranjeras y SK Hynix −5,9 %), Taiwán −2,5 %, Hang Seng −1,2 %, Nikkei −1,1 %; los futuros de EE. UU. subían ≈0,3–0,4 % en la sesión asiática. China decepcionó: ventas minoristas +0,5 % a/a en noviembre y producción industrial +4,6 %. El 10 años baja al ≈4,85 % y el 2 años está en ≈4,72 %. El índice dólar marcó 105,9, máximo de 21 meses; dólar/yen ≈161,8 (zona de posible intervención) y euro ≈1,074 $. Oro −1,8 % (≈3.665 $), plata −4,3 %; Brent ≈84,8 $ y WTI ≈77,7 $. El IPC de Canadá salió más bajo (2,4 % frente a 2,6 %). EE. UU. y Vietnam firmaron un acuerdo comercial y el G20 se reúne cerca de Miami. Hoy se desbloquean acciones de inversores iniciales de Anthropic, que entra en el Nasdaq 100 el 21-dic.",
+  "texto": "Los precios de producción de noviembre bajaron un 0,1 % (esperado −0,2 %) solo por la gasolina (−15,6 %), pero la subyacente (sin alimentos, energía ni comercio) subió un 0,4 %, el doble de lo previsto, y la tasa anual general sigue en el 5,7 % (subyacente 4,9 %). Wall Street cayó por segundo día: S&P 500 −1,30 % (6.893,46, mínimo de cierre desde abril), Dow −1,62 % (47.713,51, −786 puntos) y Nasdaq −0,87 % (23.106,43); Dow y Nasdaq ya están en negativo en 2026. Los 11 sectores en rojo, con energía (−2,3 %) y materiales a la cabeza; Nvidia −3,6 % (Reuters informó de que frenó algunos envíos de chips a China; ya vale la mitad que en su máximo de octubre) y Oracle +9,9 % tras sus resultados. El VIX sube a 25,4. Williams (Fed de Nueva York) dijo que la inflación está «demasiado alta» y que probablemente harán falta más subidas el año que viene; no ve el 2 % hasta 2029. Bonos: 2 años −5 pb (4,67 %), 10 años −2 pb (4,84 %), 30 años 5,24 %. Dólar cerca de su máximo de 21 meses (índice ≈106,1); dólar/yen ≈161,95 y euro ≈1,0747 $. Brent ≈82–83 $ y WTI ≈76 $, mínimos de cierre desde agosto, pese a que Irán dice haber empezado a romper el bloqueo naval de EE. UU. y amenaza a sus buques; el oro sube ≈1 % (≈3.730 $). Asia, mixta hoy: Nikkei −1,3 %, ASX −1,7 %, Hang Seng −0,9 %; Kospi +0,6 %, Taiwán +1,5 % y Shanghái +0,2 %. Trump cenó con Xi tras el G20, sin resultados anunciados. Futuros de EE. UU., ligeramente a la baja.",
   "fed": {
    "tipo": "4,00–4,25 %",
    "ultimo": "Sube 25 pb (9-dic, 12-0); prevé dos o tres subidas más en 2027",
-   "proximo": "26–27-ene: ≈80 % de probabilidad de otra subida de 25 pb (mercados de predicción y FedWatch, 14-dic). Musalem (14-dic): hacen falta más subidas"
+   "proximo": "26–27-ene: ≈81–85 % de probabilidad de otra subida de 25 pb (FedWatch, 15–16-dic), tras la subyacente caliente de precios de producción. Williams (15-dic): probablemente harán falta más subidas en 2027"
   },
   "bce": {
    "tipo": "Depósito 2,50 % (refinanciación 2,65 %)",
@@ -23,87 +23,79 @@
  "sentimiento": {
   "tono": -0.8,
   "etiqueta": "Muy negativo",
-  "texto": "El índice de miedo y codicia baja a 5 (miedo extremo), nuevo mínimo. Liquidaciones de 333,7 M$ en 24 h, el 95 % posiciones largas. Los ETF de bitcoin perdieron 289 M$ el lunes (IBIT −153,9 M$, FBTC −115,4 M$), tercer día seguido de salidas, y los de ether, 46,5 M$. ETH cae a ≈1.375–1.390 $ (−5 a −7 %). El interés abierto de BTC en Binance sigue un 62 % por debajo de su máximo (5.690 M$). Los titulares citan el dólar fuerte, la Fed, la caída de la bolsa, datos flojos de China y dudas sobre seguridad (computación cuántica, hackeo de Binance de octubre). Strategy compró otros 500 BTC.",
-  "lectura_contraria": "Miedo en 5, liquidaciones casi solo de largos, tercer día de salidas en ETF y titulares de «capitulación» y «¿ha muerto bitcoin?» son lo que suele verse cerca de los suelos. Pero el motor de fondo sigue en contra: dólar en máximos de 21 meses, la Fed y tres bancos centrales más subiendo tipos y una bolsa que duda de la financiación de la IA. Lo único a favor es el apalancamiento ya muy limpio y el 10 años algo más bajo. Aviso para no vender en pánico al final de una caída, no señal de compra."
+  "texto": "El índice de miedo y codicia sube a 6 desde 5: sigue en miedo extremo. Liquidaciones de ≈330 M$ en 24 h. Los ETF de bitcoin pierden 250,8 M$ el martes (IBIT −140,7 M$, FBTC −111,4 M$), cuarto día seguido de salidas; los de ether, en cambio, reciben 14 M$ (ETHA). ETH aguanta en ≈1.380–1.400 $ (plano en 24 h), mejor que BTC. Un 60,7 % de la oferta de BTC está en pérdidas y Strategy acumula ≈25.400 M$ de pérdidas latentes. Los titulares hablan de un mercado «sin suelo», el dólar fuerte, la Fed y la seguridad de los activos digitales.",
+  "lectura_contraria": "Miedo en 5–6 durante días, cuatro jornadas de salidas en los ETF, más de la mitad de la oferta en pérdidas y titulares de «no hay suelo» es lo que suele aparecer cerca de los mínimos, y ETH ya empieza a aguantar mejor. Pero la liquidez sigue en contra: dólar en máximos de 21 meses, la Fed y otros bancos centrales subiendo tipos y una bolsa que cae hacia mínimos desde abril. Aviso para no vender en pánico tras la caída, no señal de compra: falta que giren el dólar o los flujos."
  },
  "escenarios": {
   "alcista": {
-   "texto": "La ruptura de 46.000 $ es una trampa: BTC recupera 45.000–46.000 $ en las próximas sesiones tras barrer largos, unos precios de producción y ventas minoristas tibios frenan al dólar y Oracle calma a la IA. Objetivos posibles: 46.300 $, 48.000 $ y 48.700 $.",
-   "confirmacion": "Cierre diario por encima de 46.300 $ y vuelta de entradas en los ETF; el giro de fondo exige superar 48.700 $.",
-   "invalidacion": "Cierre diario por debajo de 44.000 $."
+   "texto": "El mínimo de 43.660 $ aguanta como suelo de corto plazo: unas ventas minoristas tibias frenan al dólar, vuelven las entradas en los ETF y BTC recupera 45.200–45.800 $ y luego 46.300 $.",
+   "confirmacion": "Cierre diario por encima de 45.800 $ y entradas netas en los ETF; el giro de fondo exige superar 48.700 $.",
+   "invalidacion": "Cierre diario por debajo de 43.600 $."
   },
   "bajista": {
-   "texto": "La rotura de 46.000 $ se consolida, el dólar sigue al alza con un dato de precios caliente y bancos centrales duros, y BTC busca el mínimo del 5-dic (≈40.800–41.300 $) y los 40.000 $. Wintermute advierte de que un cierre semanal bajo 45.000 $ podría llevarlo por debajo de 40.000 $.",
-   "confirmacion": "Cierre diario por debajo de 44.000 $ y más salidas en los ETF.",
-   "invalidacion": "Cierre diario por encima de 46.300 $; del todo, por encima de 48.700 $."
+   "texto": "El consumo sale fuerte, el dólar sigue subiendo con el BCE y el Banco de Inglaterra subiendo tipos el jueves, y BTC pierde 44.000 $ y el mínimo del martes para buscar el mínimo del 5-dic (≈40.800–41.300 $) y la zona de 39.000–40.000 $ que señalan Bitfinex y Wintermute.",
+   "confirmacion": "Cierre diario por debajo de 43.600 $ y un quinto día de salidas en los ETF.",
+   "invalidacion": "Cierre diario por encima de 45.800 $; del todo, por encima de 48.700 $."
   }
  },
- "abogado_diablo": "El mejor argumento en contra es alcista: la caída de madrugada fue un barrido de largos (95 % de las liquidaciones) con poco volumen y libros finos, el miedo está en 5, el interés abierto en mínimos desde 2024 y el precio ya está muy por debajo de su precio realizado (≈50.000 $). Oracle batió previsiones, los futuros de EE. UU. suben, el 10 años baja y la subida de enero ya está descontada. Si los precios de producción salen flojos, la venta de hoy puede ser la capitulación que forma el suelo, y ponerse corto en 44.500 $ sería vender tarde.",
+ "abogado_diablo": "El mejor argumento en contra es alcista: tras perder 46.000 $, BTC no ha seguido cayendo con fuerza (cierra por encima de 44.000 $ pese a la subyacente caliente y otro día malo en bolsa), ETH vuelve a recibir entradas en sus ETF y aguanta mejor, el miedo lleva días en 5–6 y el interés abierto está en mínimos. El 10 años y el 2 años bajaron ayer, el petróleo está en mínimos desde agosto y la subida de enero ya está casi descontada. Si el consumo decepciona, ponerse corto en 44.000 $ sería vender en el suelo.",
  "proximas_24h": [
-  "Ahora: BTC ≈44.500–45.000 $, ETH ≈1.375–1.390 $. Apoyos: 44.400 $, 42.000 $, 40.800–41.300 $ (mínimo del 5-dic) y 40.000 $. Resistencias: 45.000 $, 46.000–46.300 $, 48.000 $ y 48.700 $.",
-  "14:30: precios de producción de noviembre (esperado −0,2 % m/m, anterior +0,3 %; subyacente +0,3 %, anterior +0,3 %) y encuesta manufacturera de Nueva York (Empire State).",
-  "15:30: apertura de Wall Street. ¿Aguanta la subida de Oracle y arrastra a chips y nube de IA tras la caída de Corea y Taiwán? Desbloqueo de acciones de Anthropic.",
-  "Miércoles 16-dic, 14:30: ventas minoristas (esperado 0,0 %, anterior +0,2 %; grupo de control +0,4 %, anterior +0,6 %).",
-  "Jueves 17-dic: Banco de Inglaterra (13:00), BCE (14:15), balance semanal de la Fed y Micron tras el cierre; madrugada del viernes: Banco de Japón. Viernes 18-dic: vencimiento trimestral de opciones y futuros.",
-  "Vigila el dólar/yen (≈161,8) y el índice dólar (105,9): una intervención de Japón o un giro del dólar movería todo el riesgo.",
-  "Qué cambiaría el sesgo: a neutral, cierre diario por encima de 46.300 $ con entradas en ETF; a bajista con confianza alta, cierre por debajo de 44.000 $ y cierre semanal bajo 45.000 $."
+  "Ahora: BTC ≈44.300–44.800 $, ETH ≈1.380–1.400 $. Apoyos: 44.000 $, 43.600 $ (mínimo del martes), 40.800–41.300 $ (mínimo del 5-dic) y 39.000–40.000 $. Resistencias: 45.200–45.800 $, 46.300 $, 48.000 $ y 48.700 $.",
+  "14:30: ventas minoristas de noviembre (esperado 0,0 %, anterior +0,2 %; grupo de control +0,4 %, anterior +0,6 %). 15:45: PMI preliminares de S&P Global.",
+  "15:30: apertura de Wall Street. ¿Siguen las ventas en Nvidia y chips o aguanta Oracle? El S&P 500 está en mínimos desde abril.",
+  "Irán y el estrecho de Ormuz: un choque con buques de EE. UU. dispararía el petróleo y la inflación esperada.",
+  "Jueves 17-dic: Banco de Inglaterra (13:00), BCE (14:15; subida esperada al 2,75 %), balance semanal de la Fed y Micron tras el cierre. Madrugada del viernes: Banco de Japón (subida esperada al 1,50 %; dólar/yen ≈162). Viernes 18-dic: vencimiento trimestral de opciones y futuros.",
+  "Qué cambiaría el sesgo: a neutral, cierre diario por encima de 45.800 $ con entradas en ETF; a bajista con confianza alta, cierre diario por debajo de 43.600 $."
  ],
  "titulares": [
   {
-   "t": "Bitcoin cae por debajo de 45.000 $ con 333,7 M$ en liquidaciones, el 95 % de largos",
-   "fuente": "TokenPost",
+   "t": "Bitcoin cae por debajo de 44.000 $ y el mercado cripto no encuentra suelo",
+   "fuente": "Trending Topics",
    "tono": -1,
-   "url": "https://www.tokenpost.com/news/investing/75173",
+   "url": "https://www.trendingtopics.eu/bitcoin-below-44000-dollars-crypto-market/",
    "fecha": "2026-12-15"
   },
   {
-   "t": "Los ETF de bitcoin pierden 289 M$ y los de ether 46,5 M$ el lunes",
-   "fuente": "TokenPost",
+   "t": "Los ETF de bitcoin pierden 250,8 M$ el martes; los de ether reciben 14 M$",
+   "fuente": "KuCoin / Farside",
    "tono": -1,
-   "url": "https://www.tokenpost.com/news/investing/75143",
+   "url": "https://www.kucoin.com/news/flash/us-bitcoin-etfs-see-250-8m-net-outflow-ethereum-etfs-record-14m-inflow-on-dec-15",
+   "fecha": "2026-12-16"
+  },
+  {
+   "t": "Los precios de producción bajan un 0,1 % en noviembre, pero la subyacente sube un 0,4 %",
+   "fuente": "BLS",
+   "tono": -1,
+   "url": "https://www.bls.gov/news.release/ppi.nr0.htm",
    "fecha": "2026-12-15"
   },
   {
-   "t": "El índice de miedo y codicia cripto cae a 5",
-   "fuente": "TokenPost",
+   "t": "La subyacente caliente mantiene la subida de la Fed de enero sobre la mesa antes de las ventas minoristas",
+   "fuente": "Startup Fortune",
    "tono": -1,
-   "url": "https://www.tokenpost.com/news/investing/74982",
+   "url": "https://startupfortune.com/hot-core-ppi-keeps-a-january-fed-hike-firmly-in-play-as-retail-sales-loom/",
    "fecha": "2026-12-15"
   },
   {
-   "t": "El S&P 500 cae un 1,15 % y pierde los 7.000 puntos; Oracle bate previsiones tras el cierre",
-   "fuente": "Meta Trading Club",
+   "t": "El Dow cae 786 puntos y el Dow y el Nasdaq pasan a negativo en 2026",
+   "fuente": "The Company Chronicle",
    "tono": -1,
-   "url": "https://www.metatradingclub.com/close-recap-dec-14-2026-oracle-earnings-stocks-fade/",
-   "fecha": "2026-12-14"
-  },
-  {
-   "t": "Oracle: ingresos de IA disparados, pero cae su cartera de pedidos y su inversión se financia con deuda",
-   "fuente": "investingLive",
-   "tono": 0,
-   "url": "https://investinglive.com/stocks/four-things-oracle-s-results-tell-markets-about-a-bruised-ai-trade/",
-   "fecha": "2026-12-14"
-  },
-  {
-   "t": "La bolsa coreana se hunde más de un 4 % por las dudas sobre el auge de la IA",
-   "fuente": "Business Recorder / Reuters",
-   "tono": -1,
-   "url": "https://www.brecorder.com/news/40453705/south-korean-shares-slump-over-4-on-ai-boom-concerns-won-weakens",
+   "url": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026",
    "fecha": "2026-12-15"
   },
   {
-   "t": "Las bolsas asiáticas caen tras otro día flojo en Wall Street",
+   "t": "Irán dice que ha empezado a romper el bloqueo naval de EE. UU. y amenaza a sus buques",
+   "fuente": "Euronews",
+   "tono": -1,
+   "url": "https://www.euronews.com/2026/12/15/iran-threatens-us-warships-as-it-says-blockade-breaking-has-begun",
+   "fecha": "2026-12-15"
+  },
+  {
+   "t": "Las bolsas asiáticas, mixtas tras otra caída de las tecnológicas en Wall Street",
    "fuente": "AP / WSLS",
-   "tono": -1,
-   "url": "https://www.wsls.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/",
-   "fecha": "2026-12-15"
-  },
-  {
-   "t": "La probabilidad de subida de la Fed en enero llega al 80 %",
-   "fuente": "ROIC.ai",
-   "tono": -1,
-   "url": "https://www.roic.ai/news/fed-january-hike-odds-surge-to-80-as-inflation-persists-12-14-2026",
-   "fecha": "2026-12-14"
+   "tono": 0,
+   "url": "https://www.wsls.com/business/2026/12/16/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/",
+   "fecha": "2026-12-16"
   }
  ],
  "eventos": [
@@ -440,7 +432,7 @@
    "tipo": "FOMC",
    "nombre": "Fed (FOMC)",
    "t": "2027-01-27T19:00:00Z",
-   "esperado": "≈80 % de probabilidad de subida de 25 pb → 4,25–4,50 % (mercados de predicción y FedWatch, 14-dic). Waller y Musalem la respaldan",
+   "esperado": "≈81–85 % de probabilidad de subida de 25 pb → 4,25–4,50 % (FedWatch, 15–16-dic, tras la subyacente caliente de precios de producción). Waller, Musalem y Williams la respaldan",
    "anterior": "Sube 25 pb → 4,00–4,25 %"
   },
   {
@@ -885,10 +877,6 @@
    ],
    "rrp": [
     [
-     "2026-11-05",
-     0.125
-    ],
-    [
      "2026-11-06",
      0.15
     ],
@@ -987,17 +975,13 @@
     [
      "2026-12-14",
      0.329
+    ],
+    [
+     "2026-12-15",
+     0.332
     ]
    ],
    "dgs10": [
-    [
-     "2026-11-03",
-     4.95
-    ],
-    [
-     "2026-11-04",
-     4.9
-    ],
     [
      "2026-11-05",
      4.84
@@ -1093,6 +1077,14 @@
     [
      "2026-12-10",
      4.93
+    ],
+    [
+     "2026-12-11",
+     4.88
+    ],
+    [
+     "2026-12-14",
+     4.86
     ]
    ],
    "usd": [
@@ -1256,64 +1248,60 @@
     ]
    ]
   },
-  "texto": "La API de FRED no fue accesible desde aquí; se han usado sus páginas públicas. Sin datos semanales nuevos (el próximo balance de la Fed sale el jueves 17-dic): el balance sigue en 6,743 billones $ y la cuenta del Tesoro en 867.519 M$ (−95.000 M$ en la semana al 9-dic), lo que devolvió algo de liquidez. Repos inversos casi a cero (329 M$ el 14-dic). Neto aproximado (balance − Tesoro − repos inversos): ≈5,88 billones $, sin cambios. En contra: el dólar amplio de FRED sube a 125,2 (10-dic), máximo de la serie reciente, y el índice dólar marcó ayer máximo de 21 meses; el 10 años de FRED se queda en el 4,93 % (10-dic) y hoy ronda el 4,85 %. M2 crece un 5,9 % anual (octubre). El dólar es hoy el principal drenaje de liquidez para cripto; el alivio del Tesoro no compensa una Fed y otros bancos centrales que siguen subiendo tipos."
+  "texto": "La API de FRED no fue accesible desde aquí; se han usado sus páginas públicas. Sin datos semanales nuevos hasta el jueves 17-dic: el balance de la Fed sigue en 6,743 billones $ y la cuenta del Tesoro en 867.519 M$ (−95.000 M$ en la semana al 9-dic), algo de alivio. Repos inversos casi a cero (332 M$ el 15-dic). Neto aproximado (balance − Tesoro − repos inversos): ≈5,88 billones $, sin cambios. En contra: el dólar amplio de FRED sigue en 125,2 (último dato, 11-dic), máximo de la serie reciente, y el índice dólar ronda 106, máximo de 21 meses. El 10 años de FRED baja al 4,86 % (14-dic) y el martes cerró en ≈4,84 %. M2 crece un 5,9 % anual (octubre). El dólar fuerte y una Fed que sigue subiendo tipos pesan más que el alivio del Tesoro."
  },
  "fuentes": [
   {
-   "t": "TokenPost: BTC bajo 45.000 $ y liquidaciones (15-dic)",
-   "url": "https://www.tokenpost.com/news/investing/75173"
+   "t": "KuCoin: informe cripto diario del 16-dic",
+   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-16-2026"
   },
   {
-   "t": "TokenPost: flujos de ETF de BTC y ETH del 14-dic",
-   "url": "https://www.tokenpost.com/news/investing/75143"
+   "t": "KuCoin / Farside: flujos de ETF de BTC y ETH del 15-dic",
+   "url": "https://www.kucoin.com/news/flash/us-bitcoin-etfs-see-250-8m-net-outflow-ethereum-etfs-record-14m-inflow-on-dec-15"
   },
   {
-   "t": "TokenPost: miedo y codicia en 5 (15-dic)",
-   "url": "https://www.tokenpost.com/news/investing/74982"
+   "t": "IT Times: precios cripto del 16-dic (CoinMarketCap)",
+   "url": "https://www.ittimes.com/news/articleView.html?idxno=88523"
   },
   {
-   "t": "Finwire: causas de la caída, niveles e interés abierto (15-dic)",
-   "url": "https://finwire.io/news/crypto-news/why-is-bitcoin-price-down-today-three-factors-driving-the-sell-off"
+   "t": "TokenPost: BTC bajo 44.000 $ (15-dic)",
+   "url": "https://www.tokenpost.com/news/investing/75296"
   },
   {
-   "t": "TradingView / NewsBTC: BTC bajo 45.000 $, apoyos y resistencias",
-   "url": "https://www.tradingview.com/news/newsbtc:3f13d4f41094b:0-bitcoin-price-crashes-below-45-000-wiping-out-most-of-december-s-gains/"
+   "t": "Coindoo: BTC bajo 44.000 $, liquidaciones y niveles de Bitfinex",
+   "url": "https://coindoo.com/crypto-market-sinks-again-as-bitcoin-dips-under-44k/"
   },
   {
-   "t": "CoinGabbar: precios de BTC y ETH (CoinGecko) y noticias cripto del 15-dic",
-   "url": "https://www.coingabbar.com/en/crypto-news-dec-15-market-dip-security-and-regulation-updates"
+   "t": "Trending Topics: el mercado cripto no encuentra suelo",
+   "url": "https://www.trendingtopics.eu/bitcoin-below-44000-dollars-crypto-market/"
   },
   {
-   "t": "KuCoin: informe cripto diario del 15-dic",
-   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-15-2026"
+   "t": "BLS: precios de producción de noviembre",
+   "url": "https://www.bls.gov/news.release/ppi.nr0.htm"
   },
   {
-   "t": "NewsBytes: BTC y dudas de seguridad",
-   "url": "https://www.newsbytesapp.com/news/business/bitcoin-falls-to-45000-amid-security-fears-and-rate-worries/tldr"
+   "t": "Startup Fortune: subyacente caliente y FedWatch",
+   "url": "https://startupfortune.com/hot-core-ppi-keeps-a-january-fed-hike-firmly-in-play-as-retail-sales-loom/"
   },
   {
-   "t": "Meta Trading Club: cierre de Wall Street y resultados de Oracle (14-dic)",
-   "url": "https://www.metatradingclub.com/close-recap-dec-14-2026-oracle-earnings-stocks-fade/"
+   "t": "FinScans: probabilidad de subida en enero (81,5 %)",
+   "url": "https://finscans.com/news/2026/12/16/usdchf-rallies-to-08705-as-fed-hike-odds-hit-815-for-january"
   },
   {
-   "t": "investingLive: lo que dicen los resultados de Oracle",
-   "url": "https://investinglive.com/stocks/four-things-oracle-s-results-tell-markets-about-a-bruised-ai-trade/"
+   "t": "The Company Chronicle: cierre de Wall Street del 15-dic",
+   "url": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
   },
   {
-   "t": "AP / WSLS: Asia del 15-dic",
-   "url": "https://www.wsls.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/"
+   "t": "PiQ Markets: S&P 500 y Dow en mínimos desde abril",
+   "url": "https://piqmarkets.com/story/s-p-500-and-dow-post-lowest-closes-since-april-on-tuesday"
   },
   {
-   "t": "Saxo: Asia Market Quick Take del 15-dic",
-   "url": "https://www.home.saxo/en-gb/content/articles/macro/asia-market-quick-take-15-december-2026-15122026"
+   "t": "AP / WSLS: Asia del 16-dic",
+   "url": "https://www.wsls.com/business/2026/12/16/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/"
   },
   {
-   "t": "Business Recorder / Reuters: caída del Kospi",
-   "url": "https://www.brecorder.com/news/40453705/south-korean-shares-slump-over-4-on-ai-boom-concerns-won-weakens"
-  },
-  {
-   "t": "ROIC.ai: probabilidad de subida de la Fed en enero",
-   "url": "https://www.roic.ai/news/fed-january-hike-odds-surge-to-80-as-inflation-persists-12-14-2026"
+   "t": "Euronews: Irán y el bloqueo naval",
+   "url": "https://www.euronews.com/2026/12/15/iran-threatens-us-warships-as-it-says-blockade-breaking-has-begun"
   },
   {
    "t": "Admiral Markets: previa de precios de producción y ventas minoristas",
@@ -1324,20 +1312,16 @@
    "url": "https://en.fnnews.com/news/202612141021136809"
   },
   {
-   "t": "Fed: proyecciones económicas y gráfico de puntos del 9-dic",
-   "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
-  },
-  {
-   "t": "BLS: calendario del IPC",
-   "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
-  },
-  {
    "t": "BCE: calendario de reuniones",
    "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
   },
   {
    "t": "FRED: repos inversos (RRPONTSYD)",
    "url": "https://fred.stlouisfed.org/data/RRPONTSYD"
+  },
+  {
+   "t": "FRED: 10 años (DGS10)",
+   "url": "https://fred.stlouisfed.org/data/DGS10"
   },
   {
    "t": "FRED: dólar amplio (DTWEXBGS)",
