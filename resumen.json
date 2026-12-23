@@ -1,108 +1,108 @@
 {
  "version": 1,
- "actualizado": "2026-12-22T07:42:11+01:00",
+ "actualizado": "2026-12-23T07:53:55+01:00",
  "sesgo": {
-  "direccion": "bajista",
-  "confianza": "media",
-  "texto": "BTC no pudo con los 47.000 $ el lunes, perdió los 45.000 $ esta madrugada (mínimo ≈44.470 $) y cotiza en ≈44.800 $, por debajo de sus medias de 20, 50 y 200 días. Los ETF vuelven a salidas (−114,6 M$ provisionales el lunes), el 10 años supera el 5 % y la subida de la Fed en enero ronda el 85 %. Subo la confianza a media porque el precio se separa de la bolsa, que encadena cuatro días al alza, y eso indica falta de compradores propios en cripto."
+  "direccion": "neutral",
+  "confianza": "baja",
+  "texto": "Paso de bajista a neutral: BTC subió el martes de ≈45.000 $ a 49.580 $ en un cierre masivo de cortos y cotiza en ≈47.200 $, con cierre diario por encima de 46.200 $, el nivel que invalidaba el escenario bajista. Pero el empuje no vino de compradores al contado: los ETF suman dos días de salidas (−216,6 M$ el lunes y −77,4 M$ el martes) y el interés abierto bajó. Confianza baja porque hoy a las 14:30 llega el PCE y el entorno de tipos (10 años en el 5,02 %, subida de la Fed en enero al 85 %) sigue en contra."
  },
- "lo_unico": "BTC (≈44.800 $) ha perdido los 45.000 $, la zona donde se concentran las puts del vencimiento del viernes 25, mientras Wall Street sube cuatro días seguidos: la debilidad es propia de cripto. Strategy compró 1.500 BTC (68,3 M$) la semana pasada, pero no ha frenado la caída. Hoy, poca agenda (confianza del consumidor a las 16:00 en Madrid); el dato que importa es el PCE de mañana, miércoles 23, a las 14:30: se espera subyacente +0,2 % mensual y 3,3 % anual. Una sorpresa al alza afianzaría la subida de la Fed en enero.",
+ "lo_unico": "El rebote de BTC (≈47.200 $, máximo de 49.580 $) es un cierre de cortos (≈660 M$ liquidados en 24 h, la mayoría cortos), no dinero nuevo: los ETF siguen vendiendo y el miedo y codicia baja a 10. Hoy a las 14:30 en Madrid sale el PCE de noviembre (subyacente esperada +0,2 % mensual y 3,3–3,4 % anual) junto al PIB del tercer trimestre: un dato caliente afianzaría la subida de la Fed en enero y pondría a prueba los 46.200 $ y 45.300 $.",
  "macro": {
-  "texto": "Wall Street sumó el lunes su cuarta sesión al alza, la racha más larga desde octubre: S&P 500 +0,66 % (7.349,16), Nasdaq +0,52 % (25.017,28) y Dow +0,46 % (49.799,83). GM subió un 7,4 % al entrar en el Nasdaq 100; Anthropic cayó un 4,2 % en su estreno en el índice. El 10 años cerró en ≈5,01 % (desde 4,98 %) y el martes en Asia sube a ≈5,02 %, con el 2 años en ≈4,86 %, por las apuestas de subidas de la Fed. El índice del dólar está en ≈106,2, cerca de máximos de 21 meses; el euro en ≈1,069 $ y el yen en ≈161,7 por dólar. Brent ≈90,2 $ y WTI ≈81,2 $ (−0,5 % el martes) tras nuevos ataques de Irán a petroleros cerca de Ormuz y de los hutíes en el puerto saudí de Jazán. El oro, ≈3.630 $, cerca de mínimos de tres semanas. La Cámara de Representantes aprobó el lunes la ley que endurece las exportaciones de chips avanzados a China: el martes caen el Kospi (−1,7 %; SK Hynix más de −3 %) y el Taiex (−1,1 %), el Nikkei cede un 0,2 % y los futuros de EE. UU. están casi planos. Hoy: confianza del consumidor (Conference Board, esperado 101,6 desde 103,3) y subasta de bonos a 20 años.",
+  "texto": "Wall Street cortó el martes su racha de cuatro días: S&P 500 −0,42 % (7.318,07), Nasdaq −1,08 % (24.745,98) y Dow −0,04 % (49.781,23). Los semiconductores cayeron un 4,57 % después de que la Cámara aprobara la ley que limita la venta de chips avanzados a China y de que S&P Global rebajara la nota de Nvidia de AA a AA- con perspectiva negativa (dudas de gobierno corporativo y posibles infracciones de exportación); Nvidia −4,6 %, AMD −5,8 %, Anthropic −7,2 %. La confianza del consumidor del Conference Board se hundió a 92,2 desde 102,4 (revisado), con las expectativas en 73,8, por debajo del umbral de 80 que asocia a riesgo de recesión. El 10 años se mantuvo en ≈5,02 % y el 30 años en 5,41 %; la subasta a 20 años salió bien (5,440 %, demanda 2,80 veces). El índice del dólar, ≈106,1, cerca de máximos de 21 meses; el euro, ≈1,068 $; el yen, ≈161,6 por dólar. El petróleo subió más de un 3 % por nuevos ataques cerca de Ormuz y de los hutíes contra instalaciones saudíes (Brent ≈93,8 $ al cierre, WTI ≈84,3 $) y el oro bajó de 3.600 $. Esta mañana Asia va mixta: Trump duda de firmar la ley de chips (\"We'll see\", dijo), el Hang Seng sube un 2,2 % y el Kospi un 0,9 %, pero el Taiex cae un 3 % y el Nikkei un 0,9 %; los futuros de EE. UU., casi planos. Hoy, además del PCE y el PIB (segunda estimación: 4,3 % anualizado), pedidos de bienes duraderos y venta de viviendas nuevas.",
   "fed": {
    "tipo": "4,00–4,25 %",
    "ultimo": "Sube 25 pb (9-dic, 12-0); prevé dos subidas más en 2027 (mediana)",
-   "proximo": "26–27-ene: ≈85 % de probabilidad de subida de 25 pb en FedWatch (84,96 % al cierre del viernes, desde 80,4 % una semana antes). Antes: PCE y PIB el 23-dic y actas el 30-dic"
+   "proximo": "26–27-ene: ≈85 % de probabilidad de subida de 25 pb en FedWatch (22-dic). Antes: PCE y PIB hoy, 23-dic, y actas el 30-dic"
   },
   "bce": {
-   "tipo": "Depósito 2,75 % (refinanciación 2,90 %), en vigor desde mañana, 23-dic",
+   "tipo": "Depósito 2,75 % (refinanciación 2,90 %), en vigor desde hoy, 23-dic",
    "ultimo": "Sube 25 pb (17-dic), tercera subida de 2026",
-   "proximo": "4-feb. Lagarde no se compromete con otra subida y considera dudoso si el nivel actual ya frena lo bastante. Inflación prevista: 3,1 % en 2026 y 2027, 2,3 % en 2028 y 2,0 % en 2029. Deutsche Bank cree que esta fue la última; Pantheon espera otra en marzo, hasta el 3 %. Desde febrero decide Pablo Hernández de Cos"
+   "proximo": "4-feb. Lagarde no se compromete con otra subida. Inflación prevista: 3,1 % en 2027, 2,3 % en 2028 y 2,0 % en 2029. Deutsche Bank cree que esta fue la última; Pantheon espera otra en marzo, hasta el 3 %. Desde febrero decide Pablo Hernández de Cos"
   }
  },
  "sentimiento": {
-  "tono": -0.5,
+  "tono": -0.3,
   "etiqueta": "Negativo",
-  "texto": "El índice de miedo y codicia vuelve a bajar a 12 (14 el lunes): miedo extremo. Los ETF de bitcoin retoman las salidas: −114,6 M$ provisionales el lunes (FBTC −100,8 M$), tras la mínima entrada del viernes y ≈−902 M$ la semana pasada. Ayer se liquidaron ≈270 M$, un 78 % largos. Glassnode advierte de que la recuperación de fin de año es frágil: la mayor parte de la oferta está en pérdidas, las comisiones están en mínimos desde 2020 y el interés abierto en opciones está en máximos. El funding sigue ligeramente positivo, así que los largos aún pagan. Strategy compró 1.500 BTC a 45.551 $ de media, el triple que la semana anterior, pero su precio medio (75.392 $) está muy lejos. La bolsa, en cambio, sigue optimista.",
-  "lectura_contraria": "Miedo extremo durante semanas, salidas de ETF casi a diario y BTC un 48 % abajo en el año: ese ambiente abunda cerca de los mínimos, así que vender en pánico en la parte baja tiene mal historial. Pero la liquidez sigue en contra: el 10 años está por encima del 5 %, el dólar cerca de máximos y la Fed camino de otra subida. Mientras los largos sigan pagando funding y no haya una capitulación clara, el miedo por sí solo no basta. Es un aviso, no una señal de compra."
+  "texto": "Pese a la subida, el índice de miedo y codicia baja a 10 (12 el martes): miedo extremo. El rebote fue un cierre de cortos: ≈660 M$ liquidados en 24 h, con ≈362 M$ en cortos de BTC en 12 h, mientras el interés abierto en futuros bajaba más de un 1 % (773.000 BTC), señal de que no entró apalancamiento nuevo. El funding está en neutral (0,01 % cada 8 h en OKX). Los ETF de bitcoin no acompañan: −216,6 M$ el lunes (cifra definitiva, frente a −114,6 M$ provisionales) y −77,4 M$ el martes; los de ether sumaron +26,6 M$ el lunes. Los tenedores recientes llevan 48 días vendiendo con pérdidas (SOPR por debajo de 1). Glassnode ve un rango de 41.000–51.000 $ a corto plazo. La bolsa se enfría por los chips.",
+  "lectura_contraria": "El precio sube un 5 % y el miedo extremo aún empeora: el mercado no se cree el rebote, y ese escepticismo abunda cerca de los mínimos, no de los máximos. Vender por las noticias negativas en esta zona tiene mal historial. Aun así, la liquidez sigue en contra (10 años por encima del 5 %, dólar cerca de máximos, Fed camino de otra subida) y el rebote lo hizo el cierre de cortos, no el dinero nuevo. Es un aviso, no una señal de compra."
  },
  "escenarios": {
   "alcista": {
-   "texto": "La caída bajo 45.000 $ resulta ser un barrido de stops antes del vencimiento del viernes. Un PCE suave mañana rebaja la presión sobre la Fed y el dólar, los ETF vuelven a entradas y BTC recupera 45.500 $ y 46.200 $ y va a por 47.000–47.500 $.",
-   "confirmacion": "Cierre diario por encima de 46.200 $ y, sobre todo, de 47.500 $ (apertura semanal), con entradas en ETF.",
-   "invalidacion": "Cierre diario por debajo de 43.850 $."
+   "texto": "Un PCE suave rebaja la presión sobre la Fed y el dólar, los ETF vuelven a entradas y BTC consolida por encima de 47.500 $ (apertura semanal) para atacar 48.000–48.350 $ y el máximo de 49.270–49.580 $; por encima, 50.000–51.000 $, el techo del rango que ve Glassnode.",
+   "confirmacion": "Cierre diario por encima de 49.600 $ con entradas en ETF.",
+   "invalidacion": "Cierre diario por debajo de 45.300 $."
   },
   "bajista": {
-   "texto": "BTC no recupera 45.000 $, la cobertura de las puts del viernes acelera la caída y un PCE caliente afianza la subida de enero con el 10 años por encima del 5 %. Pierde 44.200–44.470 $ y busca 43.850 $, 42.450 $ y 40.800–41.000 $.",
-   "confirmacion": "Cierre diario por debajo de 44.200 $ y pérdida de 42.450 $.",
-   "invalidacion": "Cierre diario por encima de 46.200 $."
+   "texto": "El rebote se queda en cierre de cortos sin compradores al contado: un PCE caliente afianza la subida de enero, el 10 años sigue por encima del 5 % y BTC devuelve la subida, pierde 46.200 $ y 45.300 $ y vuelve a buscar 44.470–44.600 $ y 42.450 $.",
+   "confirmacion": "Cierre diario por debajo de 45.300 $ y pérdida de 44.470 $.",
+   "invalidacion": "Cierre diario por encima de 49.600 $."
   }
  },
- "abogado_diablo": "El mejor argumento contra el sesgo bajista: los mínimos de la semana pasada (42.450 $ y 43.850 $) siguen en pie, Strategy ha triplicado su compra semanal y el apalancamiento ya se ha limpiado mucho. La bolsa está en su mejor racha desde octubre, así que el apetito por el riesgo existe. El miedo extremo lleva semanas y el RSI diario (≈34) se acerca a sobreventa. Tras un vencimiento con tantas puts en 45.000 $, la presión de cobertura desaparece el viernes, y con poca liquidez navideña un rebote puede ser brusco.",
+ "abogado_diablo": "El mejor argumento contra quedarse neutral es que el sesgo bajista no ha cambiado de fondo: la subida la provocó un relato (las notas de Anthropic sobre criptografía) y la recompra forzosa de cortos, no la liquidez. Los ETF venden dos días seguidos, el interés abierto baja, los tenedores recientes siguen en pérdidas y el precio ya devolvió la mitad del salto desde 49.580 $. Es el mismo patrón del 17-dic, cuando BTC tocó 46.440 $ y lo devolvió en horas. Con el 10 años por encima del 5 %, el petróleo al alza y la confianza del consumidor hundida, un PCE caliente y la poca liquidez navideña pueden llevarlo de nuevo a 45.000 $ antes del vencimiento del viernes.",
  "proximas_24h": [
-  "Ahora (≈7:40 en Madrid): BTC ≈44.800 $, ETH ≈1.490 $. Apoyos: 44.200–44.470 $, 43.850 $, 42.450 $ y 40.800–41.000 $. Resistencias: 45.000–45.500 $, 46.200 $, 47.000 $ y 47.500 $ (apertura semanal).",
-  "Hoy, 16:00: confianza del consumidor del Conference Board (esperado 101,6, anterior 103,3). 19:00: subasta de bonos a 20 años, a vigilar con el 10 años por encima del 5 %. Por la noche, flujos de ETF definitivos del lunes y los del martes.",
-  "Mañana, miércoles 23, 14:30: PCE de noviembre (general esperado 0,0 % m/m y 3,7 % anual, desde 3,8 %; subyacente +0,2 % m/m y 3,3 % anual) y PIB del tercer trimestre. Ese día entra en vigor el depósito del BCE al 2,75 %.",
-  "Jueves 24: peticiones de paro y Wall Street cierra a las 19:00 en Madrid. Viernes 25: bolsa cerrada y, a las 9:00, vencimiento de opciones de BTC (≈12.000 M$ entre Deribit, Binance y OKX; muchas puts en 45.000 $ y 35.000 $).",
-  "Riesgos externos: nuevos ataques en Ormuz o el mar Rojo y la ley de chips, que ya ha aprobado la Cámara y pesa sobre los semiconductores asiáticos.",
-  "Qué cambiaría el sesgo: a neutral, cierre diario por encima de 46.200 $ con entradas en ETF; a bajista con confianza alta, pérdida de 42.450 $."
+  "Ahora (≈7:50 en Madrid): BTC ≈47.200 $, ETH ≈1.520 $. Apoyos: 46.200 $, 45.300 $ (nivel previo al salto), 44.470–44.600 $ y 42.450 $. Resistencias: 47.500 $ (apertura semanal), 48.000–48.350 $, 49.270–49.580 $ (máximo del rebote) y 50.000–51.000 $.",
+  "Hoy, 14:30: PCE de noviembre (general esperado ≈0,0–0,1 % mensual y 3,7 % anual, desde 3,8 %; subyacente +0,2 % mensual y 3,3–3,4 % anual; el Cleveland Fed calcula ≈0,25 %), PIB del tercer trimestre (anterior 4,3 %) y bienes duraderos. 16:00: venta de viviendas nuevas. Entra en vigor el depósito del BCE al 2,75 %.",
+  "Por la noche: flujos de ETF del miércoles. Una tercera jornada de salidas restaría credibilidad al rebote.",
+  "Jueves 24: peticiones de paro y Wall Street cierra a las 19:00 en Madrid. Viernes 25: bolsa cerrada y, a las 9:00, vencimiento de opciones de BTC (≈12.000 M$ entre Deribit, Binance y OKX; muchas puts en 45.000 $ y 35.000 $; dolor máximo en Deribit, 64.000 $).",
+  "Riesgos externos: nuevos ataques en Ormuz o contra Arabia Saudí, la firma o no de la ley de chips por Trump y la investigación sobre Nvidia.",
+  "Qué cambiaría el sesgo: a alcista, cierre diario por encima de 49.600 $ con entradas en ETF; de vuelta a bajista, cierre diario por debajo de 45.300 $."
  ],
  "titulares": [
   {
-   "t": "Bitcoin pierde los 45.000 $ y el ether los 1.500 $; el miedo extremo baja a 12",
+   "t": "Bitcoin sube hasta 48.000–49.000 $ tras publicar Anthropic notas de Claude sobre criptografía y computación cuántica",
+   "fuente": "CoinDesk",
+   "tono": 1,
+   "url": "https://coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
+   "fecha": "2026-12-22"
+  },
+  {
+   "t": "BTC toca 49.580 $ en Asia y vuelve a ≈47.100 $; ≈255 M$ en cortos liquidados",
    "fuente": "COINOTAG",
-   "tono": -1,
-   "url": "https://en.coinotag.com/bitcoin-breaks-below-45000-tuesday-session",
-   "fecha": "2026-12-22"
-  },
-  {
-   "t": "Glassnode avisa de que la recuperación de fin de año es frágil; se liquidan 270 M$, casi todo largos",
-   "fuente": "Bitcoin.com News",
-   "tono": -1,
-   "url": "https://news.bitcoin.com/market-updates/bears-keep-tugging-bitcoin-price-below-45k-as-glassnode-flags-year-end-risks/",
-   "fecha": "2026-12-21"
-  },
-  {
-   "t": "Los ETF de bitcoin vuelven a salidas: −114,6 M$ provisionales el lunes",
-   "fuente": "Aktualita / Farside",
-   "tono": -1,
-   "url": "https://aktualita.co/en/money/bitcoin-price-december-22-2026",
-   "fecha": "2026-12-22"
-  },
-  {
-   "t": "Strategy compra 1.500 BTC por 68,3 M$ a 45.551 $ de media",
-   "fuente": "Cryptonews",
-   "tono": 1,
-   "url": "https://cryptonews.net/news/bitcoin/33929694",
-   "fecha": "2026-12-21"
-  },
-  {
-   "t": "Wall Street suma cuatro días al alza, su mejor racha desde octubre",
-   "fuente": "AP / WPTF",
-   "tono": 1,
-   "url": "https://www.wptf.com/2026/12/21/20158/",
-   "fecha": "2026-12-21"
-  },
-  {
-   "t": "Las bolsas asiáticas caen tras aprobar EE. UU. límites a la exportación de chips a China",
-   "fuente": "Reuters / Business Recorder",
-   "tono": -1,
-   "url": "https://www.brecorder.com/news/40454756/asian-shares-drift-as-us-chip-curb-sours-ai-mood",
-   "fecha": "2026-12-22"
-  },
-  {
-   "t": "El PCE de noviembre pone a prueba el 85 % de probabilidad de subida de la Fed en enero",
-   "fuente": "Avalon Capital Research",
    "tono": 0,
-   "url": "https://avaloncapitalresearch.substack.com/p/weekly-playbook-november-pce-tests",
-   "fecha": "2026-12-21"
+   "url": "https://en.coinotag.com/bitcoin-btc-spikes-to-49580-then-fades-wednesday",
+   "fecha": "2026-12-23"
   },
   {
-   "t": "El Brent ronda los 90 $ por nuevos ataques de Irán a petroleros y de los hutíes en Arabia Saudí",
-   "fuente": "Nation Thailand",
+   "t": "Los ETF de bitcoin encadenan su segundo día de salidas: −77,4 M$ el martes",
+   "fuente": "TokenPost / SoSoValue",
    "tono": -1,
-   "url": "https://www.nationthailand.com/news/world/40074861",
-   "fecha": "2026-12-21"
+   "url": "https://www.tokenpost.com/news/investing/80994",
+   "fecha": "2026-12-23"
+  },
+  {
+   "t": "El miedo y codicia baja a 10 pese al rebote; el funding vuelve a neutral",
+   "fuente": "CryptoTicker",
+   "tono": -1,
+   "url": "https://cryptoticker.io/en/anthropic-crypto-notes-bitcoin-price-47300/",
+   "fecha": "2026-12-23"
+  },
+  {
+   "t": "S&P Global rebaja la nota de Nvidia a AA- con perspectiva negativa; los chips caen un 4,6 %",
+   "fuente": "investingLive",
+   "tono": -1,
+   "url": "https://investinglive.com/news/nvidia-downgraded-to-aa-by-s-p-global-ratings-outlook-negative/",
+   "fecha": "2026-12-22"
+  },
+  {
+   "t": "La confianza del consumidor de EE. UU. se hunde a 92,2 y las expectativas caen a zona de riesgo de recesión",
+   "fuente": "Stock Analysis",
+   "tono": -1,
+   "url": "https://stockanalysis.com/news/conference-board-consumer-confidence-december-2026/",
+   "fecha": "2026-12-22"
+  },
+  {
+   "t": "Las bolsas asiáticas suben algo después de que Trump dude de firmar la ley de chips",
+   "fuente": "Reuters / Business Recorder",
+   "tono": 1,
+   "url": "https://www.brecorder.com/news/40454930/asia-stocks-edge-higher-as-trump-casts-doubts-on-sweeping-chip-curbs",
+   "fecha": "2026-12-23"
+  },
+  {
+   "t": "El petróleo sube más de un 3 % por ataques cerca de Ormuz; el 10 años sigue en el 5,02 %",
+   "fuente": "Saxo",
+   "tono": -1,
+   "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-23-december-2026-23122026",
+   "fecha": "2026-12-23"
   }
  ],
  "eventos": [
@@ -442,7 +442,7 @@
    "tipo": "FOMC",
    "nombre": "Fed (FOMC)",
    "t": "2027-01-27T19:00:00Z",
-   "esperado": "≈85 % de probabilidad de subida de 25 pb → 4,25–4,50 % (CME FedWatch, 84,96 % al cierre del 18-dic). Waller, Musalem, Williams y Hammack ven más subidas; Goldman la espera en enero",
+   "esperado": "≈85 % de probabilidad de subida de 25 pb → 4,25–4,50 % (CME FedWatch, 22-dic). Waller, Musalem, Williams y Hammack ven más subidas; Goldman la espera en enero. El PCE del 23-dic es el último gran dato antes de la reunión salvo empleo (8-ene) e IPC (13-ene)",
    "anterior": "Sube 25 pb → 4,00–4,25 %"
   },
   {
@@ -888,10 +888,6 @@
    ],
    "rrp": [
     [
-     "2026-11-13",
-     0.325
-    ],
-    [
      "2026-11-16",
      0.182
     ],
@@ -990,17 +986,13 @@
     [
      "2026-12-21",
      0.296
+    ],
+    [
+     "2026-12-22",
+     0.262
     ]
    ],
    "dgs10": [
-    [
-     "2026-11-10",
-     4.98
-    ],
-    [
-     "2026-11-12",
-     5.1
-    ],
     [
      "2026-11-13",
      5.15
@@ -1096,6 +1088,14 @@
     [
      "2026-12-17",
      4.99
+    ],
+    [
+     "2026-12-18",
+     4.98
+    ],
+    [
+     "2026-12-21",
+     5.02
     ]
    ],
    "usd": [
@@ -1259,76 +1259,100 @@
     ]
    ]
   },
-  "texto": "La API de FRED no fue accesible desde aquí; se han usado las páginas públicas de FRED. Sin datos nuevos del balance ni de la cuenta del Tesoro hasta el H.4.1 de esta semana: el balance de la Fed sigue en ≈6,750 billones $ y la media semanal de la cuenta del Tesoro en 849.676 M$ (saldo del miércoles 16: 924.399 M$). Los repos inversos siguen en casi cero (296 M$ el 21-dic). Neto aproximado (balance − Tesoro − repos inversos): ≈5,90 billones $ con la media, ≈5,83 con el saldo del miércoles. El dólar amplio de FRED sube a 125,9 (18-dic), desde 125,2 el 11-dic, cerca de máximos. El 10 años no tiene dato nuevo en FRED desde el 17-dic (4,99 %), pero en el mercado ya está en ≈5,01–5,02 %. M2: sin dato de noviembre aún (+5,9 % anual en octubre). Resumen: liquidez plana, tipos y dólar en contra; ningún impulso para BTC."
+  "texto": "La API de FRED no fue accesible desde aquí; se han usado las páginas públicas de FRED. Sin datos nuevos del balance ni de la cuenta del Tesoro (FRED indica el próximo dato para el 28-dic): el balance de la Fed sigue en ≈6,750 billones $ y la media semanal de la cuenta del Tesoro en 849.676 M$. Los repos inversos, en casi cero (262 M$ el 22-dic). Neto aproximado (balance − Tesoro − repos inversos): ≈5,90 billones $, plano. El 10 años sube en FRED al 5,02 % (21-dic), desde 4,98 % el 18-dic, y el mercado lo mantuvo ahí el martes. El dólar amplio no tiene dato nuevo (125,9 el 18-dic, cerca de máximos). M2: el dato de noviembre debía salir el 22-dic, pero no he podido verificarlo; se mantiene octubre (+5,9 % anual). Resumen: liquidez plana, tipos y dólar en contra; el rebote de BTC no viene de la liquidez."
  },
  "fuentes": [
   {
-   "t": "COINOTAG: BTC bajo 45.000 $ y miedo y codicia (22-dic)",
-   "url": "https://en.coinotag.com/bitcoin-breaks-below-45000-tuesday-session"
+   "t": "CoinDesk: BTC sube tras las notas de Anthropic (22-dic)",
+   "url": "https://coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades"
   },
   {
-   "t": "KuCoin: informe cripto diario del 22-dic",
-   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-22-2026"
+   "t": "COINOTAG: máximo de 49.580 $ y liquidaciones (23-dic)",
+   "url": "https://en.coinotag.com/bitcoin-btc-spikes-to-49580-then-fades-wednesday"
   },
   {
-   "t": "The Cryptonomist: niveles técnicos de BTC (22-dic)",
-   "url": "https://en.cryptonomist.ch/2026/12/22/bitcoin-price-needs-hourly-close-above-trigger-december-22-2026/"
+   "t": "crypto.news: por qué sube BTC, liquidaciones y SOPR (23-dic)",
+   "url": "https://crypto.news/why-is-bitcoin-price-up-today-anthropic-quantum"
   },
   {
-   "t": "Aktualita: precio de BTC y flujos de ETF (Farside, 22-dic)",
-   "url": "https://aktualita.co/en/money/bitcoin-price-december-22-2026"
+   "t": "CryptoTicker: miedo y codicia, funding y niveles (23-dic)",
+   "url": "https://cryptoticker.io/en/anthropic-crypto-notes-bitcoin-price-47300/"
   },
   {
-   "t": "Bitcoin.com News: liquidaciones y Glassnode (21-dic)",
-   "url": "https://news.bitcoin.com/market-updates/bears-keep-tugging-bitcoin-price-below-45k-as-glassnode-flags-year-end-risks/"
+   "t": "Businesskorea: Glassnode y precios de altcoins (23-dic)",
+   "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284464"
   },
   {
-   "t": "Blockhead: funding, interés abierto y opciones (21-dic)",
-   "url": "https://www.blockhead.co/2026/12/21/bitcoins-45-500-trap-leverage-is-still-paying-up-while-the-marginal-buyer-disappears/"
+   "t": "Time News: liquidaciones de 612 M$ y cierre en Binance (22-dic)",
+   "url": "https://time.news/bitcoin-climbs-10-intraday-tuesday-612m-crypto-liquidations/"
   },
   {
-   "t": "Cryptonews: compra de Strategy (21-dic)",
-   "url": "https://cryptonews.net/news/bitcoin/33929694"
+   "t": "CoinGabbar: precios CoinGecko y noticias (23-dic)",
+   "url": "https://www.coingabbar.com/en/crypto-news-dec-23-market-signals-traders-are-watching-closely"
   },
   {
-   "t": "SEC: 8-K de Strategy (21-dic)",
-   "url": "https://www.sec.gov/Archives/edgar/data/0001050446/000119312526504333/mstr-20261221.htm"
+   "t": "KuCoin / Farside: flujos de ETF del 21-dic",
+   "url": "https://www.kucoin.com/news/flash/us-bitcoin-etfs-see-216-6m-net-outflow-ethereum-etfs-record-26-6m-net-inflow-on-dec-22"
   },
   {
-   "t": "AP / WPTF: cierre de Wall Street del 21-dic",
-   "url": "https://www.wptf.com/2026/12/21/20158/"
+   "t": "TokenPost / SoSoValue: flujos de ETF del 22-dic",
+   "url": "https://www.tokenpost.com/news/investing/80994"
   },
   {
-   "t": "Reuters / Business Recorder: Asia, bonos y divisas (22-dic)",
-   "url": "https://www.brecorder.com/news/40454756/asian-shares-drift-as-us-chip-curb-sours-ai-mood"
+   "t": "Bitcoin.com News: vencimiento de opciones de Navidad",
+   "url": "https://news.bitcoin.com/market-updates/bitcoin-faces-a-12b-christmas-options-expiry-as-traders-turn-defensive/"
   },
   {
-   "t": "AP / WSLS: bolsas asiáticas, petróleo y divisas (22-dic)",
-   "url": "https://www.wsls.com/business/2026/12/22/asian-shares-mostly-fall-after-us-approves-chip-exports-controls-on-china/"
+   "t": "CEO Economy: cierre de Wall Street y bonos (22-dic)",
+   "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-22"
   },
   {
-   "t": "Nation Thailand: petróleo y ataques a petroleros (21-dic)",
-   "url": "https://www.nationthailand.com/news/world/40074861"
+   "t": "investingLive: rebaja de Nvidia por S&P Global",
+   "url": "https://investinglive.com/news/nvidia-downgraded-to-aa-by-s-p-global-ratings-outlook-negative/"
   },
   {
-   "t": "Avalon Capital Research: FedWatch, consenso del PCE y agenda",
-   "url": "https://avaloncapitalresearch.substack.com/p/weekly-playbook-november-pce-tests"
+   "t": "Stock Analysis: confianza del consumidor de diciembre",
+   "url": "https://stockanalysis.com/news/conference-board-consumer-confidence-december-2026/"
   },
   {
-   "t": "Alternative.me: índice de miedo y codicia",
-   "url": "https://alternative.me/crypto/fear-and-greed-index/"
+   "t": "Saxo: resumen de mercados, subasta a 20 años y materias primas (23-dic)",
+   "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-23-december-2026-23122026"
+  },
+  {
+   "t": "Reuters / Business Recorder: Asia y la ley de chips (23-dic)",
+   "url": "https://www.brecorder.com/news/40454930/asia-stocks-edge-higher-as-trump-casts-doubts-on-sweeping-chip-curbs"
+  },
+  {
+   "t": "AP / ClickOrlando: bolsas asiáticas, petróleo y divisas (23-dic)",
+   "url": "https://www.clickorlando.com/business/2026/12/23/asian-shares-are-mixed-after-chip-stocks-sank-on-wall-street/"
+  },
+  {
+   "t": "Mitrade: oro, petróleo y bitcoin (23-dic)",
+   "url": "https://www.mitrade.com/au/insights/daily-market-outlook/news-today/market-news-today-australia-december-23-2026"
+  },
+  {
+   "t": "Admiral Markets: previsiones del PCE y el PIB",
+   "url": "https://admiralmarkets.com/analytics/traders-blog/us-pce-and-gdp-preview-23-december-2026"
+  },
+  {
+   "t": "The Boston Report: PCE y PIB, qué vigilar (22-dic)",
+   "url": "https://thebostonreport.com/2026/12/22/november-pce-q3-gdp-preview/"
+  },
+  {
+   "t": "We Are Savers: FedWatch para enero (22-dic)",
+   "url": "https://wearesavers.com/world/us/2026/12/22/fed-january-rate-hike-odds-households"
   },
   {
    "t": "FRED: repos inversos (RRPONTSYD)",
    "url": "https://fred.stlouisfed.org/series/RRPONTSYD"
   },
   {
-   "t": "FRED: dólar amplio (DTWEXBGS)",
-   "url": "https://fred.stlouisfed.org/series/DTWEXBGS"
+   "t": "FRED: 10 años (DGS10)",
+   "url": "https://fred.stlouisfed.org/series/DGS10"
   },
   {
-   "t": "FRED: 10 años (DGS10)",
-   "url": "https://fred.stlouisfed.org/series/dgs10"
+   "t": "FRED: balance de la Fed (WALCL)",
+   "url": "https://fred.stlouisfed.org/series/WALCL"
   },
   {
    "t": "FRED: M2 (M2SL)",
