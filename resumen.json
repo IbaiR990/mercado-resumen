@@ -1,93 +1,100 @@
 {
  "version": 1,
- "actualizado": "2026-12-24T13:34:19+01:00",
+ "actualizado": "2026-12-25T07:57:55+01:00",
  "sesgo": {
   "direccion": "neutral",
   "confianza": "baja",
-  "texto": "Se mantiene neutral. BTC cotiza en ≈48.200 $ (12:30 en Madrid) y aguantó un PCE caliente sin perder 46.000 $. Los ETF volvieron a entradas el miércoles, aunque pequeñas (+19,8 M$). Confianza baja: ninguna de las cinco condiciones de liquidez está a favor y mañana vence un volumen muy grande de opciones con la bolsa cerrada."
+  "texto": "Se mantiene neutral, con algo más de tono alcista a corto plazo. BTC subió en Nochebuena hasta 49.866 $ (CoinGecko) con un cierre de cortos y esta mañana ronda los 49.300 $. Los ETF tuvieron su mejor día en semanas (+281,7 M$). Confianza baja: la Fed y el dólar siguen en contra, el precio está justo debajo de la resistencia de 49.600–50.000 $ y a las 9:00 vence un volumen muy grande de opciones con la bolsa cerrada."
  },
- "lo_unico": "El PCE subyacente de noviembre salió en el 3,4 % (se esperaba 3,3 %) y afianza la subida de la Fed del 27-ene (86 %), pero BTC no cayó por debajo de 46.000 $. Mañana a las 9:00 en Madrid vencen opciones de BTC por ≈9.300 M$ en Deribit, con la bolsa cerrada y poca liquidez: puede haber movimientos bruscos sin una noticia detrás.",
+ "lo_unico": "A las 9:00 en Madrid vencen en Deribit opciones de BTC por ≈9.000–10.000 M$, con la bolsa de EE. UU. cerrada por Navidad. BTC llega a ese momento en ≈49.300 $, tras subir más de un 5 % en Nochebuena y a las puertas de los 50.000 $, que es la resistencia que decide si el rebote sigue.",
  "macro": {
-  "texto": "El PCE de noviembre subió un 3,8 % anual (esperado 3,7 %) y la subyacente un 3,4 %, máximo desde noviembre de 2023; en el mes, +0,2 %, en línea. Aun así, Wall Street subió el miércoles: S&P 500 +0,82 % (7.378,44), Nasdaq +1,14 % (25.028,96) y Dow +0,65 % (50.106,46), con Nvidia recuperando un 4,4 %, el petróleo a la baja y la tregua comercial entre EE. UU. y China prorrogada seis meses. El VIX bajó a 15,7. El 10 años sigue en ≈5,02 % y el dólar subió (DXY ≈106,4). Hoy la bolsa de Nueva York cierra a las 19:00 en Madrid y mañana no abre.",
+  "texto": "Sin datos importantes desde el PCE. Wall Street subió el jueves en sesión corta: S&P 500 +0,71 % (7.430,93) y Nasdaq +0,63 % (25.187,15), segunda semana seguida al alza para el S&P por primera vez en más de tres meses; los chips (SOX) cayeron un 0,9 %. El 10 años terminó en el 5,026 % y el 2 años bajó al 4,853 %; el dólar cedió algo. EE. UU. y China prorrogan la tregua comercial hasta el 10-jul-2027 y Trump firmará la ley de control de exportación de chips. En Oriente Medio, ataques hutíes contra instalaciones energéticas saudíes. Hoy las bolsas de EE. UU. y la mayoría de Europa cierran; reabren el lunes 28 con subastas de 2 y 5 años.",
   "fed": {
    "tipo": "4,00–4,25 %",
    "ultimo": "Sube 25 pb (9-dic, 12-0); prevé dos subidas más en 2027 (mediana)",
-   "proximo": "26–27-ene: ≈86 % de probabilidad de subida de 25 pb en FedWatch (24-dic). Antes: actas el 30-dic, empleo el 8-ene e IPC el 13-ene"
+   "proximo": "26–27-ene: ≈85 % de probabilidad de subida de 25 pb en FedWatch (24-dic). Antes: actas el 30-dic, empleo el 8-ene e IPC el 13-ene"
   },
   "bce": {
-   "tipo": "Depósito 2,75 % (refinanciación 2,90 %), en vigor desde hoy, 23-dic",
+   "tipo": "Depósito 2,75 % (refinanciación 2,90 %), en vigor desde el 23-dic",
    "ultimo": "Sube 25 pb (17-dic), tercera subida de 2026",
    "proximo": "4-feb. Lagarde no se compromete con otra subida. Inflación prevista: 3,1 % en 2027, 2,3 % en 2028 y 2,0 % en 2029. Deutsche Bank cree que esta fue la última; Pantheon espera otra en marzo, hasta el 3 %. Desde febrero decide Pablo Hernández de Cos"
   }
  },
  "sentimiento": {
-  "tono": -0.1,
-  "etiqueta": "Algo negativo",
-  "texto": "El miedo y codicia sube a 13 desde 10: sigue en miedo extremo. Los ETF de bitcoin sumaron +19,8 M$ el miércoles, tras dos días de salidas (−216,6 M$ y −77,3 M$). El interés abierto en perpetuos subió 12.100 BTC en 24 h, hasta 402.100 BTC, el nivel más alto desde agosto, y el funding es positivo (0,027 %): vuelve el apalancamiento, sobre todo en largos.",
-  "lectura_contraria": "El miedo extremo con el precio estable y la bolsa al alza encaja con zonas de suelo, donde las noticias son malas. En contra, el apalancamiento largo crece antes de un día de poca liquidez, y la liquidez de fondo (dólar, Fed) no acompaña. Es un aviso, no una señal de compra."
+  "tono": 0.1,
+  "etiqueta": "Algo positivo",
+  "texto": "El miedo y codicia sube a 15 desde 13, todavía en miedo extremo. Los ETF de bitcoin sumaron +281,7 M$ en Nochebuena (FBTC +140,8 M$, IBIT +135,7 M$) y cierran la semana corta en +7,6 M$, tras −902,4 M$ la anterior; los de ether, +36,4 M$. En 24 h se liquidaron ≈157 M$, de ellos ≈124 M$ en cortos. Las carteras de 10 a 10.000 BTC suman más de 80.000 BTC desde el 17-dic.",
+  "lectura_contraria": "Con miedo extremo y titulares de «año perdido» (BTC −47 % en 2026), el ambiente es de suelo, donde abundan las malas noticias. Pero el precio ya ha rebotado casi un 15 % desde los 42.500 $ y el impulso vino de un cierre de cortos en días de poca liquidez, no de un cambio en la liquidez de fondo. Es un aviso, no una señal de compra."
  },
  "escenarios": {
   "alcista": {
-   "texto": "Los ETF siguen en entradas, el dólar afloja y BTC cierra por encima de 48.000 $ para atacar el máximo del rebote, 49.270–49.580 $; por encima, 50.000–51.000 $.",
-   "confirmacion": "Cierre diario por encima de 49.600 $ con entradas en ETF.",
-   "invalidacion": "Cierre diario por debajo de 45.300 $."
+   "texto": "Tras el vencimiento, BTC supera 50.000 $ con volumen y entradas en ETF al reabrir el lunes; arriba hay cortos acumulados por encima de 51.000 $ y el siguiente tramo sería 51.000–52.000 $.",
+   "confirmacion": "Cierre diario por encima de 50.000 $ y entradas en ETF el lunes 28.",
+   "invalidacion": "Cierre diario por debajo de 46.800 $."
   },
   "bajista": {
-   "texto": "El vencimiento de mañana y la poca liquidez castigan a los largos recién abiertos: BTC pierde 46.000 $ y 45.300 $ y vuelve a buscar 44.470–44.600 $ y 42.450 $.",
-   "confirmacion": "Cierre diario por debajo de 45.300 $ y pérdida de 44.470 $.",
-   "invalidacion": "Cierre diario por encima de 49.600 $."
+   "texto": "El vencimiento y la falta de liquidez navideña devuelven la subida de Nochebuena: BTC pierde 48.800 $ y 46.800–47.000 $ y vuelve a la zona de 44.000–44.500 $; por debajo, 42.500 $.",
+   "confirmacion": "Cierre diario por debajo de 46.800 $.",
+   "invalidacion": "Cierre diario por encima de 50.000 $."
   }
  },
- "abogado_diablo": "El mejor argumento contra quedarse neutral es bajista: el rebote nació de un cierre de cortos, la Fed va camino de subir otra vez, el dólar está cerca de máximos y ahora los que se cargan son los largos. Si BTC pierde 46.000 $ en un mercado navideño sin compradores, esas posiciones pueden cerrarse de golpe.",
+ "abogado_diablo": "El mejor argumento contra la neutralidad es bajista: la subida de Nochebuena se hizo en un mercado casi vacío, con un cierre de cortos y antes de un vencimiento, y nada de lo que mueve el fondo ha cambiado: la Fed va camino de subir en enero, el 10 años sigue por encima del 5 % y el dólar cerca de máximos. Es el tipo de rebote que se ha deshecho varias veces este mes (49.580 $ el 22-dic, 46.440 $ el 17-dic).",
  "proximas_24h": [
-  "Hoy: BTC ≈48.200 $. Apoyos: 46.000 $, 45.300 $ y 44.500 $. Resistencias: 49.270–49.580 $ (máximo del rebote) y 50.000 $. Wall Street cierra a las 19:00 en Madrid.",
-  "Viernes 25, 9:00: vencen en Deribit opciones por ≈195.000 BTC (≈9.300 M$), con más calls que puts. Bolsa cerrada.",
-  "Lunes 28: siguiente dato previsto en FRED del balance de la Fed y la cuenta del Tesoro.",
-  "Miércoles 30: actas de la Fed.",
-  "Qué cambiaría el sesgo: a alcista, cierre diario por encima de 49.600 $ con entradas en ETF; a bajista, cierre diario por debajo de 45.300 $."
+  "Hoy, 9:00 en Madrid: vencen opciones de BTC en Deribit (≈9.000–10.000 M$). Bolsa de EE. UU. cerrada. BTC ≈49.300 $; apoyos: 48.800 $ y 46.800–47.000 $; resistencias: 49.800–50.000 $ y 51.000 $.",
+  "Fin de semana: liquidez escasa; ojo a movimientos bruscos sin noticia.",
+  "Lunes 28: reabre Wall Street, flujos de ETF y subastas de bonos a 2 y 5 años; FRED actualiza balance de la Fed, cuenta del Tesoro y dólar.",
+  "Miércoles 30, 20:00 en Madrid: actas de la Fed del 9-dic. Próximo resumen ese día.",
+  "Qué cambiaría el sesgo: a alcista, cierre diario por encima de 50.000 $ con entradas en ETF; a bajista, cierre diario por debajo de 46.800 $."
  ],
  "titulares": [
   {
-   "t": "La inflación PCE subyacente sube al 3,4 %, por encima de lo previsto",
-   "fuente": "Yahoo Finance",
-   "tono": -1,
-   "url": "https://finance.yahoo.com/economy/policy/article/pce-inflation-prices-rose-38-last-month-cementing-january-rate-hike-odds-135002930.html",
-   "fecha": "2026-12-23"
-  },
-  {
-   "t": "Los ETF de bitcoin vuelven a entradas antes del vencimiento de opciones",
-   "fuente": "CryptoTicker",
+   "t": "Los ETF de bitcoin captan 281,7 M$ en Nochebuena, liderados por Fidelity y BlackRock",
+   "fuente": "NewsBTC",
    "tono": 1,
-   "url": "https://cryptoticker.io/en/bitcoin-price-47500-etf-inflows-options-expiry/",
-   "fecha": "2026-12-24"
+   "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-etfs-christmas-eve-inflows",
+   "fecha": "2026-12-25"
   },
   {
-   "t": "El interés abierto en perpetuos de BTC llega a 402.100 BTC, máximo desde agosto",
+   "t": "Bitcoin roza los 50.000 $ tras subir un 5,3 % en 24 horas con liquidación de cortos",
+   "fuente": "The Crypto Times",
+   "tono": 1,
+   "url": "https://www.cryptotimes.io/2026/12/25/bitcoin-price-hits-49k-after-5-3-rise-in-24-hours/",
+   "fecha": "2026-12-25"
+  },
+  {
+   "t": "Bitcoin llega a Navidad en 49.325 $, frente a 88.000 $ hace un año",
+   "fuente": "Global Eye 24",
+   "tono": -1,
+   "url": "https://globaleye24.com/news/bitcoin-at-49-325-on-christmas-down-from-88-000-a-year-earlier-6859",
+   "fecha": "2026-12-25"
+  },
+  {
+   "t": "El miedo y codicia sube a 15, pero sigue en miedo extremo",
    "fuente": "TokenPost",
    "tono": 0,
-   "url": "https://www.tokenpost.com/news/investing/81749",
-   "fecha": "2026-12-24"
+   "url": "https://www.tokenpost.com/news/investing/82107",
+   "fecha": "2026-12-25"
   },
   {
-   "t": "Los futuros suben tras prorrogarse seis meses la tregua comercial con China",
-   "fuente": "Premarket Daily",
-   "tono": 1,
-   "url": "https://premarketdaily.com/2026/12/24/stock-futures-climb-on-china-trade-truce-while-crude-oil-extends-its-slide/",
-   "fecha": "2026-12-24"
-  },
-  {
-   "t": "Bitcoin sube hasta 48.000–49.000 $ tras publicar Anthropic notas de Claude sobre criptografía y computación cuántica",
-   "fuente": "CoinDesk",
-   "tono": 1,
-   "url": "https://coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
-   "fecha": "2026-12-22"
-  },
-  {
-   "t": "S&P Global rebaja la nota de Nvidia a AA- con perspectiva negativa; los chips caen un 4,6 %",
-   "fuente": "investingLive",
+   "t": "El 10 años de EE. UU. cierra en el 5,026 % en una sesión mixta",
+   "fuente": "El Fondo",
    "tono": -1,
-   "url": "https://investinglive.com/news/nvidia-downgraded-to-aa-by-s-p-global-ratings-outlook-negative/",
-   "fecha": "2026-12-22"
+   "url": "https://www.el-fondo.com/en/news/us-treasury-yields-close-mixed-as-10-year-note-reaches-5026",
+   "fecha": "2026-12-25"
+  },
+  {
+   "t": "Los mercados descuentan un 85 % de subida en enero antes de las actas de la Fed",
+   "fuente": "Kalkine",
+   "tono": -1,
+   "url": "https://kalkine.com/news/general-news/how-will-markets-read-the-fed-minutes-on-december-30-with-january-hike-odds-near-85",
+   "fecha": "2026-12-24"
+  },
+  {
+   "t": "Wall Street sube por segunda sesión y EE. UU. y China prorrogan su acuerdo comercial hasta julio",
+   "fuente": "KuCoin",
+   "tono": 1,
+   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-25-2026",
+   "fecha": "2026-12-25"
   }
  ],
  "eventos": [
@@ -427,7 +434,7 @@
    "tipo": "FOMC",
    "nombre": "Fed (FOMC)",
    "t": "2027-01-27T19:00:00Z",
-   "esperado": "≈85 % de probabilidad de subida de 25 pb → 4,25–4,50 % (CME FedWatch, 22-dic). Waller, Musalem, Williams y Hammack ven más subidas; Goldman la espera en enero. El PCE del 23-dic es el último gran dato antes de la reunión salvo empleo (8-ene) e IPC (13-ene)",
+   "esperado": "≈85 % de probabilidad de subida de 25 pb → 4,25–4,50 % (CME FedWatch, 24-dic). Waller, Musalem, Williams y Hammack ven más subidas; Goldman la espera en enero. Antes: actas (30-dic), empleo (8-ene) e IPC (13-ene)",
    "anterior": "Sube 25 pb → 4,00–4,25 %"
   },
   {
@@ -1617,6 +1624,10 @@
     [
      "2026-12-22",
      17.35
+    ],
+    [
+     "2026-12-23",
+     15.68
     ]
    ],
    "hy": [
@@ -1723,6 +1734,10 @@
     [
      "2026-12-22",
      3.58
+    ],
+    [
+     "2026-12-23",
+     3.55
     ]
    ],
    "sp500": [
@@ -1828,64 +1843,64 @@
     ]
    ]
   },
-  "texto": "Balance de la Fed estable en 6,750 billones $; la cuenta del Tesoro baja 67.000 M$ en cuatro semanas, hasta 849.676 M$, y eso suma liquidez. El 10 años sigue en el 5,02 % y el dólar amplio en 125,9, cerca de máximos. La M2 de noviembre crece un 6,2 % interanual. En conjunto, la liquidez neta mejora un poco, pero los tipos y el dólar siguen en contra."
+  "texto": "Sin actualizar: balance de la Fed y cuenta del Tesoro (dato del 16-dic), BCE (dato del 18-dic), dólar amplio y euro (dato del 18-dic), rendimiento real y 10 años (dato del 22-dic). El VIX baja a 15,7 y el diferencial de crédito se estrecha a 3,55 % (23-dic). En conjunto, el apetito por el riesgo mejora, pero la liquidez neta, los tipos y el dólar siguen sin ayudar."
  },
  "fuentes": [
   {
-   "t": "Yahoo Finance: PCE de noviembre (23-dic)",
-   "url": "https://finance.yahoo.com/economy/policy/article/pce-inflation-prices-rose-38-last-month-cementing-january-rate-hike-odds-135002930.html"
+   "t": "NewsBTC: flujos de ETF del 24-dic",
+   "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-etfs-christmas-eve-inflows"
   },
   {
-   "t": "Yahoo Finance: FedWatch para enero (24-dic)",
-   "url": "https://finance.yahoo.com/economy/policy/articles/trump-says-fed-america-biggest-013142791.html"
+   "t": "The Crypto Times: precio, liquidaciones e interés abierto (24-dic)",
+   "url": "https://www.cryptotimes.io/2026/12/25/bitcoin-price-hits-49k-after-5-3-rise-in-24-hours/"
   },
   {
-   "t": "Fortune: precio de BTC (24-dic, 12:30)",
-   "url": "https://fortune.com/article/price-of-bitcoin-12-24-2026"
+   "t": "Global Eye 24: BTC en Navidad",
+   "url": "https://globaleye24.com/news/bitcoin-at-49-325-on-christmas-down-from-88-000-a-year-earlier-6859"
   },
   {
-   "t": "CryptoTicker: ETF, niveles y opciones (24-dic)",
-   "url": "https://cryptoticker.io/en/bitcoin-price-47500-etf-inflows-options-expiry/"
+   "t": "KuCoin: informe diario del 25-dic (bolsas, niveles, macro)",
+   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-25-2026"
   },
   {
-   "t": "TokenPost: interés abierto y funding (24-dic)",
-   "url": "https://www.tokenpost.com/news/investing/81749"
+   "t": "TokenPost: miedo y codicia (25-dic)",
+   "url": "https://www.tokenpost.com/news/investing/82107"
   },
   {
-   "t": "Babypips: divisas y bonos (23-dic)",
-   "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-23"
+   "t": "El Fondo: bonos de EE. UU. (24-dic)",
+   "url": "https://www.el-fondo.com/en/news/us-treasury-yields-close-mixed-as-10-year-note-reaches-5026"
   },
   {
-   "t": "Premarket Daily: futuros y VIX (24-dic)",
-   "url": "https://premarketdaily.com/2026/12/24/stock-futures-climb-on-china-trade-truce-while-crude-oil-extends-its-slide/"
+   "t": "Kalkine: FedWatch y actas del 30-dic",
+   "url": "https://kalkine.com/news/general-news/how-will-markets-read-the-fed-minutes-on-december-30-with-january-hike-odds-near-85"
   },
   {
-   "t": "FRED: balance de la Fed",
-   "url": "https://fred.stlouisfed.org/series/WALCL"
+   "t": "BasisCharts: vencimiento de opciones de BTC",
+   "url": "https://www.basischarts.com/options/bitcoin-options-expiry"
   },
   {
-   "t": "FRED: cuenta del Tesoro",
-   "url": "https://fred.stlouisfed.org/series/WTREGEN"
-  },
-  {
-   "t": "FRED: rendimiento real a 10 años",
-   "url": "https://fred.stlouisfed.org/series/DFII10"
-  },
-  {
-   "t": "FRED: dólar amplio",
-   "url": "https://fred.stlouisfed.org/series/DTWEXBGS"
-  },
-  {
-   "t": "FRED: balance del BCE",
-   "url": "https://fred.stlouisfed.org/series/ECBASSETSW"
+   "t": "FRED: VIX",
+   "url": "https://fred.stlouisfed.org/series/VIXCLS"
   },
   {
    "t": "FRED: diferencial de crédito",
    "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
   },
   {
-   "t": "FRED: M2",
-   "url": "https://fred.stlouisfed.org/series/M2SL"
+   "t": "FRED: balance de la Fed",
+   "url": "https://fred.stlouisfed.org/series/WALCL"
+  },
+  {
+   "t": "FRED: rendimiento real a 10 años",
+   "url": "https://fred.stlouisfed.org/graph/?id=DFII10"
+  },
+  {
+   "t": "FRED: dólar amplio",
+   "url": "https://fred.stlouisfed.org/series/DTWEXBGS"
+  },
+  {
+   "t": "FRED: euro/dólar",
+   "url": "https://fred.stlouisfed.org/series/DEXUSEU"
   }
  ],
  "condiciones": {
@@ -1894,38 +1909,38 @@
     "semaforo": "ambar",
     "valor": "12,19 bill. $ · −0,9 % en 4 semanas (Fed neta +66 · BCE −182 mil M$)",
     "fecha": "16-dic",
-    "situacion": "Casi en rojo. La liquidez neta de la Fed mejora porque el Tesoro ha gastado parte de su cuenta, pero el balance del BCE, medido en dólares, encoge por la caída del euro. La M2 de EE. UU. sí crece (+6,2 % interanual en noviembre).",
+    "situacion": "Sin dato nuevo de la Fed y el BCE desde el 16–18-dic: la Fed neta mejora porque el Tesoro gasta su cuenta, pero el balance del BCE en dólares encoge por la caída del euro. Sigue casi en rojo.",
     "cambia": "que el total crezca un 1 % o más en cuatro semanas. No incluye China ni Japón."
    },
    "fed": {
     "semaforo": "rojo",
-    "valor": "Próxima reunión: subida 86 % · bajada 0 %",
-    "fecha": "24-dic",
-    "situacion": "Lejos de un giro moderado: subió 25 pb el 9-dic, y el PCE subyacente de noviembre salió en el 3,4 %, máximo de tres años. El mercado da un 86 % a otra subida el 27-ene.",
-    "cambia": "que el mercado pase a descontar una bajada como lo más probable. Que deje de descontar subidas ya lo pondría en ámbar."
+    "valor": "Próxima reunión: subida 85 % · bajada 0 %",
+    "fecha": "25-dic",
+    "situacion": "Sin cambios: el mercado da ≈85 % a otra subida de 25 pb el 27-ene (FedWatch, 24-dic) y nada a una bajada. El 10 años nominal cerró el jueves en el 5,03 %.",
+    "cambia": "que el mercado pase a descontar una bajada como lo más probable. Que deje de descontar subidas ya lo pondría en ámbar; las actas del 30-dic y el empleo del 8-ene son las próximas pruebas."
    },
    "reales": {
     "semaforo": "ambar",
     "valor": "2,86 % · +7 pb en 20 sesiones",
     "fecha": "22-dic",
-    "situacion": "No bajan: siguen altos y algo por encima de hace un mes, aunque por debajo del 2,95 % del 3-dic.",
+    "situacion": "Siguen altos y sin bajar: algo por encima de hace un mes, aunque por debajo del 2,95 % del 3-dic. Sin dato nuevo de FRED hasta el lunes.",
     "cambia": "una caída de 10 pb o más en 20 sesiones."
    },
    "dolar": {
     "semaforo": "rojo",
     "valor": "125,9 · +1,9 % en 20 sesiones",
     "fecha": "18-dic",
-    "situacion": "Se fortalece, justo lo contrario de lo que necesita BTC. El DXY cerró el miércoles en ≈106,4, cerca de máximos.",
+    "situacion": "Fuerte en el último mes, lo contrario de lo que necesita BTC. En Nochebuena el DXY cedió algo, pero el índice amplio de FRED no se actualiza hasta el lunes.",
     "cambia": "una caída del 1 % o más en 20 sesiones."
    },
    "riesgo": {
-    "semaforo": "ambar",
-    "valor": "VIX 17,4 · S&P +2,5 % · crédito −14 pb · miedo y codicia 13",
+    "semaforo": "verde",
+    "valor": "VIX 15,7 · S&P +2,5 % · crédito −22 pb · miedo y codicia 15",
     "fecha": "23-dic",
-    "situacion": "Dividido: la bolsa sube, la volatilidad baja y el crédito mejora, pero en cripto sigue el miedo extremo. Es la condición más cercana al verde.",
-    "cambia": "que el diferencial de crédito baje 15 pb o más en 20 sesiones, o que el miedo y codicia salga de 25."
+    "situacion": "Pasa a verde: VIX en 15,7, diferencial de crédito 22 pb más estrecho en un mes y S&P 500 al alza (el jueves cerró en 7.430,93, +0,71 %). Solo el miedo extremo de cripto resta.",
+    "cambia": "ya está en verde; lo perdería si el VIX vuelve por encima de 18 o el crédito deja de estrecharse. Lo reforzaría que el miedo y codicia salga de 25."
    }
   },
-  "lectura": "Ninguna de las cinco favorece hoy a BTC: tres neutrales y dos en contra. Tampoco se da el detonante de cortos muy cargados: el funding lleva 321 horas en positivo, así que quienes pagan son los largos, y buena parte de los cortos ya se cerró el martes. Lo primero que habría que ver es un giro del dólar y de las expectativas de la Fed."
+  "lectura": "Una de cinco a favor (apetito por el riesgo), dos neutrales (liquidez y reales) y dos en contra (Fed y dólar): no hay alineación. Hay inversión técnica a la vista si BTC supera 50.000 $, pero no cortos muy cargados: el cierre de cortos de Nochebuena (≈124 M$ en 24 h) ya ha limpiado parte de ellos y el funding venía en positivo, así que no se da la combinación para un movimiento muy agresivo al alza."
  }
 }
